@@ -61,7 +61,7 @@ We provide inference scripts for running various LLMs on DocMath-Eval:
 
 ### Automated Evaluation
 We develop a heuristic-based method to automatically evaluate the accuracy of CoT and PoT outputs:
-- `scripts/evaluate_all.sh` for evaluating PoT and CoT outputs on testmini sets
+- `scripts/evaluation/evaluate_all.sh` for evaluating PoT and CoT outputs on the testmini and test sets
 - `scripts/evaluation/evaluate_retriever_recall.sh` for evaluating the retriever recall on the complong subset
 - `scripts/evaluation/evaluate_rag_analysis.sh` for evaluating the ablation study of RAG setting on the complong subset
 
@@ -72,14 +72,23 @@ We provide all the model outputs reported in the paper at [Google Drive](https:/
 - `rag_outputs`: The RAG outputs from the ablation study on the complong subset
 
 
-### Leaderboard Submission
-We maintain a [CodaLab leaderboard](https://codalab.lisn.upsaclay.fr/competitions/21146) for the DocMath-Eval benchmark. To get the results on the test set, prepare the result json file and submit it to CodaLab Leaderboard. The result json file should at least include these features:
+### Test Set Evaluation
+**Update (Dec 2026):** Since CodaLab has shut down, the CodaLab leaderboard is no longer available, and we no longer maintain a leaderboard. As the ground truth of the *test* splits has been publicly released, the test sets can be evaluated locally in the same way as the testmini sets. Please do not use the test annotations for training or model selection.
+
+- **Raw CoT/PoT outputs:** use `evaluation.py` (see `scripts/evaluation/evaluate_all.sh`). By default, it loads the ground truth of the corresponding split from [HuggingFace](https://huggingface.co/datasets/yale-nlp/DocMath-Eval) based on the prediction path (e.g., `outputs/llm_outputs/complong_test/raw_cot_outputs/*.json`); a local file can also be specified via `--ground_truth_file`. Note that the final answers of CoT outputs are extracted with an LLM, so an OpenAI-compatible API (`--api_base`, `--api_key`) is needed.
+- **Extracted final answers:** use `evaluate_test.py`, which applies the same scoring logic as the former CodaLab leaderboard and needs no API:
+
+```
+python evaluate_test.py --prediction_file test_predictions.json --split complong_test
+```
+
+The prediction file should contain one entry for every example of the split, in the following format:
 
 ```
 [
     {
         "question_id": [string] The question id
-        "output": [string] The model output
+        "output": [string or float] The extracted final answer
     }
 ]
 ```
