@@ -1,0 +1,3658 @@
+[
+ {
+  "question": "what is the change in total debt to be repaid in the contractual obligations for future payments under existing debt and lease commitments and purchase obligations at december 31 , 2005 between 2008 and 2007? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_debt_2008 = 308\n    total_debt_2007 = 570\n\n    # Do math calculation to get the answer\n    answer = total_debt_2008 - total_debt_2007\n    \n    return answer",
+  "ground_truth": -262.0,
+  "question_id": "simpshort-testmini-0",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "IP/2005/page_35.pdf-2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the total amount of parent company guarantees combined for 2007 and 2008 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    parent_company_guarantees_2008 = 255.7\n    parent_company_guarantees_2007 = 327.1\n    \n    # Do math calculation to get the answer\n    answer = parent_company_guarantees_2008 + parent_company_guarantees_2007\n    \n    return answer",
+  "ground_truth": 582.8,
+  "question_id": "simpshort-testmini-1",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "IPG/2008/page_93.pdf-4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the average revenue from discontinued operations in 2013 and 2011 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2013 = 503\n    revenue_2011 = 974\n    const_2 = 2\n    \n    # Do math calculation to get the answer\n    answer = (revenue_2013 + revenue_2011) / const_2\n    \n    return answer",
+  "ground_truth": 738.5,
+  "question_id": "simpshort-testmini-2",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "DISH/2013/page_138.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the average Interest expense? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_expense_2019 = 1344\n    interest_expense_2018 = 723\n    \n    # Do math calculation to get the answer\n    answer = (interest_expense_2019 + interest_expense_2018) / 2\n    \n    return answer",
+  "ground_truth": 1033.5,
+  "question_id": "simpshort-testmini-3",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "0e22cef8-0342-4085-b5ad-a9ea512a8b3f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in the Amount recognized in other comprehensive (loss) income from 2017 to 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    amount_recognized_2017 = 10\n    amount_recognized_2018 = -7\n    \n    # Do math calculation to get the answer\n    answer = amount_recognized_2018 - amount_recognized_2017\n    \n    return answer",
+  "ground_truth": -17.0,
+  "question_id": "simpshort-testmini-4",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "cf89ffee-b551-4e34-9321-30325df32cc1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "For Balance payable as at June 30, 2019, what is Workforce reduction expressed as a percentage of Facility costs? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    workforce_reduction = 1046\n    facility_costs = 2949\n    \n    # Do math calculation to get the answer\n    answer = (workforce_reduction / facility_costs) * 100\n    \n    return answer",
+  "ground_truth": 35.469650729060696,
+  "question_id": "simpshort-testmini-5",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "475616e0-6449-444e-8087-f9afc6da36be",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in amounts due to related parties from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    amounts_due_2018 = 169\n    amounts_due_2019 = 200\n\n    # Do math calculation to get the answer\n    answer = amounts_due_2019 - amounts_due_2018\n    \n    return answer",
+  "ground_truth": 31.0,
+  "question_id": "simpshort-testmini-6",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "ab7a5581-88bf-48dc-99bd-e02d0fbb3fff",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the COGS for 2019? (in thousand)",
+  "python_solution": "def solution():\n    net_sales_million = 1361.2\n    gross_profit_thousand = 222859\n    answer = net_sales_million * 1000 - gross_profit_thousand\n    return answer",
+  "ground_truth": 1138341.0,
+  "question_id": "simpshort-testmini-7",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "3502f875-f816-4a00-986c-fef9b08c0f96",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "based on the investment in solexa on november 12 , 2006 what was the price per share in the transaction in dollars?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    investment_amount = 50_000_000\n    num_shares = 5_154_639\n\n    # Do math calculation to get the answer\n    price_per_share = investment_amount / num_shares\n    \n    return price_per_share",
+  "ground_truth": 9.70000032980001,
+  "question_id": "simpshort-testmini-8",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ILMN/2007/page_78.pdf-4",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the return on total assets during 2013 based on net earnings and year-end total assets? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_earnings_2013 = 261\n    total_assets_2013 = 6190\n\n    # Do math calculation to get the answer\n    answer = (net_earnings_2013 / total_assets_2013) * 100\n\n    return answer",
+  "ground_truth": 4.216478190630048,
+  "question_id": "simpshort-testmini-9",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "HII/2017/page_47.pdf-1",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what portion of total backlog is related to ingalls segment as of December 31, 2013? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    ingalls_backlog = 8905\n    total_backlog = 18038\n    \n    # Do math calculation to get the answer\n    answer = (ingalls_backlog / total_backlog) * 100\n    \n    return answer",
+  "ground_truth": 49.3680008870163,
+  "question_id": "simpshort-testmini-10",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "HII/2014/page_69.pdf-1",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what are the higher charges related to tobacco and health judgments as a percentage of the operating companies income increase? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    higher_charges_related_to_tobacco_and_health_judgments = 87\n    operating_companies_income_increase = 119\n\n    # Do math calculation to get the answer\n    answer = (higher_charges_related_to_tobacco_and_health_judgments / operating_companies_income_increase) * 100\n    \n    return answer",
+  "ground_truth": 73.10924369747899,
+  "question_id": "simpshort-testmini-11",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MO/2012/page_44.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage of the total severance actions related to our aeronautics , space systems , and our is&gs business segments and corporate headquarters in 2011 related to the aeronautics (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    aeronautics = 49\n    space_systems = 48\n    isgs_corporate_headquarters = 39\n    \n    # Do math calculation to get the answer\n    total_severance = aeronautics + space_systems + isgs_corporate_headquarters\n    percentage_aeronautics = (aeronautics / total_severance) * 100\n    \n    return percentage_aeronautics",
+  "ground_truth": 36.029411764705884,
+  "question_id": "simpshort-testmini-12",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2013/page_74.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in the servicing fee between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    servicing_fee_2019 = 3901\n    servicing_fee_2018 = 2321\n\n    # Do math calculation to get the answer\n    answer = (servicing_fee_2019 - servicing_fee_2018) / servicing_fee_2018 * 100\n    \n    return answer",
+  "ground_truth": 68.07410598879792,
+  "question_id": "simpshort-testmini-13",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "81fc6048-7510-4c55-aa3c-4c9f1f5b8bcb",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the average net revenue from 2010 to 2011 (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_revenue_2010 = 540.2\n    net_revenue_2011 = 577.8\n    total_years = 2\n\n    # Do math calculation to get the answer\n    total_net_revenue = net_revenue_2010 + net_revenue_2011\n    average_net_revenue = total_net_revenue / total_years\n    \n    return average_net_revenue",
+  "ground_truth": 559.0,
+  "question_id": "simpshort-testmini-14",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "ETR/2011/page_376.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the percent change in annual long-term debt maturities from 2018 to 2019? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    debt_2018 = 822690\n    debt_2019 = 768588\n    \n    # Do math calculation to get the answer\n    change = debt_2019 - debt_2018\n    percent_change = (change / debt_2018) * 100\n    \n    return percent_change",
+  "ground_truth": -6.576231630383254,
+  "question_id": "simpshort-testmini-15",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ETR/2015/page_131.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in Inventory between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    inventory_2019 = 7144\n    inventory_2018 = 6609\n    \n    # Do math calculation to get the answer\n    answer = inventory_2019 - inventory_2018\n    \n    return answer",
+  "ground_truth": 535.0,
+  "question_id": "simpshort-testmini-16",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "e3041bef-c305-431f-b165-54cb8bca77fb",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the absolute difference between the average investment income and average financing costs using the signed figures as displayed? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    investment_income_2019 = 433\n    investment_income_2018 = 685\n    financing_costs_2019 = -2088\n    financing_costs_2018 = -1074\n    \n    # Do math calculation to get the answer\n    average_investment_income = (investment_income_2019 + investment_income_2018) / 2\n    average_financing_costs = (financing_costs_2019 + financing_costs_2018) / 2\n    answer = average_investment_income - average_financing_costs\n    \n    return answer",
+  "ground_truth": 2140.0,
+  "question_id": "simpshort-testmini-17",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "10e936a6-8d76-4bbe-b058-86f12091b447",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "How much was the percentage of current net receivables out of total net receivables? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    current_net_receivables = 23524\n    total_net_receivables = 27579\n    \n    # Do math calculation to get the answer\n    answer = (current_net_receivables / total_net_receivables) * 100\n    \n    return answer",
+  "ground_truth": 85.29678378476378,
+  "question_id": "simpshort-testmini-18",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "088b90b2-a788-4339-bc5b-ff03b64883a1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "in millions in 2014 , 2013 , and 2012 , what was the greatest gain on hedged borrowings and bank deposits? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    hedged_borrowings_and_bank_deposits = [-2451, 6999, 665]\n    \n    # Do math calculation to get the answer\n    answer = max(hedged_borrowings_and_bank_deposits)\n    \n    return answer",
+  "ground_truth": 6999.0,
+  "question_id": "simpshort-testmini-19",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "GS/2014/page_136.pdf-1",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in the Domestic manufacturers deduction from 2017 to 2018? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    domestic_manufacturers_deduction_2017 = 4095\n    domestic_manufacturers_deduction_2018 = -2545\n    \n    # Do math calculation to get the answer\n    answer = (domestic_manufacturers_deduction_2018 / domestic_manufacturers_deduction_2017) - 1\n    \n    return answer * 100",
+  "ground_truth": -162.14896214896214,
+  "question_id": "simpshort-testmini-20",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "fec503e8-6f91-483e-856d-bb1278bd031f",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage change in operating income from 2016 to 2017, calculated from the dollar amounts? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_income_2017 = 11503\n    operating_income_2016 = 10815\n    \n    # Do math calculation to get the answer\n    difference = operating_income_2017 - operating_income_2016\n    answer = (difference / operating_income_2016) * 100\n    \n    return answer",
+  "ground_truth": 6.361534905224225,
+  "question_id": "simpshort-testmini-21",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "PM/2017/page_38.pdf-4",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the total value of fixed maturities and cash as of december 31 , 2015 , in billions? (in billion)",
+  "python_solution": "def solution():\n    total_value = 17.7 * 0.874\n    return total_value",
+  "ground_truth": 15.4698,
+  "question_id": "simpshort-testmini-22",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "RE/2015/page_33.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "billion",
+  "scale_stated": true
+ },
+ {
+  "question": "what percentage of total contractual obligations comes from global headquarters operating leases? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    global_headquarters_operating_leases = 68389\n    total_contractual_obligations = 144535\n    \n    # Do math calculation to get the answer\n    answer = (global_headquarters_operating_leases / total_contractual_obligations) * 100\n    \n    return answer",
+  "ground_truth": 47.316566921506904,
+  "question_id": "simpshort-testmini-23",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "ANSS/2013/page_55.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the variation observed between the tangible and intangible assets , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    tangible_assets = 14.0\n    intangible_assets = 8.5\n    \n    # Do math calculation to get the answer\n    answer = tangible_assets - intangible_assets\n    \n    return answer",
+  "ground_truth": 5.5,
+  "question_id": "simpshort-testmini-24",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "SNPS/2006/page_69.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the percentage of non-audit fees in the total fees paid to auditor in 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    non_audit_fees = 598\n    total_fees = 1690\n    \n    # Do math calculation to get the answer\n    answer = (non_audit_fees / total_fees) * 100\n    \n    return answer",
+  "ground_truth": 35.38461538461539,
+  "question_id": "simpshort-testmini-25",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "153f3925-277e-4fe8-8edc-50a5089420ea",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the average future minimum annual rental payment for the next five years? (in thousand)",
+  "python_solution": "def solution():\n    year_2008 = 4935\n    year_2009 = 3144\n    year_2010 = 3160\n    year_2011 = 3200\n    year_2012 = 2768\n    total = year_2008 + year_2009 + year_2010 + year_2011 + year_2012\n    answer = total / 5\n    return answer",
+  "ground_truth": 3441.4,
+  "question_id": "simpshort-testmini-26",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ALXN/2007/page_104.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in the total net accounts receivable between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_accounts_receivable_2019 = 880.6\n    net_accounts_receivable_2018 = 563.7\n\n    # Do math calculation to get the percentage change in total net accounts receivable between 2018 and 2019\n    answer = ((net_accounts_receivable_2019 - net_accounts_receivable_2018) / net_accounts_receivable_2018) * 100\n\n    return answer",
+  "ground_truth": 56.21784637218378,
+  "question_id": "simpshort-testmini-27",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "fbf1fd1f-12d5-4ffc-b121-51cb10e6a9c8",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "considering the year 2016 , what is the short-term debt, including the current portion of long-term debt, as a percent of total debt? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    short_term_borrowings = 935.8\n    current_portion_of_long_term_debt = 371.3\n    total_debt = 6225.2\n\n    # Do math calculation to get the answer\n    short_term_debt = short_term_borrowings + current_portion_of_long_term_debt\n    answer = (short_term_debt / total_debt) * 100\n    \n    return answer",
+  "ground_truth": 20.996915761742592,
+  "question_id": "simpshort-testmini-28",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "APD/2016/page_96.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what portion of total future obligations is related to purchase obligations as of march 31 , 2007? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    purchase_obligations = 6421\n    total_obligations = 14090\n    \n    # Do math calculation to get the answer\n    answer = (purchase_obligations / total_obligations) * 100\n    \n    return answer",
+  "ground_truth": 45.57132718239886,
+  "question_id": "simpshort-testmini-29",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ABMD/2007/page_52.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in finance leases between 2022 and 2023? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    finance_leases_2022 = 6\n    finance_leases_2023 = 7\n    \n    # Do math calculation to get the answer\n    answer = finance_leases_2023 - finance_leases_2022\n    \n    return answer",
+  "ground_truth": 1.0,
+  "question_id": "simpshort-testmini-30",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "25212463-2a2c-4df5-a97a-a0dc1268ebe1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the exact annual coupon interest payable on the '2022 notes', in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    principal_amount = 750\n    interest_rate = 0.03375\n    \n    # Do math calculation to get the answer\n    answer = principal_amount * interest_rate\n    \n    return answer",
+  "ground_truth": 25.3125,
+  "question_id": "simpshort-testmini-31",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "BLK/2013/page_124.pdf-3",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in the Selling, general and administrative between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    selling_general_administrative_2019 = 722\n    selling_general_administrative_2018 = 670\n    \n    # Do math calculation to get the answer\n    answer = selling_general_administrative_2019 - selling_general_administrative_2018\n    \n    return answer",
+  "ground_truth": 52.0,
+  "question_id": "simpshort-testmini-32",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "072bf5fb-0edd-4267-bae7-b57f1c598017",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average deferred tax asset for inventory for 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    inventory_2019 = 429\n    inventory_2018 = 911\n    \n    # Do math calculation to get the answer\n    answer = (inventory_2019 + inventory_2018) / 2\n    \n    return answer",
+  "ground_truth": 670.0,
+  "question_id": "simpshort-testmini-33",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "2183fd41-aa7b-4eff-81b0-427d0bbe52e9",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average net income for 2018 and 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_income_2019 = 106.4\n    net_income_2018 = 70.5\n    \n    # Do math calculation to get the answer\n    answer = (net_income_2019 + net_income_2018) / 2\n    \n    return answer",
+  "ground_truth": 88.45,
+  "question_id": "simpshort-testmini-34",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "2067daa1-9905-456b-bcbf-42bc66b47259",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "How much more cloud and license revenues came from the Americas as compared to Asia Pacific in 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    americas_revenue_2018 = 18030\n    asia_pacific_revenue_2018 = 4848\n    \n    # Do math calculation to get the answer\n    answer = americas_revenue_2018 - asia_pacific_revenue_2018\n\n    return answer",
+  "ground_truth": 13182.0,
+  "question_id": "simpshort-testmini-35",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "df12359b-c35a-4c26-bfbf-a8c05f063be9",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the roi of an investment in s&p500 index from 2006 to january 3 , 2009? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sp500_2006 = 100\n    sp500_jan3_2009 = 65.70\n\n    # Do math calculation to get the answer\n    roi = ((sp500_jan3_2009 - sp500_2006) / sp500_2006) * 100\n    \n    return roi",
+  "ground_truth": -34.3,
+  "question_id": "simpshort-testmini-36",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AAP/2011/page_28.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the increase / (decrease) in revenue from 2018 to 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2019 = 10227\n    revenue_2018 = 9122\n    \n    # Do math calculation to get the answer\n    answer = revenue_2019 - revenue_2018\n    \n    return answer",
+  "ground_truth": 1105.0,
+  "question_id": "simpshort-testmini-37",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "7a77310d-bdbd-4ddd-886d-15b70985e957",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the ratio of the dollar decrease in net sales to the dollar decrease in operating profit for mst from 2010 to 2011 (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    decrease_in_net_sales = 311\n    decrease_in_operating_profit = 68\n    \n    # Do math calculation to get the answer\n    answer = decrease_in_net_sales / decrease_in_operating_profit * 100\n    \n    return answer",
+  "ground_truth": 457.35294117647055,
+  "question_id": "simpshort-testmini-38",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2012/page_47.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percent of total equity investments did unfunded commitments for tax credit investments represent at december 31 , 2013? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    unfunded_commitments = 802\n    total_equity_investments = 10664\n    \n    # Do math calculation to get the answer\n    answer = (unfunded_commitments / total_equity_investments) * 100\n    \n    return answer",
+  "ground_truth": 7.520630157539385,
+  "question_id": "simpshort-testmini-39",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "PNC/2013/page_112.pdf-1",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average ending balance for fiscal years 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    ending_balance_2018 = 1264\n    ending_balance_2019 = 1258\n\n    # Do math calculation to get the answer\n    answer = (ending_balance_2018 + ending_balance_2019) / 2\n    \n    return answer",
+  "ground_truth": 1261.0,
+  "question_id": "simpshort-testmini-40",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "64b062c4-0954-42f0-a8e4-dc3edca86413",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average total amount falling due within one year across 2018 and 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    amounts_due_2019 = 243424\n    amounts_due_2018 = 221233\n    \n    # Do math calculation to get the answer\n    answer = (amounts_due_2019 + amounts_due_2018) / 2\n    \n    return answer",
+  "ground_truth": 232328.5,
+  "question_id": "simpshort-testmini-41",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "ecf25a96-a643-4bed-a0bb-c6eaf4999269",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage increase / (decrease) in the selling, general and administrative expenses from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    selling_general_administrative_2019 = 24.9\n    selling_general_administrative_2018 = 33.5\n    \n    # Do math calculation to get the answer\n    answer = (selling_general_administrative_2019 / selling_general_administrative_2018) - 1\n    \n    return answer * 100",
+  "ground_truth": -25.671641791044784,
+  "question_id": "simpshort-testmini-42",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "d21b8fe8-119a-4bd7-ba93-24cb28deb15c",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in closing cash? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    closing_cash_2019 = 183.2\n    closing_cash_2018 = 121.6\n    \n    # Do math calculation to get the answer\n    answer = closing_cash_2019 - closing_cash_2018\n    \n    return answer",
+  "ground_truth": 61.599999999999994,
+  "question_id": "simpshort-testmini-43",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "a1912c87-d68c-42ea-b0da-98908097d227",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is percentage change in rd&e spendings from fiscal 2012 to fiscal 2013? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rd_e_2013 = 1.3\n    rd_e_2012 = 1.2\n\n    # Do math calculation to get the answer\n    difference = rd_e_2013 - rd_e_2012\n    answer = (difference / rd_e_2012) * 100\n\n    return answer",
+  "ground_truth": 8.333333333333341,
+  "question_id": "simpshort-testmini-44",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AMAT/2013/page_18.pdf-1",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "how much of the total principal amount of beneficial interests in firm-sponsored securitizations that hold asf framework loans was issued to third parties? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    third_party_securitizations = 19636\n    total_securitizations = 20048\n    \n    # Do math calculation to get the answer\n    answer = (third_party_securitizations / total_securitizations) * 100\n    \n    return answer",
+  "ground_truth": 97.94493216280927,
+  "question_id": "simpshort-testmini-45",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "JPM/2007/page_147.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average Gross margin (as percentage of net revenues)? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    gross_margin_2019 = 38.7\n    gross_margin_2018 = 40.0\n    gross_margin_2017 = 39.2\n\n    # Do math calculation to get the answer\n    answer = (gross_margin_2019 + gross_margin_2018 + gross_margin_2017) / 3\n\n    return answer",
+  "ground_truth": 39.300000000000004,
+  "question_id": "simpshort-testmini-46",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "a648d9e3-1fea-40c9-a7e1-37dab9e1f934",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage change in the balance of the prudential insurance company of america from 2016 to 2017? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    prudential_2017 = 144618\n    prudential_2016 = 146507\n    \n    # Do math calculation to get the answer\n    change = prudential_2017 - prudential_2016\n    answer = (change / prudential_2016) * 100\n    \n    return answer",
+  "ground_truth": -1.2893581876633882,
+  "question_id": "simpshort-testmini-47",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "RE/2017/page_159.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the roi of nasdaq composite from the initial investment to January 3, 2009? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    start_value = 100\n    end_value = 59.03\n    const_100 = 100\n    \n    # Do math calculation to get the answer\n    difference = end_value - start_value\n    answer = (difference / start_value) * const_100\n    \n    return answer",
+  "ground_truth": -40.97,
+  "question_id": "simpshort-testmini-48",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "CDNS/2012/page_30.pdf-4",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "as of december 31, 2009 what was the percentage of restricted cash that was proceeds from the issuance of tax-exempt bonds and other tax-exempt financings (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    proceeds_from_tax_exempt_bonds = 93.1\n    total_restricted_cash = 236.6\n    \n    # Do math calculation to get the answer\n    answer = (proceeds_from_tax_exempt_bonds / total_restricted_cash) * 100\n    \n    return answer",
+  "ground_truth": 39.349112426035504,
+  "question_id": "simpshort-testmini-49",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "RSG/2009/page_100.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average Products and licensing costs for December 31, 2018 and 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    products_and_licensing_costs_2019 = 16684172\n    products_and_licensing_costs_2018 = 8078870\n\n    # Do math calculation to get the answer\n    answer = (products_and_licensing_costs_2019 + products_and_licensing_costs_2018) / 2\n\n    return answer",
+  "ground_truth": 12381521.0,
+  "question_id": "simpshort-testmini-50",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "33fd26df-9da7-489c-96e6-bd43a8b79d89",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in the total fair value of consideration transferred at June 30 and December 31, 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    june_30_value = 3757\n    dec_31_value = 3777\n\n    # Do math calculation to get the answer\n    percentage_change = ((dec_31_value - june_30_value) / june_30_value) * 100\n\n    return percentage_change",
+  "ground_truth": 0.5323396326856534,
+  "question_id": "simpshort-testmini-51",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "22ea63c7-2e41-48d8-8133-1fd9acebbb5b",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percent did the balance increase between the beginning of 2010 and the end of 2012? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_end_2012 = 404\n    balance_begin_2010 = 285\n    \n    # Do math calculation to get the answer\n    answer = ((balance_end_2012 / balance_begin_2010) - 1) * 100\n    \n    return answer",
+  "ground_truth": 41.754385964912274,
+  "question_id": "simpshort-testmini-52",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "BLK/2012/page_160.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the percentage change in the long-lived assets in United States from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    long_lived_assets_2019 = 933054\n    long_lived_assets_2018 = 784469\n    \n    # Do math calculation to get the answer\n    answer = ((long_lived_assets_2019 - long_lived_assets_2018) / long_lived_assets_2018) * 100\n    \n    return answer",
+  "ground_truth": 18.940837687658785,
+  "question_id": "simpshort-testmini-53",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "da716abd-9641-4038-8f1d-4233fcf405ee",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what are the lease obligations at entergy louisiana excluded from fair value as a percentage of entergy’s consolidated long-term debt maturities in 2014? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    long_term_debt_maturities_2014 = 385373\n    lease_obligations_entergy_louisiana = 149\n    const_1000 = 1000\n    \n    # Do math calculation to get the answer\n    long_term_debt_maturities_2014_in_thousands = long_term_debt_maturities_2014 / const_1000\n    lease_obligations_percentage = (lease_obligations_entergy_louisiana / long_term_debt_maturities_2014_in_thousands) * 100\n    \n    return lease_obligations_percentage",
+  "ground_truth": 38.66383996803097,
+  "question_id": "simpshort-testmini-54",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ETR/2013/page_118.pdf-4",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average Furniture and equipment for 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    furniture_and_equipment_2019 = 11604\n    furniture_and_equipment_2018 = 10671\n    \n    # Do math calculation to get the answer\n    answer = (furniture_and_equipment_2019 + furniture_and_equipment_2018) / 2\n    \n    return answer",
+  "ground_truth": 11137.5,
+  "question_id": "simpshort-testmini-55",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "a032279a-fde8-4152-9350-e5a9340f27c4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average Interest expense for 2017 and 2018, using the signs shown in the table? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_expense_2018 = -598\n    interest_expense_2017 = -268\n    \n    # Do math calculation to get the answer\n    answer = (interest_expense_2018 + interest_expense_2017) / 2\n    \n    return answer",
+  "ground_truth": -433.0,
+  "question_id": "simpshort-testmini-56",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "12756239-28b8-482e-bfc8-c3dd6b2f2954",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the change between running water consumption (tonnes) in 2018 and 2019 year end?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    running_water_2019 = 1283749.73\n    running_water_2018 = 973413.06\n    \n    # Do math calculation to get the answer\n    answer = running_water_2019 - running_water_2018\n    \n    return answer",
+  "ground_truth": 310336.6699999999,
+  "question_id": "simpshort-testmini-57",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "cd629cd1-a7ef-4d8c-a40a-a807f4564116",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "tonnes",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the implied dividend-weighted average number of shares receiving dividends in 2015 (in millions)?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    dividend_amount = 170\n    dividend_per_share = 1.14\n    \n    # Do math calculation to get the answer\n    answer = dividend_amount / dividend_per_share\n    \n    return answer",
+  "ground_truth": 149.12280701754386,
+  "question_id": "simpshort-testmini-58",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "HUM/2017/page_133.pdf-3",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "shares",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the percentage of the purchase obligations of more than 5 years in the total purchase obligations? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    purchase_obligations_more_than_5_years = 36_675\n    total_purchase_obligations = 424_561\n    \n    # Do math calculation to get the answer\n    answer = (purchase_obligations_more_than_5_years / total_purchase_obligations) * 100\n    \n    return answer",
+  "ground_truth": 8.638334656268475,
+  "question_id": "simpshort-testmini-59",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "d13b3204-0428-41af-8e4a-771dde352c50",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what portion of the adjusted consolidated cash flow for the twelve months ended december 31 , 2005 does the full amount of annualized fourth-quarter tower cash flow represent? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    four_times_tower_cash_flow = 558360\n    adjusted_consolidated_cash_flow = 531822\n    \n    # Do math calculation to get the answer\n    answer = (four_times_tower_cash_flow / adjusted_consolidated_cash_flow) * 100\n    \n    return answer",
+  "ground_truth": 104.99001545629929,
+  "question_id": "simpshort-testmini-60",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "AMT/2005/page_54.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "in 2018 what was the ratio of the service cost to the interest cost (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    service_cost = 136\n    interest_cost = 90\n    \n    # Do math calculation to get the answer\n    answer = (service_cost / interest_cost) * 100\n    \n    return answer",
+  "ground_truth": 151.11111111111111,
+  "question_id": "simpshort-testmini-61",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "BDX/2018/page_82.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the percentage change in total revenue between 2019 and 2020? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2020 = 10811\n    revenue_2019 = 9613\n    \n    # Do math calculation to get the answer\n    answer = ((revenue_2020 - revenue_2019) / revenue_2019) * 100\n    \n    return answer",
+  "ground_truth": 12.462290648080725,
+  "question_id": "simpshort-testmini-62",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "3d6668c4-bae7-40fc-a69a-0a38bf220af9",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the difference between 1-90 and 91-180 days past due in low risk country?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    days_past_due_1_90 = 1347\n    days_past_due_91_180 = 125\n    \n    # Do math calculation to get the answer\n    answer = days_past_due_1_90 - days_past_due_91_180\n    \n    return answer",
+  "ground_truth": 1222.0,
+  "question_id": "simpshort-testmini-63",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "c26ef418-e7bb-47ca-8f70-dabe35ffc766",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "table units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the company's net earnings as a percent of net sales in 2015 ? ( net profit margin ) (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_earnings = 330.2\n    net_sales = 7517.8\n\n    # Calculate net profit margin\n    answer = (net_earnings / net_sales) * 100\n\n    return answer",
+  "ground_truth": 4.392242411343744,
+  "question_id": "simpshort-testmini-64",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ZBH/2017/page_53.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average shares vested between 2018 and 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    shares_vested_2019 = 82270\n    shares_vested_2018 = 323420\n    \n    # Do math calculation to get the answer\n    answer = (shares_vested_2019 + shares_vested_2018) / 2\n    \n    return answer",
+  "ground_truth": 202845.0,
+  "question_id": "simpshort-testmini-65",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "8c47c1a7-0fea-4501-a9f3-8c2b3b5989b1",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "shares",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in fair value of interest rate swaps from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_rate_swaps_2018 = 9196\n    interest_rate_swaps_2019 = 49891\n    \n    # Do math calculation to get the answer\n    answer = interest_rate_swaps_2019 - interest_rate_swaps_2018\n    \n    return answer",
+  "ground_truth": 40695.0,
+  "question_id": "simpshort-testmini-66",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "266458b4-d4fe-43ed-8962-4c319363dde4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average yearly amortization of the full amount allocated to contract-based intangible assets in the preliminary purchase price allocation over their longest disclosed amortization period (in thousands)?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    contract_based_intangible_assets = 1031\n    amortization_years = 10\n    \n    # Do math calculation to get the answer\n    answer = contract_based_intangible_assets / amortization_years\n    \n    return answer",
+  "ground_truth": 103.1,
+  "question_id": "simpshort-testmini-67",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "GPN/2009/page_70.pdf-1",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the increase in operating profit for europe as a percentage of net sales from 2001 to 2003? (in percentage points)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    europe_2003 = 26.3\n    europe_2001 = 19.5\n    \n    # Do math calculation to get the answer\n    answer = europe_2003 - europe_2001\n    \n    return answer",
+  "ground_truth": 6.800000000000001,
+  "question_id": "simpshort-testmini-68",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ZBH/2003/page_40.pdf-2",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "percentage points",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what were capital expenditures associated with the retail segment since its inception , exclusive of the amount incurred during 2003 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_expenditures = 290\n    expenditures_2003 = 92\n    \n    # Do math calculation to get the answer\n    answer = total_expenditures - expenditures_2003\n    \n    return answer",
+  "ground_truth": 198.0,
+  "question_id": "simpshort-testmini-69",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AAPL/2003/page_24.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what amount of long-term debt is due in the next 36 months for entergy corporation as of december 31 , 2013 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    debt_2014 = 385373\n    debt_2015 = 1110566\n    debt_2016 = 270852\n    const_1000 = 1000\n\n    # Do math calculation to get the answer\n    total_debt_3_years = debt_2014 + debt_2015 + debt_2016\n    answer = total_debt_3_years / const_1000\n    \n    return answer",
+  "ground_truth": 1766.791,
+  "question_id": "simpshort-testmini-70",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ETR/2013/page_118.pdf-2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percentage return for pmi common stock for the five years ended 2018? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    pmi_value_2018 = 96.50\n    initial_investment = 100\n    \n    # Do math calculation to get the answer\n    answer = ((pmi_value_2018 - initial_investment) / initial_investment) * 100\n    \n    return answer",
+  "ground_truth": -3.5000000000000004,
+  "question_id": "simpshort-testmini-71",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "PM/2018/page_24.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in the preferred stock disposition’s effect on the effective income tax rate from 2018 to 2019? (in percentage points)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    preferred_stock_disposition_2018 = 0\n    preferred_stock_disposition_2019 = -9.9\n    \n    # Do math calculation to get the answer\n    answer = preferred_stock_disposition_2019 - preferred_stock_disposition_2018\n    \n    return answer",
+  "ground_truth": -9.9,
+  "question_id": "simpshort-testmini-72",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "5c8c999e-354f-4693-9b2d-29e3c03cb2af",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "percentage points",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percent of the net change in revenue between 2006 and 2007 was due to transmission revenue? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_revenue_2007 = 442.3\n    net_revenue_2006 = 403.3\n    transmission_revenue = 6.1\n    \n    # Do math calculation to get the answer\n    net_change = net_revenue_2007 - net_revenue_2006\n    percent_due_to_transmission_revenue = (transmission_revenue / net_change) * 100\n    \n    return percent_due_to_transmission_revenue",
+  "ground_truth": 15.64102564102564,
+  "question_id": "simpshort-testmini-73",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "ETR/2008/page_377.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the average segment revenue , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables names and values\n    segment_revenue_2009 = 6305\n    segment_revenue_2008 = 6197\n    segment_revenue_2007 = 5918\n\n    # Calculate the average segment revenue\n    average_segment_revenue = (segment_revenue_2009 + segment_revenue_2008 + segment_revenue_2007) / 3\n    \n    return average_segment_revenue",
+  "ground_truth": 6140.0,
+  "question_id": "simpshort-testmini-74",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "AON/2009/page_46.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the difference between average salaries and fees and average incentive schemes from 2018 to 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    salaries_and_fees_2019 = 4\n    salaries_and_fees_2018 = 4\n    incentive_schemes_2019 = 2\n    incentive_schemes_2018 = 3\n\n    # Do math calculation to get the answer\n    average_salaries_and_fees = (salaries_and_fees_2019 + salaries_and_fees_2018) / 2\n    average_incentive_schemes = (incentive_schemes_2019 + incentive_schemes_2018) / 2\n    answer = average_salaries_and_fees - average_incentive_schemes\n\n    return answer",
+  "ground_truth": 1.5,
+  "question_id": "simpshort-testmini-75",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "f86dbe96-d977-4f6f-8846-fe1b44c8e205",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percentage change in cash capital investments in track from 2004 to 2005? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    track_2005 = 1472\n    track_2004 = 1328\n\n    # Do math calculation to get the answer\n    difference = track_2005 - track_2004\n    answer = (difference / track_2004) * 100\n\n    return answer",
+  "ground_truth": 10.843373493975903,
+  "question_id": "simpshort-testmini-76",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "UNP/2006/page_37.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage change in the fair value per share from 2014 to 2015? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    fair_value_2014 = 11.75\n    fair_value_2015 = 18.13\n\n    # Do math calculation to get the answer\n    difference = fair_value_2015 - fair_value_2014\n    percentage_difference = (difference / fair_value_2014) * 100\n\n    return percentage_difference",
+  "ground_truth": 54.29787234042552,
+  "question_id": "simpshort-testmini-77",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "EW/2016/page_94.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the difference in dollars of the high low sale price for the common stock in the fourth quarter of 2002? (in dollars)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    high_price = 3.57\n    low_price = 0.95\n\n    # Do math calculation to get the answer\n    answer = high_price - low_price\n\n    return answer",
+  "ground_truth": 2.62,
+  "question_id": "simpshort-testmini-78",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AES/2002/page_46.pdf-4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the exact annual coupon interest payable on the '2015 notes', in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    amount_2015_notes = 750\n    interest_rate_2015_notes = 0.01375\n\n    # Do math calculation to get the answer\n    answer = amount_2015_notes * interest_rate_2015_notes\n\n    return answer",
+  "ground_truth": 10.3125,
+  "question_id": "simpshort-testmini-79",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "BLK/2013/page_124.pdf-4",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the total of the as-reported balances listed under Liabilities and Stockholders' Equity in the ASC 606 disclosure? (in thousand)",
+  "python_solution": "def solution():\n    deferred_revenue = 24264\n    other_non_current_liabilities = 38476\n    accumulated_deficit = -2227\n    answer = deferred_revenue + other_non_current_liabilities + accumulated_deficit\n    return answer",
+  "ground_truth": 60513.0,
+  "question_id": "simpshort-testmini-80",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "bd2d81eb-46fc-4e62-908d-aebfccf46246",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the growth rate in operating profit for space systems in 2011? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_profit_2011 = 1063\n    operating_profit_2010 = 1030\n    \n    # Do math calculation to get the answer\n    growth_rate = (operating_profit_2011 - operating_profit_2010) / operating_profit_2010 * 100\n    \n    return growth_rate",
+  "ground_truth": 3.203883495145631,
+  "question_id": "simpshort-testmini-81",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2012/page_47.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the anticipated amount of revenues in billions of dollars from the portion of total backlog as of December 31, 2014 to be converted into sales in 2015, using the backlog amount cited in the forecast?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_backlog = 21\n    percentage = 0.28\n    \n    # Do math calculation to get the answer\n    answer = total_backlog * percentage\n    \n    return answer",
+  "ground_truth": 5.880000000000001,
+  "question_id": "simpshort-testmini-82",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "HII/2014/page_69.pdf-3",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "billion",
+  "scale_stated": true
+ },
+ {
+  "question": "what portion of the compensation expense in 2017 is relates to the acceleration of equity awards upon termination of employment at baker hughes? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accelerated_compensation_expense = 15\n    total_compensation_expense = 37\n    \n    # Do math calculation to get the answer\n    answer = (accelerated_compensation_expense / total_compensation_expense) * 100\n    \n    return answer",
+  "ground_truth": 40.54054054054054,
+  "question_id": "simpshort-testmini-83",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "BKR/2017/page_103.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the average number of common stock shares per register holder as of february 13 , 2009? (in million)",
+  "python_solution": "def solution():\n    total_shares = 397097677\n    registered_holders = 499\n    answer = total_shares / registered_holders / 1000000\n    return answer",
+  "ground_truth": 0.7957869278557115,
+  "question_id": "simpshort-testmini-84",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AMT/2008/page_32.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "shares per registered holder",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "in 2005 what was industrial packaging the profit margin (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    profit = 219\n    sales = 4625\n    \n    # Do math calculation to get the answer\n    answer = (profit / sales) * 100\n    \n    return answer",
+  "ground_truth": 4.735135135135135,
+  "question_id": "simpshort-testmini-85",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "IP/2007/page_31.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percent of the total purchase price for the purchase of a portfolio of five industrial buildings , in seattle , virginia and houston that was allocated to in-service real estate assets (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    allocated_amount = 66.1\n    total_purchase_price = 89.7\n    \n    # Do math calculation to get the answer\n    answer = (allocated_amount / total_purchase_price) * 100\n    \n    return answer",
+  "ground_truth": 73.69007803790412,
+  "question_id": "simpshort-testmini-86",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "DRE/2007/page_59.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "as of december 2018 what was the percent of the 2018 program still outstanding (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    outstanding_amount = 2.2\n    total_authorized = 2.5\n    \n    # Do math calculation to get the answer\n    answer = (outstanding_amount / total_authorized) * 100\n    \n    return answer",
+  "ground_truth": 88.00000000000001,
+  "question_id": "simpshort-testmini-87",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "VLO/2018/page_25.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average adjusted EBITDA in 2018 and 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    adjusted_ebitda_2019 = 34.4\n    adjusted_ebitda_2018 = 26.2\n    \n    # Do math calculation to get the answer\n    answer = (adjusted_ebitda_2019 + adjusted_ebitda_2018) / 2\n    \n    return answer",
+  "ground_truth": 30.299999999999997,
+  "question_id": "simpshort-testmini-89",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "765f1e20-9c75-4611-99ef-68a193d7e101",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the company's total goodwill impairment in 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    impairment_2019 = 1910\n    impairment_2018 = 14740\n\n    # Do math calculation to get the answer\n    answer = impairment_2018 + impairment_2019\n    \n    return answer",
+  "ground_truth": 16650.0,
+  "question_id": "simpshort-testmini-91",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "e9ee1e78-8957-4be8-a10e-672ec4fe6dbe",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what percentage of net goodwill at december 31 2011 is comprised of goodwill from cabinets and related products? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_goodwill_cabinets = 181\n    total_net_goodwill = 1891\n    \n    # Do math calculation to get the answer\n    answer = (net_goodwill_cabinets / total_net_goodwill) * 100\n    \n    return answer",
+  "ground_truth": 9.571655208884188,
+  "question_id": "simpshort-testmini-92",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "MAS/2012/page_70.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How much is the percentage change of total goodwill amount from 2017 to 2018? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_goodwill_2017 = 24389\n    total_goodwill_2018 = 24513\n    \n    # Do math calculation to get the answer\n    answer = (total_goodwill_2018 - total_goodwill_2017) / total_goodwill_2017 * 100\n    \n    return answer",
+  "ground_truth": 0.5084259297224158,
+  "question_id": "simpshort-testmini-93",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "72325ec6-41ad-4648-9798-b22a61122cb4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in total charges and other items included in operating income in 2019 from 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_income_2019 = 302\n    operating_income_2018 = 148\n    \n    # Do math calculation to get the answer\n    answer = operating_income_2019 - operating_income_2018\n    \n    return answer",
+  "ground_truth": 154.0,
+  "question_id": "simpshort-testmini-94",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "5d9b397d-16bb-4463-8f9a-b85507704a8d",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the nominal difference in contributed equity between 2018 and 2019 in terms of $M ? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    contributed_equity_2018 = 6055\n    contributed_equity_2019 = 5828\n    \n    # Do math calculation to get the answer\n    answer = contributed_equity_2018 - contributed_equity_2019\n    \n    return answer",
+  "ground_truth": 227.0,
+  "question_id": "simpshort-testmini-95",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "9a09df98-b30c-4f69-bf52-74532c8fdf9e",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What proportion of level 2 inputs is made up of money market funds?  (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    money_market_funds = 2010\n    total_level_2 = 442262\n\n    # Do math calculation to get the answer\n    answer = (money_market_funds / total_level_2) * 100\n    \n    return answer",
+  "ground_truth": 0.4544817325476754,
+  "question_id": "simpshort-testmini-96",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "4b1ab745-9b93-495b-9c45-ede4e32b7657",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average of the Non-Swiss income from 2017 to 2019 (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    non_swiss_2019 = 58147\n    non_swiss_2018 = 54330\n    non_swiss_2017 = 53445\n\n    # Do math calculation to get the average Non-Swiss income\n    answer = (non_swiss_2019 + non_swiss_2018 + non_swiss_2017) / 3\n\n    return answer",
+  "ground_truth": 55307.333333333336,
+  "question_id": "simpshort-testmini-97",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "f1ac3fd9-77f7-4f7d-91fb-190c02e1f905",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "for the ipl cumulative preferred stock , what was the dividend rate at december 31 , 2016 and 2015? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    dividend = 3\n    preferred_stock = 60\n\n    # Do math calculation to get the answer\n    answer = (dividend / preferred_stock) * 100\n\n    return answer",
+  "ground_truth": 5.0,
+  "question_id": "simpshort-testmini-98",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AES/2016/page_185.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What percentage of total non-marketable investments were accounted for using the equity method in 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    equity_method_investment = 8000\n    total_non_marketable_investments = 9750\n    \n    # Do math calculation to get the answer\n    answer = (equity_method_investment / total_non_marketable_investments) * 100\n    \n    return answer",
+  "ground_truth": 82.05128205128204,
+  "question_id": "simpshort-testmini-99",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "170c75fb-da08-4e9d-8c5a-7cbb94e4176e",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the change in defined contribution plans expenses for the company as a whole between 2015 and 2016 in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    expense_2016 = 42.5\n    expense_2015 = 40.2\n    \n    # Do math calculation to get the answer\n    answer = expense_2016 - expense_2015\n    \n    return answer",
+  "ground_truth": 2.299999999999997,
+  "question_id": "simpshort-testmini-100",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ZBH/2017/page_71.pdf-1",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "by what amount have catastrophic losses in 2010 surpass the catastrophic losses of 2009 , ( in millions ) ? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cat_losses_2010 = 366\n    cat_losses_2009 = 137\n    \n    # Do math calculation to get the answer\n    answer = cat_losses_2010 - cat_losses_2009\n    \n    return answer",
+  "ground_truth": 229.0,
+  "question_id": "simpshort-testmini-101",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "CB/2010/page_88.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in total sales between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sales_2019 = 530061\n    sales_2018 = 529277\n    \n    # Do math calculation to get the answer\n    answer = (sales_2019 - sales_2018) / sales_2018 * 100\n    \n    return answer",
+  "ground_truth": 0.14812659533665737,
+  "question_id": "simpshort-testmini-102",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "c669a023-261f-4170-a39e-c29b72cb4488",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the change in total personnel expenses from 2018 to 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_personnel_expenses_2018 = 188503\n    total_personnel_expenses_2019 = 227727\n\n    # Do math calculation to get the answer\n    answer = total_personnel_expenses_2019 - total_personnel_expenses_2018\n    \n    return answer",
+  "ground_truth": 39224.0,
+  "question_id": "simpshort-testmini-103",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "c8ed0bf6-60c5-41e2-97e3-5ece54a1349b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "reported table units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the growth rate of the net earnings for basic and diluted eps from 2016 to 2017? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_earnings_2016 = 6948\n    net_earnings_2017 = 6021\n    \n    # Do math calculation to get the answer\n    growth_rate_net_earnings = ((net_earnings_2017 - net_earnings_2016) / net_earnings_2016) * 100\n    \n    return growth_rate_net_earnings",
+  "ground_truth": -13.341968911917098,
+  "question_id": "simpshort-testmini-104",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "PM/2017/page_99.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the change in millions from 2008 to 2009 under purchase commitments? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    purchase_2009 = 37.3\n    purchase_2008 = 29.4\n    \n    # Do math calculation to get the answer\n    answer = purchase_2009 - purchase_2008\n    \n    return answer",
+  "ground_truth": 7.899999999999999,
+  "question_id": "simpshort-testmini-105",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "PKG/2009/page_65.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was total net undeveloped acres expiring for the three year period , in thousands? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_2016 = 257\n    total_2017 = 4533\n    total_2018 = 1018\n    \n    # Do math calculation to get the answer\n    answer = total_2016 + total_2017 + total_2018\n    \n    return answer",
+  "ground_truth": 5808.0,
+  "question_id": "simpshort-testmini-106",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "MRO/2015/page_18.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "acres",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the value of the company's total financing obligations as a percentage of its total purchase obligations? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    financing_obligations = 8868\n    purchase_obligations = 97219\n    \n    # Do math calculation to get the answer\n    answer = (financing_obligations / purchase_obligations) * 100\n    \n    return answer",
+  "ground_truth": 9.121673746901326,
+  "question_id": "simpshort-testmini-107",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "f027451d-00f0-4ac1-8dd4-941404139f04",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the percentage change in accounts payables from 2018 to 2019 year end? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accounts_payable_2019 = -18668\n    accounts_payable_2018 = -9166\n    \n    # Do math calculation to get the answer\n    answer = (accounts_payable_2019 - accounts_payable_2018) / accounts_payable_2018 * 100\n    \n    return answer",
+  "ground_truth": 103.66572114335588,
+  "question_id": "simpshort-testmini-108",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "732c81f8-a16d-4d34-9917-fa98c195feec",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the increase / (decrease) in the primary service units  in net additions(losses) from 2018 to 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_additions_2019 = 16981\n    net_additions_2018 = 20251\n    \n    # Do math calculation to get the answer\n    answer = net_additions_2019 - net_additions_2018\n    \n    return answer",
+  "ground_truth": -3270.0,
+  "question_id": "simpshort-testmini-109",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "f329027f-e65a-402c-908e-21f0a0d25fe0",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "primary service units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "in 2005 what percentage of consumer packaging sales were represented by foodservice net sales? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    foodservice_net_sales_2005 = 437\n    consumer_packaging_sales_2005 = 2245\n    \n    # Do math calculation to get the answer\n    answer = (foodservice_net_sales_2005 / consumer_packaging_sales_2005) * 100\n    \n    return answer",
+  "ground_truth": 19.465478841870823,
+  "question_id": "simpshort-testmini-110",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "IP/2006/page_32.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average total amount falling due after more than one year across 2018 and 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    amount_due_2019 = 3439\n    amount_due_2018 = 2480\n    \n    # Do math calculation to get the answer\n    answer = (amount_due_2019 + amount_due_2018) / 2\n    \n    return answer",
+  "ground_truth": 2959.5,
+  "question_id": "simpshort-testmini-111",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "c07a4e8f-96eb-4b0d-b668-f7d6e64ed707",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average total basic earnings per share for both 2018 and 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    basic_earnings_per_share_2019 = 206.2\n    basic_earnings_per_share_2018 = 132.6\n    \n    # Do math calculation to get the answer\n    answer = (basic_earnings_per_share_2019 + basic_earnings_per_share_2018) / 2\n    \n    return answer",
+  "ground_truth": 169.39999999999998,
+  "question_id": "simpshort-testmini-112",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "d06a5ade-d848-4325-a2a5-8f5ef427d246",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "cents per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the increase / (decrease) in the Statutory federal income tax (benefit) from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    statutory_federal_income_tax_2019 = 14694\n    statutory_federal_income_tax_2018 = 34105\n    \n    # Do math calculation to get the answer\n    answer = statutory_federal_income_tax_2019 - statutory_federal_income_tax_2018\n    \n    return answer",
+  "ground_truth": -19411.0,
+  "question_id": "simpshort-testmini-113",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "1238d807-aa57-48a3-93b6-591873788625",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in the Total net deferred tax assets between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_deferred_tax_assets_2019 = 14158\n    net_deferred_tax_assets_2018 = 18211\n    \n    # Do math calculation to get the answer\n    answer = ((net_deferred_tax_assets_2019 - net_deferred_tax_assets_2018) / net_deferred_tax_assets_2018) * 100\n    \n    return answer",
+  "ground_truth": -22.25577947394432,
+  "question_id": "simpshort-testmini-114",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "07ec204e-3922-4b5c-b1fd-9cb9311a53e5",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage change in fuel surcharge program freight revenue from 2013 to 2014, calculated from the reported dollar amounts? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    fuel_surcharges_2014 = 2.8\n    fuel_surcharges_2013 = 2.6\n\n    # Do math calculation to get the answer\n    change_in_fuel_surcharges = fuel_surcharges_2014 - fuel_surcharges_2013\n    percentage_change = (change_in_fuel_surcharges / fuel_surcharges_2013) * 100\n    \n    return percentage_change",
+  "ground_truth": 7.692307692307682,
+  "question_id": "simpshort-testmini-115",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "UNP/2014/page_25.pdf-4",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was average net sales for space systems in millions from 2013 to 2015? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_sales_2013 = 9288\n    net_sales_2014 = 9202\n    net_sales_2015 = 9105\n\n    # Do math calculation to get the answer\n    answer = (net_sales_2013 + net_sales_2014 + net_sales_2015) / 3\n\n    return answer",
+  "ground_truth": 9198.333333333334,
+  "question_id": "simpshort-testmini-116",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2015/page_56.pdf-4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the increase/ (decrease) in Research and development funding from 2017 to 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    funding_2019 = 132\n    funding_2017 = 65\n    \n    # Do math calculation to get the answer\n    answer = funding_2019 - funding_2017\n    \n    return answer",
+  "ground_truth": 67.0,
+  "question_id": "simpshort-testmini-118",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "cd3367c7-d3bd-440c-8c51-90a6ee95cc77",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average Electricity, heat, steam and cooling purchased for own use (Scope 2) for FY18 and FY19 for UK and Ireland only?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    scope2_FY19 = 27_633\n    scope2_FY18 = 32_389\n    \n    # Do math calculation to get the answer\n    answer = (scope2_FY19 + scope2_FY18) / 2\n    \n    return answer",
+  "ground_truth": 30011.0,
+  "question_id": "simpshort-testmini-119",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "4946fa71-15ec-4d2f-8604-2d1f775950fc",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "tonnes CO2e",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the increase in operating profit margin as adjusted from 2016 to 2017? (in percentage points)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_profit_margin_2017 = 15.7\n    operating_profit_margin_2016 = 15.1\n    \n    # Do math calculation to get the answer\n    answer = operating_profit_margin_2017 - operating_profit_margin_2016\n    \n    return answer",
+  "ground_truth": 0.5999999999999996,
+  "question_id": "simpshort-testmini-120",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "MAS/2018/page_35.pdf-1",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "percentage points",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage of decrease of scheduled long-term debt payments from 2007 to 2011? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    long_term_debt_2007 = 1340\n    long_term_debt_2011 = 607\n    \n    # Do math calculation to get the answer\n    decrease_in_debt = long_term_debt_2007 - long_term_debt_2011\n    percentage_decrease = (decrease_in_debt / long_term_debt_2007) * 100\n    \n    return percentage_decrease",
+  "ground_truth": 54.701492537313435,
+  "question_id": "simpshort-testmini-121",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "MSI/2006/page_61.pdf-1",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in Capital redemption reserve in 2019 from 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    capital_redemption_reserve_2019 = 0.7\n    capital_redemption_reserve_2018 = 0.5\n    \n    # Do math calculation to get the answer\n    answer = capital_redemption_reserve_2019 - capital_redemption_reserve_2018\n    \n    return answer",
+  "ground_truth": 0.19999999999999996,
+  "question_id": "simpshort-testmini-122",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "65ec782c-691e-45df-b541-caecb85154ff",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "GBP",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "in 2018 what was the percent of the total commitments to extend credit and other commitments for home equity lines of credit (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    home_equity_lines_of_credit = 16944\n    total_commitments = 181612\n    \n    # Do math calculation to get the answer\n    answer = (home_equity_lines_of_credit / total_commitments) * 100\n    \n    return answer",
+  "ground_truth": 9.329779970486532,
+  "question_id": "simpshort-testmini-123",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "PNC/2018/page_171.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average Expected term (years) for 2017-2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    term_2019 = 3.9\n    term_2018 = 3.4\n    term_2017 = 7.0\n\n    # Do math calculation to get the answer\n    answer = (term_2019 + term_2018 + term_2017) / 3\n    \n    return answer",
+  "ground_truth": 4.766666666666667,
+  "question_id": "simpshort-testmini-124",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "716a0054-4177-43f6-b320-8de375eb3642",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "years",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the growth rate in rent expense and certain office equipment expense in 2012 compare to 2011? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rent_expense_2011 = 154\n    rent_expense_2012 = 133\n    \n    # Do math calculation to get the answer\n    difference = rent_expense_2012 - rent_expense_2011\n    growth_rate = (difference / rent_expense_2011) * 100\n    \n    return growth_rate",
+  "ground_truth": -13.636363636363635,
+  "question_id": "simpshort-testmini-125",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "BLK/2013/page_125.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what were average backlog at year-end for mfc from 2013 to 2015 in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    backlog_2015 = 15500\n    backlog_2014 = 13300\n    backlog_2013 = 14300\n    years = 3\n\n    # Do math calculation to get the answer\n    answer = (backlog_2015 + backlog_2014 + backlog_2013) / years\n\n    return answer",
+  "ground_truth": 14366.666666666666,
+  "question_id": "simpshort-testmini-126",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2015/page_54.pdf-2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in operating leases between 2024 and 2025? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_lease_2024 = 94\n    operating_lease_2025 = 70\n    \n    # Do math calculation to get the answer\n    answer = ((operating_lease_2025 - operating_lease_2024) / operating_lease_2024) * 100\n    \n    return answer",
+  "ground_truth": -25.53191489361702,
+  "question_id": "simpshort-testmini-127",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "9b71194f-7599-4368-a529-76b0d44359b0",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average Operating income for Fiscal 2018 and 2017? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_income_2018 = 1111\n    operating_income_2017 = 839\n    \n    # Do math calculation to get the answer\n    answer = (operating_income_2018 + operating_income_2017) / 2\n    \n    return answer",
+  "ground_truth": 975.0,
+  "question_id": "simpshort-testmini-128",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "b99d3748-44ec-44e8-9de7-12567ccbd479",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "using the total reported in billions, what percentage of future minimum lease commitments at december 31 , 2006 for all operating leases that have a remaining term of more than one year are due in 2008? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_commitments = 1.1 * 1000\n    commitments_2008 = 254\n    \n    # Do math calculation to get the answer\n    answer = (commitments_2008 / total_commitments) * 100\n    \n    return answer",
+  "ground_truth": 23.09090909090909,
+  "question_id": "simpshort-testmini-129",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2006/page_90.pdf-4",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percent of the benefit related to the effective settlement of tax audits recorded as part of the company recorded an income tax provision for 2007 (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    benefit_related_to_settlement = 41\n    income_tax_provision_2007 = 415\n    \n    # Do math calculation to get the answer\n    answer = (benefit_related_to_settlement / income_tax_provision_2007) * 100\n    \n    return answer",
+  "ground_truth": 9.879518072289157,
+  "question_id": "simpshort-testmini-130",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "IP/2007/page_75.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average of the signed figures on the “Realized losses” line in the table’s own units?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    realized_losses_2019 = -5062\n    realized_losses_2018 = -6533\n    realized_losses_2017 = -18494\n\n    # Do math calculation to get the answer\n    answer = (realized_losses_2019 + realized_losses_2018 + realized_losses_2017) / 3\n    \n    return answer",
+  "ground_truth": -10029.666666666666,
+  "question_id": "simpshort-testmini-131",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "f49252e2-158b-4a79-ac56-d21ea67082a8",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars as reported",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percent of the receivable balances in puerto rico as of december 31 , 2017 was current? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_receivable = 86\n    overdue = 53\n\n    # Do math calculation to get the answer\n    current_receivable = total_receivable - overdue\n    answer = (current_receivable / total_receivable) * 100\n    \n    return answer",
+  "ground_truth": 38.372093023255815,
+  "question_id": "simpshort-testmini-132",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AES/2017/page_175.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total cost of revenue in both 2019 and 2018? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cost_of_revenue_2019 = 48881\n    cost_of_revenue_2018 = 51896\n\n    # Do math calculation to get the answer\n    answer = cost_of_revenue_2019 + cost_of_revenue_2018\n\n    return answer",
+  "ground_truth": 100777.0,
+  "question_id": "simpshort-testmini-133",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "d9eba295-6903-457d-924d-663e41d20b46",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the average value for annual consumer packaging segment sales from 2007 to 2009? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sales_2009 = 3060\n    sales_2008 = 3195\n    sales_2007 = 3015\n\n    # Do math calculation to get the answer (average sales value)\n    answer = (sales_2009 + sales_2008 + sales_2007) / 3\n    \n    return answer",
+  "ground_truth": 3090.0,
+  "question_id": "simpshort-testmini-134",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "IP/2009/page_37.pdf-4",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percent of minimum total assets available for default that was guaranty fund contributions ( 2 ) (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    guaranty_fund_contributions = 2899.5\n    minimum_total_assets = 10973.1\n    \n    # Do math calculation to get the answer\n    answer = (guaranty_fund_contributions / minimum_total_assets) * 100\n    \n    return answer",
+  "ground_truth": 26.42370888809908,
+  "question_id": "simpshort-testmini-135",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "CME/2012/page_70.pdf-3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the percentage change in the Reductions related to a lapse of applicable statute of limitations between 2017 and 2018? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    reductions_2017 = -1102\n    reductions_2018 = -3144\n\n    # Do math calculation to get the answer\n    answer = (reductions_2018 - reductions_2017) / reductions_2017 * 100\n\n    return answer",
+  "ground_truth": 185.2994555353902,
+  "question_id": "simpshort-testmini-136",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "359f9c4c-b405-40e5-88b5-86bfa0069b89",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage change in the rental expense under operating leases from 2004 to 2005 (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rental_expense_2004 = 318\n    rental_expense_2005 = 324\n    \n    # Do math calculation to get the answer\n    difference = rental_expense_2005 - rental_expense_2004\n    percentage_change = (difference / rental_expense_2004) * 100\n    \n    return percentage_change",
+  "ground_truth": 1.8867924528301887,
+  "question_id": "simpshort-testmini-137",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2006/page_90.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the total of u.s . dollar notes issued in 2014 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    us_dollar_notes_1 = 750\n    us_dollar_notes_2 = 750\n    us_dollar_notes_3 = 500\n    \n    # Do math calculation to get the answer\n    answer = us_dollar_notes_1 + us_dollar_notes_2 + us_dollar_notes_3\n    \n    return answer",
+  "ground_truth": 2000.0,
+  "question_id": "simpshort-testmini-138",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "PM/2014/page_67.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the % change in gains reclassified from accumulated other comprehensive income (loss) into revenue from 2017 to 2018? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    gain_2017 = 555\n    gain_2018 = 185\n    \n    # Do math calculation to get the answer\n    answer = ((gain_2018 - gain_2017) / gain_2017) * 100\n    \n    return answer",
+  "ground_truth": -66.66666666666666,
+  "question_id": "simpshort-testmini-139",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "beb114d0-5ff6-452b-ae71-774f70b9cca5",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the fair value of hologic common stock used to acquire suros? (in dollars per share)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    common_stock_value = 106500\n    shares_issued = 2300\n    \n    # Do math calculation to get the answer\n    answer = common_stock_value / shares_issued\n    \n    return answer",
+  "ground_truth": 46.30434782608695,
+  "question_id": "simpshort-testmini-140",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "HOLX/2007/page_129.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the percentage change in Net cash used in investing activities between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_cash_investing_2019 = -97_727\n    net_cash_investing_2018 = -20_876\n    \n    # Do math calculation to get the answer\n    answer = ((net_cash_investing_2019 - net_cash_investing_2018) / net_cash_investing_2018) * 100\n    \n    return answer",
+  "ground_truth": 368.1308679823721,
+  "question_id": "simpshort-testmini-141",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "6f65d33d-c721-45f9-9519-9ea4f5d7e740",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage change in capital expenditures for property , plant and equipment from 2008 to 2009? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    capital_expenditures_2009 = 852\n    capital_expenditures_2008 = 926\n\n    # Calculate the percentage change in capital expenditures\n    difference = capital_expenditures_2009 - capital_expenditures_2008\n    percentage_change = (difference / capital_expenditures_2008) * 100\n    \n    return percentage_change",
+  "ground_truth": -7.991360691144708,
+  "question_id": "simpshort-testmini-142",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "LMT/2010/page_42.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in cash provided by financing activities between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    financing_cash_2019 = 5798\n    financing_cash_2018 = 3624\n    \n    # Do math calculation to get the answer\n    answer = ((financing_cash_2019 - financing_cash_2018) / financing_cash_2018) * 100\n    \n    return answer",
+  "ground_truth": 59.98896247240618,
+  "question_id": "simpshort-testmini-143",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "06dfc869-b3e2-446e-9b9a-1b2374c63c04",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "in 2017 what was the debt to equity based on the 2017 actual asset allocation (in percentage)",
+  "python_solution": "def solution():\n    debt = 70\n    equity = 30\n    answer = debt / equity * 100\n    return answer",
+  "ground_truth": 233.33333333333334,
+  "question_id": "simpshort-testmini-144",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "RSG/2017/page_138.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the average payment volume per transaction for jcb? (in US dollars)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    payment_volume = 55\n    transactions = 0.6\n    \n    # Do math calculation to get the answer\n    answer = payment_volume / transactions\n    \n    return answer",
+  "ground_truth": 91.66666666666667,
+  "question_id": "simpshort-testmini-145",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "V/2008/page_17.pdf-2",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per transaction",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the long-term retail/hnw in americas as a percentage of the total long-term retail/hnw, calculated from the dollar amounts in millions? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    americas_long_term_retail_hnw = 298024\n    total_long_term_retail_hnw = 403484\n    \n    # Do math calculation to get the answer\n    answer = (americas_long_term_retail_hnw / total_long_term_retail_hnw) * 100\n    \n    return answer",
+  "ground_truth": 73.86265626394108,
+  "question_id": "simpshort-testmini-146",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "BLK/2012/page_37.pdf-1",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percentage of the total cash purchase price net of cash acquired was represented by goodwill? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    goodwill_value = 258.9\n    total_cash_purchase_price_net_of_cash_acquired = 320.1\n\n    # Do math calculation to get the answer\n    answer = (goodwill_value / total_cash_purchase_price_net_of_cash_acquired) * 100\n    \n    return answer",
+  "ground_truth": 80.88097469540767,
+  "question_id": "simpshort-testmini-147",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "EW/2016/page_79.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the ratio (in percentage) of total notes payable to total capital lease obligations? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    notes_payable = 1.0\n    capital_lease_obligations = 165.4\n\n    # Do math calculation to get the answer\n    answer = (notes_payable / capital_lease_obligations) * 100\n    \n    return answer",
+  "ground_truth": 0.6045949214026602,
+  "question_id": "simpshort-testmini-148",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "ff90c9d7-de34-46da-a7b2-c7c2747fab0a",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage growth in sales of cabinets from 2016 to 2017 (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sales_2017 = 2467.1\n    sales_2016 = 2397.8\n    \n    # Do math calculation to get the answer\n    difference = sales_2017 - sales_2016\n    answer = (difference / sales_2016) * 100\n    \n    return answer",
+  "ground_truth": 2.8901493035282226,
+  "question_id": "simpshort-testmini-149",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "FBHS/2017/page_23.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage change in total liabilities for litigation settlements from 2006 to 2007? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2006 = 476915\n    balance_2007 = 404436\n    \n    # Do math calculation to get the answer\n    change = balance_2007 - balance_2006\n    percentage_change = (change / balance_2006) * 100\n    \n    return percentage_change",
+  "ground_truth": -15.197467053877526,
+  "question_id": "simpshort-testmini-150",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MA/2008/page_126.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the total possible purchase price for impella including potential contingent payments , in millions? (in million)",
+  "python_solution": "def solution():\n    initial_purchase_price = 45.1\n    contingent_payment_made = 5.6\n    maximum_additional_payments = 11.2\n    answer = initial_purchase_price + contingent_payment_made + maximum_additional_payments\n    return answer",
+  "ground_truth": 61.900000000000006,
+  "question_id": "simpshort-testmini-151",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ABMD/2007/page_52.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "for us federal purposes , how many tax years are covered by the irs appeals review and the substantially completed irs field examination combined? (in years)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    start_year = 1999\n    end_year = 2008\n    \n    # Do math calculation to get the answer\n    answer = end_year - start_year + 1\n    \n    return answer",
+  "ground_truth": 10.0,
+  "question_id": "simpshort-testmini-152",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MS/2014/page_292.pdf-1",
+  "question_revised": true,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "years",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "in 2007 what was the percent of the retained interest of the total principal amount of beneficial interests (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    retained_interest = 412\n    total_principal_amount = 20048\n    \n    # Do math calculation to get the answer\n    answer = (retained_interest / total_principal_amount) * 100\n    \n    return answer",
+  "ground_truth": 2.0550678371907423,
+  "question_id": "simpshort-testmini-153",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "JPM/2007/page_147.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage change in net revenue in 2010 (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_revenue_change_1 = 18.9\n    net_revenue_change_2 = -0.3\n    net_revenue_2009 = 536.7\n    \n    # Do math calculation to get the answer\n    net_revenue_change = net_revenue_change_1 + net_revenue_change_2\n    new_net_revenue = net_revenue_2009 + net_revenue_change\n    percentage_change = (net_revenue_change / net_revenue_2009) * 100\n    \n    return percentage_change",
+  "ground_truth": 3.4656232532140856,
+  "question_id": "simpshort-testmini-154",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "ETR/2011/page_341.pdf-2",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the Consumer Cyber Safety segment’s total net revenue for fiscal 2018 and 2017 combined? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_revenue_2018 = 2280\n    net_revenue_2017 = 1664\n    \n    # Do math calculation to get the answer\n    answer = net_revenue_2018 + net_revenue_2017\n    \n    return answer",
+  "ground_truth": 3944.0,
+  "question_id": "simpshort-testmini-155",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "15cd82e8-7fe9-4529-a44f-eca0ce5137fb",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "in 2017 what was the percent of the common stock authorized that was issued and outstanding for the class a common stock (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    issued_and_outstanding = 339235\n    authorized = 1000000\n    \n    # Do math calculation to get the answer\n    answer = (issued_and_outstanding / authorized) * 100\n    \n    return answer",
+  "ground_truth": 33.923500000000004,
+  "question_id": "simpshort-testmini-156",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "CME/2017/page_97.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in the net investment in finance lease from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_investment_2019 = 0.8\n    net_investment_2018 = 1.2\n\n    # Do math calculation to get the answer\n    answer = (net_investment_2019 - net_investment_2018) / net_investment_2018 * 100\n\n    return answer",
+  "ground_truth": -33.33333333333333,
+  "question_id": "simpshort-testmini-157",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "54dd0e9e-c525-4bea-8bd7-b292e9dd9be3",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total exercise price of outstanding stock options on September 30, 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    number_of_shares = 1686902\n    price_per_share = 7.00\n    \n    # Do math calculation to get the answer\n    answer = number_of_shares * price_per_share\n    \n    return answer",
+  "ground_truth": 11808314.0,
+  "question_id": "simpshort-testmini-158",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "741f8b2e-9312-4426-893d-69b99fab247b",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in the amount of operating leases in 2021 from 2020? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_lease_2020 = 460\n    operating_lease_2021 = 361\n\n    # Do math calculation to get the answer\n    answer = ((operating_lease_2021 - operating_lease_2020) / operating_lease_2020) * 100\n    \n    return answer",
+  "ground_truth": -21.521739130434785,
+  "question_id": "simpshort-testmini-159",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "edfd8e56-88a7-402a-bd78-b867bf509fa8",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percentage of total future minimum operating lease payments for leases with remaining terms greater than one year are due in 2010? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    lease_payment_2010 = 35269\n    total_lease_payments = 249038\n\n    # Do math calculation to get the answer\n    answer = (lease_payment_2010 / total_lease_payments) * 100\n\n    return answer",
+  "ground_truth": 14.162095744424546,
+  "question_id": "simpshort-testmini-160",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "FIS/2007/page_94.pdf-4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the increase / (decrease) in the contractual obligation for operating leases from 2020 to 2021-2022? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_leases_2020 = 4143\n    operating_leases_2021_2022 = 7111\n\n    # Do math calculation to get the answer\n    answer = operating_leases_2021_2022 - operating_leases_2020\n\n    return answer",
+  "ground_truth": 2968.0,
+  "question_id": "simpshort-testmini-161",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "e1ae4755-8038-4862-9f2f-b4197f9f2159",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "by what percentage did the average wti crude oil benchmark decrease from 2007 to 2009? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    wti_2009 = 62.09\n    wti_2007 = 72.41\n    \n    # Do math calculation to get the answer\n    difference = wti_2007 - wti_2009\n    answer = (difference / wti_2007) * 100\n    \n    return answer",
+  "ground_truth": 14.252175113934532,
+  "question_id": "simpshort-testmini-163",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MRO/2009/page_56.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What were the total operating expenses, including cost of revenue, in 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue = 125843\n    operating_income = 42959\n    \n    # Do math calculation to get the answer\n    answer = revenue - operating_income\n    \n    return answer",
+  "ground_truth": 82884.0,
+  "question_id": "simpshort-testmini-164",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "f6ccfc15-3970-467d-b83e-e2ce0ff365e3",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in total revenue between 2018 and 2019, calculated from the dollar amounts? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2019 = 51904\n    revenue_2018 = 49330\n    \n    # Do math calculation to get the answer\n    answer = (revenue_2019 - revenue_2018) / revenue_2018 * 100\n    \n    return answer",
+  "ground_truth": 5.217920129738496,
+  "question_id": "simpshort-testmini-165",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "7913db38-8477-42e8-a477-c89010e42912",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in Earnings before interest and taxes EBIT in 2018/2019 from 2017/2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    EBIT_2017_2018 = 713\n    EBIT_2018_2019 = 828\n\n    # Do math calculation to get the answer\n    answer = EBIT_2018_2019 - EBIT_2017_2018\n\n    return answer",
+  "ground_truth": 115.0,
+  "question_id": "simpshort-testmini-166",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "405f18a8-803b-4f68-be49-7490b74b3697",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "based on the information provided what is the ratio of the post retirement benefit obligation to the service and interest one-point percentage increase (in percentage)",
+  "python_solution": "def solution():\n    obligation_effect = 72238\n    service_and_interest_effect = 7367\n    answer = obligation_effect / service_and_interest_effect * 100\n    return answer",
+  "ground_truth": 980.5619655219222,
+  "question_id": "simpshort-testmini-167",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AWK/2013/page_132.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in Total interest expense, net presented in the consolidated statements of income in which the effects of cash flow hedges are recorded between 2017 and 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_interest_expense_2017 = 140\n    total_interest_expense_2018 = 138\n\n    # Do math calculation to get the answer\n    answer = total_interest_expense_2018 - total_interest_expense_2017\n    \n    return answer",
+  "ground_truth": -2.0,
+  "question_id": "simpshort-testmini-168",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "147f7c09-a627-4719-93ad-33661b5a4543",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percentage cumulative total shareholder return for ball corporation for the five year period ending 12/31/10? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    final_value = 178.93\n    initial_value = 100.00\n    \n    # Do math calculation to get the answer\n    answer = ((final_value - initial_value) / initial_value) * 100\n    \n    return answer",
+  "ground_truth": 78.93,
+  "question_id": "simpshort-testmini-169",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "BLL/2010/page_28.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "for the sale of the 19 percent outside-operated interest in the corrib natural gas development offshore ireland , what is the total expected proceeds in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    const_100 = 100\n    const_135 = 135\n    \n    # Do math calculation to get the answer\n    answer = const_100 + const_135\n    \n    return answer",
+  "ground_truth": 235.0,
+  "question_id": "simpshort-testmini-170",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MRO/2011/page_73.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average RSUs vested? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rsus_vested_2019 = 428\n    rsus_vested_2018 = 381\n    rsus_vested_2017 = 463\n    \n    # Do math calculation to get the answer\n    answer = (rsus_vested_2019 + rsus_vested_2018 + rsus_vested_2017) / 3\n    \n    return answer",
+  "ground_truth": 424.0,
+  "question_id": "simpshort-testmini-171",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "99f83ba7-2e57-44d8-ac0a-64ab3e9c7b47",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the percentage change in Other for deferred tax assets? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    other_2019 = 577\n    other_2018 = 553\n    \n    # Do math calculation to get the answer\n    answer = ((other_2019 - other_2018) / other_2018) * 100\n    \n    return answer",
+  "ground_truth": 4.3399638336347195,
+  "question_id": "simpshort-testmini-172",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "2b77bd1e-17ee-4f74-9fb7-7cc4ad5142dd",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in average price paid per share between the first to second month period?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    average_price_paid_second_month = 65.53\n    average_price_paid_first_month = 64.77\n    \n    # Do math calculation to get the answer\n    answer = average_price_paid_second_month - average_price_paid_first_month\n    \n    return answer",
+  "ground_truth": 0.7600000000000051,
+  "question_id": "simpshort-testmini-173",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "f2f39c26-9c31-4b39-b9c1-d5b4508736d6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total net cash provided by all cash flow related activities from 2017 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_2019 = 5121\n    cash_2018 = -5946\n    cash_2017 = 17592\n\n    # Do math calculation to get the answer\n    answer = cash_2019 + cash_2018 + cash_2017\n\n    return answer",
+  "ground_truth": 16767.0,
+  "question_id": "simpshort-testmini-174",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "9238f11f-18d1-416b-ad2d-2692229c8d3a",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the change in the beginning balance between fiscal years 2019 and 2018? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    beginning_balance_2019 = 1264\n    beginning_balance_2018 = 1626\n    \n    # Do math calculation to get the answer\n    answer = beginning_balance_2019 - beginning_balance_2018\n    \n    return answer",
+  "ground_truth": -362.0,
+  "question_id": "simpshort-testmini-175",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "d9df199c-72ec-4ca6-89b3-1f3903f823cf",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the change in weighted-average shares for diluted eps from 2016 to 2017 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    weighted_average_shares_2017 = 1553\n    weighted_average_shares_2016 = 1551\n    \n    # Do math calculation to get the answer\n    answer = weighted_average_shares_2017 - weighted_average_shares_2016\n    \n    return answer",
+  "ground_truth": 2.0,
+  "question_id": "simpshort-testmini-176",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "PM/2017/page_99.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "shares",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in Property, Plant, and Equipment, Net in 2019 from 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    property_plant_equipment_net_2019 = 3574\n    property_plant_equipment_net_2018 = 3497\n    \n    # Do math calculation to get the answer\n    answer = property_plant_equipment_net_2019 - property_plant_equipment_net_2018\n    \n    return answer",
+  "ground_truth": 77.0,
+  "question_id": "simpshort-testmini-177",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "a8b031ed-58ec-418a-a229-89ad5444a6bb",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what percentage of total inventories is comprised of finished goods in 2008? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    finished_goods = 1179.1\n    total_inventories = 1931.5\n\n    # Do math calculation to get the answer\n    answer = (finished_goods / total_inventories) * 100\n    \n    return answer",
+  "ground_truth": 61.045819311416,
+  "question_id": "simpshort-testmini-178",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "finqa",
+  "original_question_id": "CAG/2008/page_75.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was change in millions for the estimated sensitivity to a one basis point increase in credit spreads on derivatives ( including hedges ) between 2017 and 2016? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    credit_spread_sensitivity_2017 = 3\n    credit_spread_sensitivity_2016 = 2\n    \n    # Do math calculation to get the answer\n    answer = credit_spread_sensitivity_2017 - credit_spread_sensitivity_2016\n    \n    return answer",
+  "ground_truth": 1.0,
+  "question_id": "simpshort-testmini-179",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "GS/2017/page_106.pdf-4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in sales between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sales_2019 = 788948\n    sales_2018 = 718892\n    \n    # Do math calculation to get the answer\n    answer = sales_2019 - sales_2018\n    \n    return answer",
+  "ground_truth": 70056.0,
+  "question_id": "simpshort-testmini-180",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "096680e3-c65a-49cc-9339-55abdafd4a38",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the total equity of the acquisation as of December 31, 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_assets = 545.8\n    total_liabilities = 100.1\n\n    # Do math calculation to get the answer\n    answer = total_assets - total_liabilities\n\n    return answer",
+  "ground_truth": 445.69999999999993,
+  "question_id": "simpshort-testmini-181",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "9332c840-68f6-43e1-a06c-902dae3fef81",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the sum of all Income tax net operating loss carryforwards? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    domestic_state = 57299\n    foreign = 565609\n    \n    # Do math calculation to get the answer\n    answer = domestic_state + foreign\n    \n    return answer",
+  "ground_truth": 622908.0,
+  "question_id": "simpshort-testmini-182",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "ca5ace26-609f-4199-b5a0-68ccf25ba98e",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what amount of long-term debt is due in the next 24 months for entergy corporation as of december 31 , 2013 , in millions? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    debt_2014 = 385373\n    debt_2015 = 1110566\n    \n    # Do math calculation to get the answer\n    answer = (debt_2014 + debt_2015) / 1000\n    \n    return answer",
+  "ground_truth": 1495.939,
+  "question_id": "simpshort-testmini-183",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "ETR/2013/page_118.pdf-3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the total return of the kbw bank index over the above refernced five year period? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    final_value_kbw = 189.69\n    initial_value = 100\n\n    # Do math calculation to get the answer\n    total_return = ((final_value_kbw - initial_value) / initial_value) * 100\n    \n    return total_return",
+  "ground_truth": 89.69,
+  "question_id": "simpshort-testmini-184",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "JPM/2014/page_65.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage change in weighted average discount rate for postretirement plans from 2017 to 2018? (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    postretirement_rate_2018 = 3.97\n    postretirement_rate_2017 = 3.79\n\n    # Do math calculation to get the answer\n    difference = postretirement_rate_2018 - postretirement_rate_2017\n    answer = (difference / postretirement_rate_2017) * 100\n    \n    return answer",
+  "ground_truth": 4.749340369393145,
+  "question_id": "simpshort-testmini-185",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "PM/2018/page_31.pdf-2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in total income from continuing operations between 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    income_2019 = 66.1\n    income_2018 = 62.9\n\n    # Do math calculation to get the answer\n    answer = ((income_2019 - income_2018) / income_2018) * 100\n\n    return answer",
+  "ground_truth": 5.087440381558022,
+  "question_id": "simpshort-testmini-186",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "74f778d2-8a07-4b39-92d9-4a3c36af6f50",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average Tax exempt interest income? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    tax_exempt_interest_income_2019 = -197\n    tax_exempt_interest_income_2018 = -101\n    tax_exempt_interest_income_2017 = -206\n\n    # Do math calculation to get the answer\n    answer = (tax_exempt_interest_income_2019 + tax_exempt_interest_income_2018 + tax_exempt_interest_income_2017) / 3\n    \n    return answer",
+  "ground_truth": -168.0,
+  "question_id": "simpshort-testmini-187",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "ef9d4839-5277-4614-bb73-f902fd8a38b6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in the net sales from the United Kingdom between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_sales_2019 = 99825\n    net_sales_2018 = 91426\n    \n    # Do math calculation to get the answer\n    answer = net_sales_2019 - net_sales_2018\n    \n    return answer",
+  "ground_truth": 8399.0,
+  "question_id": "simpshort-testmini-188",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "27a2fcde-d7aa-4fd6-af85-cbff18d62cd9",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the increase/ (decrease) in Cash dividends within Appropriation of earnings from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_dividends_2018 = 6916105\n    cash_dividends_2019 = 9765155\n\n    # Do math calculation to get the answer\n    answer = cash_dividends_2019 - cash_dividends_2018\n    \n    return answer",
+  "ground_truth": 2849050.0,
+  "question_id": "simpshort-testmini-189",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "b4aabd48-5010-425f-be30-c63f1c648c85",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "TWD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "for revisions of previous estimates , what was the impact in mmboe resulting from an increase in drilling programs in u.s . resource plays and an increase in discontinued operations due to technical reevaluation and lower royalty percentages related to lower realized prices? (in mmboe)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    drilling_programs_increase = 105\n    discontinued_operations_increase = 67\n    \n    # Do math calculation to get the answer\n    answer = drilling_programs_increase + discontinued_operations_increase\n    \n    return answer",
+  "ground_truth": 172.0,
+  "question_id": "simpshort-testmini-190",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MRO/2017/page_111.pdf-1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "BOE",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the total deferred revenue at the end of the period? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    current_deferred_revenue = 4483\n    non_current_deferred_revenue = 3444\n    \n    # Do math calculation to get the answer\n    answer = current_deferred_revenue + non_current_deferred_revenue\n    \n    return answer",
+  "ground_truth": 7927.0,
+  "question_id": "simpshort-testmini-191",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "7b6c7193-cb2b-47b7-86e9-1c01771a9dac",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the total federal tax expense between 2017 to 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    federal_expense_2017 = 26\n    federal_benefit_2018 = 13\n    federal_expense_2019 = 3\n\n    # Do math calculation to get the answer\n    answer = federal_expense_2017 - federal_benefit_2018 + federal_expense_2019\n\n    return answer",
+  "ground_truth": 16.0,
+  "question_id": "simpshort-testmini-192",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "68107102-0fdc-4e64-850f-8eda6bcc892a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average Bell Canada debentures for 2018 and 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    bell_debentures_2019 = 53\n    bell_debentures_2018 = 68\n    \n    # Do math calculation to get the answer\n    answer = (bell_debentures_2019 + bell_debentures_2018) / 2\n    \n    return answer",
+  "ground_truth": 60.5,
+  "question_id": "simpshort-testmini-193",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "aef42c33-65c0-40a3-92e7-fefd107aacdb",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the total number of PSUs granted in April and December 2019 altogether?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    april_PSUs = 346453\n    december_PSUs = 375000\n\n    # Do math calculation to get the answer\n    answer = april_PSUs + december_PSUs\n\n    return answer",
+  "ground_truth": 721453.0,
+  "question_id": "simpshort-testmini-194",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tatqa",
+  "original_question_id": "0387cbd4-ca2d-46d5-a765-36a393525af8",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "PSUs",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the absolute value of total non-USD denominated monetary liabilities as at 31 December 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    non_usd_liabilities_current = 14_732\n    non_usd_liabilities_non_current = 5_739\n\n    # Do math calculation to get the answer\n    answer = non_usd_liabilities_current + non_usd_liabilities_non_current\n\n    return answer",
+  "ground_truth": 20471.0,
+  "question_id": "simpshort-testmini-195",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "aab66af5-afb9-4f2f-b45b-68f16542760b",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "RMB",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "in 2009 what were the company’s implied consolidated net sales in billions using the Mobile Devices sales figure reported in billions? (in billion)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_sales = 7.1\n    percentage = 0.32\n    \n    # Do math calculation to get the answer\n    answer = net_sales / percentage\n    \n    return answer",
+  "ground_truth": 22.1875,
+  "question_id": "simpshort-testmini-196",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "MSI/2009/page_65.pdf-1",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "billion",
+  "scale_stated": true
+ },
+ {
+  "question": "in 2005 what was the percentage of the federal nol set to expire between 2016 to 2020 (in percentage)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    federal_nol_2016_to_2020 = 397691\n    total_federal_nol = 2157503\n    \n    # Do math calculation to get the answer\n    answer = (federal_nol_2016_to_2020 / total_federal_nol) * 100\n    \n    return answer",
+  "ground_truth": 18.432929177850507,
+  "question_id": "simpshort-testmini-197",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "finqa",
+  "original_question_id": "AMT/2005/page_105.pdf-1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the change in net profit from FY2018 to FY2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_profit_2019 = -9819\n    net_profit_2018 = 6639\n    \n    # Do math calculation to get the answer\n    answer = net_profit_2019 - net_profit_2018\n    \n    return answer",
+  "ground_truth": -16458.0,
+  "question_id": "simpshort-testmini-199",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tatqa",
+  "original_question_id": "64c902c6-f426-4432-84b3-c10b3065716f",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ }
+]

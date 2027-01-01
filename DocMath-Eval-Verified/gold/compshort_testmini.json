@@ -1,0 +1,3766 @@
+[
+ {
+  "question": "What would be the difference between the payments due by Year 1 between Interest obligations and operating lease obligations if interest obligations were $10,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_obligations = 10000\n    operating_lease_obligations = 10898\n    \n    # Do math calculation to get the answer\n    answer = operating_lease_obligations - interest_obligations\n    \n    return answer",
+  "ground_truth": 898.0,
+  "question_id": "compshort-testmini-0",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "527f4b48b2da778761bb2f62f0f6df41",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the change in furniture and fixtures between 2018 and 2019 be if furniture and fixtures were $5,000 thousand in 2018 instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    furniture_fixtures_2019 = 6096\n    furniture_fixtures_2018_modified = 5000\n\n    # Do math calculation to get the answer\n    answer = furniture_fixtures_2019 - furniture_fixtures_2018_modified\n\n    return answer",
+  "ground_truth": 1096.0,
+  "question_id": "compshort-testmini-1",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "87b748f7cc9e05cda3f56293ed62a456",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is Accenture's average share price paid per share for June and July of 2019 if the number of shares bought in July is 400,000 instead?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    shares_june = 801659\n    price_june = 183.18\n    shares_july = 400000\n    price_july = 194.65\n\n    # Do math calculation to get the answer\n    answer = (shares_june * price_june + shares_july * price_july) / (shares_june + shares_july)\n    \n    return answer",
+  "ground_truth": 186.99805487247215,
+  "question_id": "compshort-testmini-2",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "31afbf52cfaaa186bb77f1835b803e04",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in net property and equipment from International regions between 2017 and 2018 if net property and equipment from international regions in 2018 was $700 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    international_property_and_equipment_2018 = 700\n    international_property_and_equipment_2017 = 611\n    \n    # Do math calculation to get the answer\n    answer = international_property_and_equipment_2018 - international_property_and_equipment_2017\n    \n    return answer",
+  "ground_truth": 89.0,
+  "question_id": "compshort-testmini-3",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "5594e2ddb70fe5004a5edf7bb4c0b2a4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What's the total revenue in 2019 if the percentage of total cost of revenue is 50% ? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_cost_of_revenues = 712530\n    percentage_of_cost_of_revenues = 50\n    \n    # Do math calculation to get the answer\n    answer = (total_cost_of_revenues * 100) / percentage_of_cost_of_revenues\n    \n    return answer",
+  "ground_truth": 1425060.0,
+  "question_id": "compshort-testmini-4",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "7a768bf0079f4ab2113e9db0f1f40ecf",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in the balance of software solutions between 2017 and 2018 if the balance in 2017 was $2,000 million instead and the 2018 balance stayed as reported? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2017 = 2000\n    balance_2018 = 2157.6\n    \n    # Do math calculation to get the answer\n    answer = balance_2018 - balance_2017\n    \n    return answer",
+  "ground_truth": 157.5999999999999,
+  "question_id": "compshort-testmini-5",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "9ff33dbf79a6ccde3ba324646aed2e16",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the reported 2019 amount for Gas and Power increased by 10%, what is the revised increase / (decrease) from 2018 to 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    gas_and_power_2019 = 679\n    gas_and_power_2018 = 722\n    increase_percentage = 0.1\n\n    # Do math calculation to get the answer\n    revised_gas_and_power_2019 = gas_and_power_2019 * (1 + increase_percentage)\n    answer = revised_gas_and_power_2019 - gas_and_power_2018\n\n    return answer",
+  "ground_truth": 24.90000000000009,
+  "question_id": "compshort-testmini-6",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "8bbd59500cf1029950012d27ade429fa",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the average non-GAAP gross profit for the 3 year period from 2017 to 2019, if the non-GAAP gross profit in 2019 was 165,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    gross_profit_2019 = 165000\n    gross_profit_2018 = 163376\n    gross_profit_2017 = 153849\n\n    # Do math calculation to get the answer\n    answer = (gross_profit_2019 + gross_profit_2018 + gross_profit_2017) / 3\n\n    return answer",
+  "ground_truth": 160741.66666666666,
+  "question_id": "compshort-testmini-7",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "d6a37f2ae9cebc3107b440e1b2d2dfd0",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in total vessel operating and supervision costs from 2018 to 2019 if the total cost in 2019 was 135,273 thousand? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_cost_2018 = 128084\n    total_cost_2019 = 135273\n    \n    # Do math calculation to get the answer\n    percentage_change = (total_cost_2019 - total_cost_2018) / total_cost_2018 * 100\n    \n    return percentage_change",
+  "ground_truth": 5.612722900596483,
+  "question_id": "compshort-testmini-8",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "7a5eae5b29fa88a149a1b5a85ea95c91",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the combined balance of the asset accounts shown in the ASC 606 disclosure at February 28, 2018 if other assets were now $20,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    prepaid_expenses_and_other_current_assets = 12000\n    deferred_income_tax_assets = 31581\n    other_assets = 20000\n    \n    # Do math calculation to get the answer\n    answer = prepaid_expenses_and_other_current_assets + deferred_income_tax_assets + other_assets\n    \n    return answer",
+  "ground_truth": 63581.0,
+  "question_id": "compshort-testmini-9",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "080b7731380249d5f562f00f9190a078",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the balance of capped call between fiscal year ended June 30, 2018 and 2019 if the value in fiscal year 2018 was $150,000 thousand instead and the 2019 balance remained as reported? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2018 = 150000\n    balance_2019 = 214597\n    \n    # Do math calculation to get the answer\n    answer = (balance_2019 - balance_2018) / balance_2018 * 100\n    \n    return answer",
+  "ground_truth": 43.06466666666667,
+  "question_id": "compshort-testmini-10",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "271aff5d9cde62ba1425931558c5da8d",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in total goodwill in 2019 from 2018 be if the amount in 2019 was 420.0 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    goodwill_2019 = 420.0\n    goodwill_2018 = 368.0\n\n    # Do math calculation to get the answer\n    answer = goodwill_2019 - goodwill_2018\n    \n    return answer",
+  "ground_truth": 52.0,
+  "question_id": "compshort-testmini-11",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "5486903c16b6b1c007c60b817d6a7637",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "GBP",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in Other stock-based compensation expenses between 2017 and 2018 if Other stock-based compensation expenses in 2017 was $7,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    other_2018 = 7538\n    other_2017 = 7000\n    \n    # Do math calculation to get the answer\n    answer = other_2018 - other_2017\n    \n    return answer",
+  "ground_truth": 538.0,
+  "question_id": "compshort-testmini-12",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "7fd3a47c139cea9ba93ce61d9c971bdb",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Contract liabilities and other liabilities assumed in 2019 is (2,051) thousand what is the revised increase / (decrease)? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    contract_liabilities_assumed_2019 = -2051\n    contract_liabilities_assumed_2018 = -3322\n    \n    # Do math calculation to get the answer\n    answer = contract_liabilities_assumed_2019 - contract_liabilities_assumed_2018\n    \n    return answer",
+  "ground_truth": 1271.0,
+  "question_id": "compshort-testmini-13",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "2e8e37057b00630f6dd0d7deac432ac5",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "CAD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If accounts receivable, net in 2019 was 140,000 thousands, what would be the accounts receivable, net increase / (decrease) from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accounts_receivable_2019 = 140000\n    accounts_receivable_2018 = 133136\n    \n    # Do math calculation to get the answer\n    answer = accounts_receivable_2019 - accounts_receivable_2018\n    \n    return answer",
+  "ground_truth": 6864.0,
+  "question_id": "compshort-testmini-14",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "bdcb2570a0dce676c53c6b9b3bc2aa10",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the average risk-free interest rate for the 3 year period from 2017 to 2019, if the risk-free interest rate for 2017 was 1.5% instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rf_rate_2019 = 2.3\n    rf_rate_2018 = 1.9\n    rf_rate_2017 = 1.5\n    start_year = 2017\n    end_year = 2019\n\n    # Do math calculation to get the answer\n    answer = (rf_rate_2019 + rf_rate_2018 + rf_rate_2017) / (end_year - start_year + 1)\n\n    return answer",
+  "ground_truth": 1.8999999999999997,
+  "question_id": "compshort-testmini-15",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "56686d045dcec9007a1ec1a782e18656",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in the stock options and warrants between 2018 and 2019 if the amount in 2019 is increased by 10%? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    stock_options_warrants_2019 = 420\n    stock_options_warrants_2018 = 214\n    increase_percentage = 0.1\n\n    # Do math calculation to get the answer\n    stock_options_warrants_2019_new = stock_options_warrants_2019 * (1 + increase_percentage)\n    change = stock_options_warrants_2019_new - stock_options_warrants_2018\n    percentage_change = (change / stock_options_warrants_2018) * 100\n\n    return percentage_change",
+  "ground_truth": 115.88785046728975,
+  "question_id": "compshort-testmini-16",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "3c66b46566401d8b7c037dcff6a64863",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the difference in the total remuneration for Key Management Personnel of the Group between 2018 and 2019 if the total remuneration in 2019 is 22,000,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    remuneration_2019 = 22000000\n    remuneration_2018 = 21249326\n\n    # Do math calculation to get the answer\n    answer = remuneration_2019 - remuneration_2018\n\n    return answer",
+  "ground_truth": 750674.0,
+  "question_id": "compshort-testmini-17",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "87c1c2e6175bc904e4794916147a5552",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in accounts payable from 2018 to 2019 if accounts payable in 2019 was 130,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accounts_payable_2018 = 80640\n    accounts_payable_2019 = 130000\n    \n    # Do math calculation to get the answer\n    answer = accounts_payable_2019 - accounts_payable_2018\n    \n    return answer",
+  "ground_truth": 49360.0,
+  "question_id": "compshort-testmini-18",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "25c72a08ff5d1459b44348a15253f0b9",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "monetary units as reported",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Sales Mix of Software in 2019 increased to 157,699 thousand, what would be the revised change between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    software_sales_2019 = 157699\n    software_sales_2018 = 107363\n    \n    # Do math calculation to get the answer\n    answer = software_sales_2019 - software_sales_2018\n    \n    return answer",
+  "ground_truth": 50336.0,
+  "question_id": "compshort-testmini-19",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "d38f58eb24389b005e6925299744a113",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Accrued expenses and deferred revenue in 2019 reduced to 7,478 thousand what would be the increase/ (decrease) in Accrued expenses and deferred revenue from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accrued_expenses_deferred_revenue_2019 = 7478\n    accrued_expenses_deferred_revenue_2018 = 12848\n    \n    # Do math calculation to get the answer\n    answer = accrued_expenses_deferred_revenue_2019 - accrued_expenses_deferred_revenue_2018\n    \n    return answer",
+  "ground_truth": -5370.0,
+  "question_id": "compshort-testmini-20",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "5b7007683715ec187b8ee746a7c9cea7",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in basic EPS from 2018 to 2019 if the amount was 0.59 in 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    basic_EPS_2018 = 0.47\n    basic_EPS_2019 = 0.59\n    \n    # Do math calculation to get the answer\n    answer = basic_EPS_2019 - basic_EPS_2018\n    \n    return answer",
+  "ground_truth": 0.12,
+  "question_id": "compshort-testmini-21",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "2964ca91b5f58c44503cfed189c4a11f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If 2019 second quarter high was 15.22, what would be the increase / (decrease) in the 2019 second quarter between low and high?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    second_quarter_high = 15.22\n    second_quarter_low = 14.72\n    \n    # Do math calculation to get the answer\n    answer = second_quarter_high - second_quarter_low\n    \n    return answer",
+  "ground_truth": 0.5,
+  "question_id": "compshort-testmini-22",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "bc285065093dad188aa01a5a590956f6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total Adjusted EBITDA for Telematics Systems and Software & Subscription Services in 2019 if adjusted EBITDA for Telematics Systems was $30,000 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    telematics_systems_adjusted_EBITDA = 30000\n    software_subscription_services_adjusted_EBITDA = 13093\n    \n    # Do math calculation to get the answer\n    answer = telematics_systems_adjusted_EBITDA + software_subscription_services_adjusted_EBITDA\n    \n    return answer",
+  "ground_truth": 43093.0,
+  "question_id": "compshort-testmini-23",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "318f5654481fc5ce348269238cb6690c",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in the Balance as of 31 December from 2018 to 2019 be if the amount in 2019 was $6.0 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2018 = 7.5\n    new_balance_2019 = 6.0\n\n    # Do math calculation to get the answer\n    answer = ((new_balance_2019 - balance_2018) / balance_2018) * 100\n    \n    return answer",
+  "ground_truth": -20.0,
+  "question_id": "compshort-testmini-24",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "0850bc2e7b56c2ba81c98811387814a7",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the total share of annual sales for the second half of the year if the fourth quarter’s share goes up by 2 percentage points and the third quarter’s share stays unchanged? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    third_quarter_share = 25\n    fourth_quarter_share = 29\n    increase_in_fourth_quarter = 2\n\n    # Do math calculation to get the answer\n    answer = third_quarter_share + fourth_quarter_share + increase_in_fourth_quarter\n\n    return answer",
+  "ground_truth": 56.0,
+  "question_id": "compshort-testmini-25",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "90db2c7fd7ce318eaa58cc4721cd6e5c",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the value of the 2018 accrued bonus as a percentage of the 2018 total accrued expenses if the total was increased by 10,000 thousand? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accrued_bonus_2018 = 10766\n    total_accrued_expenses_2018 = 42101\n    additional_expenses = 10000\n    \n    # Do math calculation to get the answer\n    answer = (accrued_bonus_2018 / (total_accrued_expenses_2018 + additional_expenses)) * 100\n    \n    return answer",
+  "ground_truth": 20.663710869273142,
+  "question_id": "compshort-testmini-26",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "50eb2f8c80b0d74bcad94e1908f13b2b",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average number of restricted stock units in 2018 and 2019 if the number of restricted stock units is decreased by 1,000,000 in 2019?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    restricted_stock_units_2018 = 623603\n    restricted_stock_units_2019 = 1235287\n    decrease_in_2019 = 1000000\n\n    # Do math calculation to get the answer\n    average_restricted_stock_units = (restricted_stock_units_2018 + restricted_stock_units_2019 - decrease_in_2019) / 2\n    \n    return average_restricted_stock_units",
+  "ground_truth": 429445.0,
+  "question_id": "compshort-testmini-27",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "99068d723c2ef0c07580e6f990c7b907",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "restricted stock units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in the fair value of sold forward contracts between 2018 and 2019 if the fair value of sold forward contracts in 2019 was $20 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    fair_value_2019 = 20\n    fair_value_2018 = 2\n\n    # Do math calculation to get the answer\n    answer = fair_value_2019 - fair_value_2018\n    \n    return answer",
+  "ground_truth": 18.0,
+  "question_id": "compshort-testmini-28",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "cbe26214f7ee14c9616580e08799740a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change from 2018 to 2019 in total Research and development expenses including impairment if the 2019 total including impairment was 100,000 instead? (in table units)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rd_expense_2018 = 88_588\n    rd_expense_2019 = 100_000\n    \n    # Do math calculation to get the answer\n    answer = rd_expense_2019 - rd_expense_2018\n    \n    return answer",
+  "ground_truth": 11412.0,
+  "question_id": "compshort-testmini-29",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "49e637518a2882034ef30763359119ca",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "table units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How much was the Average Price Paid per Share from February 2019 to April 2019 if the total number of shares purchased in February 2019 was the same as that for April 2019 and the Average Price Paid per Share was 88.91?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    feb_april_shares = 29.1\n    feb_price = 88.91\n    march_shares = 58.0\n    march_price = 52.93\n    april_shares = 29.1\n    april_price = 54.41\n\n    # Do math calculation to get the answer\n    answer = (march_price * march_shares + april_price * april_shares + feb_price * feb_april_shares) / (march_shares + april_shares + feb_april_shares)\n\n    return answer",
+  "ground_truth": 62.31111876075732,
+  "question_id": "compshort-testmini-30",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "227b55a365569f214eebd8190d68b190",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the difference in short-term employee benefits between 2018 and 2019 if the short-term employee benefits in 2019 is 12,000,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    short_term_employee_benefits_2019 = 12000000\n    short_term_employee_benefits_2018 = 14217931\n\n    # Do math calculation to get the answer\n    answer = short_term_employee_benefits_2018 - short_term_employee_benefits_2019\n\n    return answer",
+  "ground_truth": 2217931.0,
+  "question_id": "compshort-testmini-31",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "7812563bb8b57660a7ac3c020fe0a2c7",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in the total fees from 2018 to 2019 be if the amount in 2019 was 5,000,000 instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_fees_2018 = 4730883\n    total_fees_2019_modified = 5000000\n\n    # Do math calculation to get the answer\n    answer = (total_fees_2019_modified - total_fees_2018) / total_fees_2018 * 100\n    \n    return answer",
+  "ground_truth": 5.688515230666241,
+  "question_id": "compshort-testmini-32",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "cd041da9f773ce63ef32fc973db43580",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in Restructuring charges, net in 2019 from 2018 be if the amount in 2019 was $240 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    restructuring_2019 = 240\n    restructuring_2018 = 140\n    \n    # Do math calculation to get the answer\n    answer = (restructuring_2019 - restructuring_2018) / restructuring_2018 * 100\n    \n    return answer",
+  "ground_truth": 71.42857142857143,
+  "question_id": "compshort-testmini-33",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "93bdcafeae02c4faef475402b9363975",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in cost of revenue between 2017 and 2018 be if cost of revenue was $150,000 thousand in 2018 instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cost_of_revenue_2018 = 150000\n    cost_of_revenue_2017 = 142867\n    \n    # Do math calculation to get the answer\n    answer = cost_of_revenue_2018 - cost_of_revenue_2017\n    \n    return answer",
+  "ground_truth": 7133.0,
+  "question_id": "compshort-testmini-34",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "be1edc732447979a6ebd4ea23b7f581d",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If the value of Net deferred tax assets were $208.6(in millions) instead, all else constant, What is the value of Sub-total deferred tax assets as a percentage of Net deferred tax assets for 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sub_total_deferred_tax_assets = 452.9\n    net_deferred_tax_assets = 208.6\n    \n    # Do math calculation to get the answer\n    answer = (sub_total_deferred_tax_assets / net_deferred_tax_assets) * 100\n    \n    return answer",
+  "ground_truth": 217.11409395973155,
+  "question_id": "compshort-testmini-35",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "c1cef7d9f28477a638573a5c30748ce5",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the debt discount, net of amortization, at December 31, 2019 was reduced to 11,301 thousand, what would be the revised year-over-year change in the absolute value of the discount? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    debt_discount_2019 = 11301\n    debt_discount_2018 = 20903\n    \n    # Do math calculation to get the answer\n    answer = debt_discount_2019 - debt_discount_2018\n    \n    return answer",
+  "ground_truth": -9602.0,
+  "question_id": "compshort-testmini-36",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "0a05f09af22df244fd3a12dfcf3b6075",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in the loss before income taxes and equity in net income/(loss) of affiliates from 2018 to 2019 be if the amount in 2019 was (700) million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    loss_2019 = -700\n    loss_2018 = -882\n    \n    # Do math calculation to get the answer\n    answer = (loss_2019 - loss_2018) / loss_2018 * 100\n    \n    return answer",
+  "ground_truth": -20.634920634920633,
+  "question_id": "compshort-testmini-37",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "4f06193758a5e3381011ddf9917ece29",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in unearned reseller revenue between 2019 and 2020 if unearned reseller revenue in 2019 was $3,700 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    unearned_reseller_revenue_2020 = 3787\n    unearned_reseller_revenue_2019 = 3700\n\n    # Do math calculation to get the answer\n    answer = unearned_reseller_revenue_2020 - unearned_reseller_revenue_2019\n    \n    return answer",
+  "ground_truth": 87.0,
+  "question_id": "compshort-testmini-38",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "2be83e9dd9946b2955a3a72587b0ce63",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in the income before income tax expense for U.S. between 2018 and 2019 if the value in 2019 increased by $100 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    value_2019 = 11553\n    value_2018 = 8677\n    increase = 100\n\n    # Do math calculation to get the answer\n    answer = (increase + value_2019) - value_2018\n\n    return answer",
+  "ground_truth": 2976.0,
+  "question_id": "compshort-testmini-40",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "f18e68f4d71cc4b910ae3e332803eef1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Pre-tax income in 2019 were 10% higher than reported, what would be the revised increase / decrease rate from 2018? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    pre_tax_income_2019 = 1645\n    pre_tax_income_2018 = 1781\n    increase_rate = 0.1\n    \n    # Do math calculation to get the answer\n    revised_pre_tax_income_2019 = pre_tax_income_2019 * (1 + increase_rate)\n    answer = (revised_pre_tax_income_2019 / pre_tax_income_2018 - 1) * 100\n    \n    return answer",
+  "ground_truth": 1.6002245929253256,
+  "question_id": "compshort-testmini-41",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "8b2ad1404d73c8044f694f4d88d22745",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in the total number of shares in 2019 be if the total outstanding shares on December 31, 2018 were 904,000,000 and the December 31, 2019 count remained as reported? (in percent)",
+  "python_solution": "def solution():\n    outstanding_shares_2018 = 904000000\n    outstanding_shares_2019 = 903908182\n    answer = (outstanding_shares_2019 - outstanding_shares_2018) / outstanding_shares_2018 * 100\n    return answer",
+  "ground_truth": -0.010156858407079646,
+  "question_id": "compshort-testmini-42",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "d9809394304eed1db0a4476d1efccfc4",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in the year-on-year percentage change in GDP for Germany from 2018 to 2019 be if the amount in 2019 was 0.5% instead? (in percentage points)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    gdp_germany_2018 = 1.5\n    new_gdp_germany_2019 = 0.5\n    \n    # Do math calculation to get the answer\n    answer = new_gdp_germany_2019 - gdp_germany_2018\n    \n    return answer",
+  "ground_truth": -1.0,
+  "question_id": "compshort-testmini-43",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "1a1b7c9b502487de2b1c1ac98e0f98d4",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "percentage points",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in Beginning balance, as of January 1 in 2019 from 2018 be if the amount in 2019 was $44,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    beginning_balance_2019 = 44000\n    beginning_balance_2018 = 36263\n\n    # Do math calculation to get the answer\n    answer = beginning_balance_2019 - beginning_balance_2018\n    \n    return answer",
+  "ground_truth": 7737.0,
+  "question_id": "compshort-testmini-44",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "9581e937219745b8b5d686162310e9e4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Sales Mix of Hardware in 2019 increased to 65,674 thousand, what would be the revised change between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    hardware_sales_2019 = 65674\n    hardware_sales_2018 = 29496\n    \n    # Do math calculation to get the answer\n    answer = hardware_sales_2019 - hardware_sales_2018\n    \n    return answer",
+  "ground_truth": 36178.0,
+  "question_id": "compshort-testmini-45",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "1e8deb19102290646990b1ddf46f0986",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in the number of RSUs and cash-based awards outstanding at the end of the year in 2019 from 2018 be if the amount in 2019 was 15,340 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    num_2019 = 15340\n    num_2018 = 14840\n    \n    # Do math calculation to get the answer\n    answer = (num_2019 - num_2018) / num_2018 * 100\n    \n    return answer",
+  "ground_truth": 3.3692722371967654,
+  "question_id": "compshort-testmini-46",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "a6b3c5c2559c9b4a118d9b6a78ff9b7e",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If interest cost in 2019 increased to 3,000 million, what was the revised average? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_cost_2019 = 3000\n    interest_cost_2018 = 2726\n    \n    # Do math calculation to get the answer\n    answer = (interest_cost_2019 + interest_cost_2018) / 2\n    \n    return answer",
+  "ground_truth": 2863.0,
+  "question_id": "compshort-testmini-47",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "08ecb3bff2a1ef3660b2b523838c9179",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in cost of revenue from 2017 to 2019 if the cost of revenue is 742,365 in 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cost_of_revenue_2019 = 742365\n    cost_of_revenue_2017 = 731453\n    \n    # Do math calculation to get the answer\n    answer = (cost_of_revenue_2019 - cost_of_revenue_2017) / cost_of_revenue_2017 * 100\n    \n    return answer",
+  "ground_truth": 1.4918251753701195,
+  "question_id": "compshort-testmini-48",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "980e4e8e43f0d850ad65b9f26a83dc28",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average revenue for 2017 and 2018 if 2017 revenue was 47,000 €m? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2017 = 47000\n    revenue_2018 = 46571\n    \n    # Do math calculation to get the answer\n    answer = (revenue_2017 + revenue_2018) / 2\n    \n    return answer",
+  "ground_truth": 46785.5,
+  "question_id": "compshort-testmini-49",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "a21bb5866626c7af28680f402206ff9e",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Total interest expense for year 2019 was adjusted to be lowered by $0.5(in millions), What is the Total interest expense for years 2017-2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_expense_2019 = 184.1\n    interest_expense_2018 = 177.9\n    interest_expense_2017 = 184.2\n    adjustment = 0.5\n    \n    # Do math calculation to get the answer\n    answer = (interest_expense_2019 - adjustment) + interest_expense_2018 + interest_expense_2017\n    \n    return answer",
+  "ground_truth": 545.7,
+  "question_id": "compshort-testmini-50",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "0ef739251d330b450040d7d3b169e016",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the building and improvements increases by 10% in 2019, what is the revised average? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    buildings_and_improvements_2019 = 370451\n    buildings_and_improvements_2018 = 360030\n    increase_percentage = 0.1\n\n    # Do math calculation to get the answer\n    revised_building_and_improvements_2019 = buildings_and_improvements_2019 * (1 + increase_percentage)\n    answer = (revised_building_and_improvements_2019 + buildings_and_improvements_2018) / 2\n\n    return answer",
+  "ground_truth": 383763.05000000005,
+  "question_id": "compshort-testmini-51",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "d55a333373087c5368d88531cb36c4a6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the value of the 2019 total voyage revenue as a percentage of the 2018 total voyage revenues if the 2018 total voyage revenue is instead $300,000,000? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    voyage_revenue_2019 = 317220\n    adjusted_voyage_revenue_2018 = 300000\n    \n    # Do math calculation to get the answer\n    answer = (voyage_revenue_2019 / adjusted_voyage_revenue_2018) * 100\n    \n    return answer",
+  "ground_truth": 105.74,
+  "question_id": "compshort-testmini-52",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "d196cf8aa91a3fd13611841f3f2e20d2",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Furniture and equipment in December 31, 2019 increased to 1,914 thousand, what would be the revised change from December 31, 2018? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    furniture_equipment_2019 = 1914\n    furniture_equipment_2018 = 1189\n    \n    # Do math calculation to get the answer\n    answer = furniture_equipment_2019 - furniture_equipment_2018\n    \n    return answer",
+  "ground_truth": 725.0,
+  "question_id": "compshort-testmini-53",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "6a2b772f29a5372577f3aff85b8dd158",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the total senior notes as a percentage of total contractual obligations if total contractual obligations were $50,000 million instead, while total senior notes remained unchanged? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    senior_notes = 20500\n    total_contractual_obligations = 50000\n    \n    # Do math calculation to get the answer\n    answer = (senior_notes / total_contractual_obligations) * 100\n    \n    return answer",
+  "ground_truth": 41.0,
+  "question_id": "compshort-testmini-54",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "629950ce836514d134c7fb76679d8b83",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Sales Mix of Hardware in 2019 increased to 65,674 thousand, what would be the revised average for 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    hardware_sales_2019 = 65674\n    hardware_sales_2018 = 29496\n    \n    # Do math calculation to get the answer\n    answer = (hardware_sales_2019 + hardware_sales_2018) / 2\n    \n    return answer",
+  "ground_truth": 47585.0,
+  "question_id": "compshort-testmini-55",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "aa7c13e8b1553a5d5353b2671569f246",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in U.S. Income before income taxes in 2019 from 2018 if the amount in 2019 was $193,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    income_2019 = 193000\n    income_2018 = 189691\n    \n    # Do math calculation to get the answer\n    answer = ((income_2019 - income_2018) / income_2018) * 100\n    \n    return answer",
+  "ground_truth": 1.7444159185201196,
+  "question_id": "compshort-testmini-56",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "434d007e0e736e03b09a172570fd9aa8",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How many unexercised options would Garo H. Armen have across both grants as at December 31, 2019 after exercising 20% of the options expiring on April 16, 2026?",
+  "python_solution": "def solution():\n    options_2026 = 500000\n    exercise_percentage = 0.2\n    exercisable_2027 = 184028\n    unexercisable_2027 = 65972\n    answer = options_2026 * (1 - exercise_percentage) + exercisable_2027 + unexercisable_2027\n    return answer",
+  "ground_truth": 650000.0,
+  "question_id": "compshort-testmini-57",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "967ce3d115cb463ab4cfc507156b1cf9",
+  "question_revised": true,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "options",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the total purchase price for Blue Coat were $5,000 million and goodwill remained at its originally reported amount, what percentage of that purchase price would goodwill represent? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    goodwill_blue_coat = 4084\n    total_purchase_price_blue_coat = 5000\n    \n    # Do math calculation to get the answer\n    answer = (goodwill_blue_coat / total_purchase_price_blue_coat) * 100\n    \n    return answer",
+  "ground_truth": 81.67999999999999,
+  "question_id": "compshort-testmini-58",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "0bdf2a185a74049421e705ca46c3285c",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in total goodwill in 2019 from 2018 be if the amount in 2019 was 420.0 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    goodwill_2019 = 420.0\n    goodwill_2018 = 368.0\n    \n    # Do math calculation to get the answer\n    answer = (goodwill_2019 - goodwill_2018) / goodwill_2018 * 100\n    \n    return answer",
+  "ground_truth": 14.130434782608695,
+  "question_id": "compshort-testmini-59",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "9d6e50718c6c1be4b941a460b4f0bc72",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in Interest expense in 2019 from 2018 be if the amount in 2019 was $3,417 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_expense_2019 = 3417\n    interest_expense_2018 = 3817\n    \n    # Do math calculation to get the answer\n    answer = (interest_expense_2019 - interest_expense_2018) / interest_expense_2018 * 100\n    \n    return answer",
+  "ground_truth": -10.47943411055803,
+  "question_id": "compshort-testmini-60",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "8aa6469033391ef8cc95f77ed282889c",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the average revenue earned across 2018 and 2019 be if the amount in 2019 was $700.0 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    fy19_revenue = 700.0\n    fy18_revenue = 639.0\n    \n    # Do math calculation to get the answer\n    answer = (fy19_revenue + fy18_revenue) / 2\n    \n    return answer",
+  "ground_truth": 669.5,
+  "question_id": "compshort-testmini-61",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "ba187f122c93a1b4b7ce6b1429ba1e8f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the difference between the total net sales and gross profit if the total gross profit was $4,000 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_net_sales = 5349.5\n    new_gross_profit = 4000\n    \n    # Do math calculation to get the answer\n    answer = total_net_sales - new_gross_profit\n    \n    return answer",
+  "ground_truth": 1349.5,
+  "question_id": "compshort-testmini-62",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "2fd4c8db745c1ab0a54e1020d71ea818",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in the income before income taxes from Foreign countries from 2018 to 2019 be if the amount in 2019 was 3,000,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    foreign_income_2018 = 3_023_599\n    foreign_income_2019_new = 3_000_000\n\n    # Do math calculation to get the answer\n    answer = ((foreign_income_2019_new - foreign_income_2018) / foreign_income_2018) * 100\n\n    return answer",
+  "ground_truth": -0.780493709648667,
+  "question_id": "compshort-testmini-63",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "ff93cd22fd565695d4cfda05a4812785",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average number of securities underlying options of those executive officers who receive them if Ms. Whiteley’s number of securities options is 109,026?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    num_executive_officers = 4\n    ms_friar_options = 109026\n    ms_henry_options = 109026\n    ms_reses_options = 109026\n    ms_whiteley_options = 109026\n\n    # Do math calculation to get the answer\n    answer = (ms_friar_options + ms_henry_options + ms_reses_options + ms_whiteley_options) / num_executive_officers\n    \n    return answer",
+  "ground_truth": 109026.0,
+  "question_id": "compshort-testmini-64",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "d6701fa1d73fc171063d15172e3772c2",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "securities",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the net revenues by Americas in 2019 is increased to 1,901 million, what is the revised average annual net revenue for the Americas for the years ended December 31, 2017–2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    americas_2019 = 1901\n    americas_2018 = 1264\n    americas_2017 = 1085\n\n    # Do math calculation to get the answer\n    answer = (americas_2019 + americas_2018 + americas_2017) / 3\n    \n    return answer",
+  "ground_truth": 1416.6666666666667,
+  "question_id": "compshort-testmini-65",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "25e5b52ac21a57d4b9476beedfca5bf3",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the aggregate strike value of all options exercised or expired during the fiscal year 2019 if the weighted-average exercise price of exercised options was $4.25?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    exercised_options = 251063\n    exercised_price = 4.25\n    expired_options = 89550\n    expired_price = 12.55\n    \n    # Do math calculation to get the answer\n    answer = (exercised_options * exercised_price) + (expired_options * expired_price)\n    \n    return answer",
+  "ground_truth": 2190870.25,
+  "question_id": "compshort-testmini-66",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "1191a2267fb5ca89c827d2db4e8bb796",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in Capital lease obligations from 2018 to 2019 be if the amount in 2019 was $358 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    capital_lease_obligations_2018 = 158\n    capital_lease_obligations_2019_alternative = 358\n    \n    # Do math calculation to get the answer\n    answer = (capital_lease_obligations_2019_alternative - capital_lease_obligations_2018) / capital_lease_obligations_2018 * 100\n    \n    return answer",
+  "ground_truth": 126.58227848101266,
+  "question_id": "compshort-testmini-67",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "7c3d90051ab3bf127e238beebb14ce54",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in revenue after the adoption of ASC 606 if the as reported revenue is now 80,000? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    new_reported_revenue = 80000\n    without_ASC_606_revenue = 68845\n    \n    # Do math calculation to get the answer\n    answer = (new_reported_revenue - without_ASC_606_revenue) / without_ASC_606_revenue * 100\n    \n    return answer",
+  "ground_truth": 16.20306485583557,
+  "question_id": "compshort-testmini-68",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "eab8d520caa9ebff41494c7d0aff5d73",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If Unrealized (losses) gains in 2018 was 100,000 thousands, what would be the percentage change from 2017 to 2018? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    unrealized_losses_gains_2017 = 82668\n    unrealized_losses_gains_2018 = 100000\n\n    # Do math calculation to get the answer\n    answer = (unrealized_losses_gains_2018 / unrealized_losses_gains_2017 - 1) * 100\n\n    return answer",
+  "ground_truth": 20.96579087434074,
+  "question_id": "compshort-testmini-69",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "6cbd9d615f478d3c02fb1c15d5e19f71",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average value of packaging for years 2018 and 2019 if the value of packaging in 2019 decreased by 100?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    packaging_2019 = 2230\n    packaging_2018 = 2072\n    decrease_value = 100\n    \n    # Do math calculation to get the average value of packaging for years 2018 and 2019\n    answer = ((packaging_2019 - decrease_value) + packaging_2018) / 2\n    \n    return answer",
+  "ground_truth": 2101.0,
+  "question_id": "compshort-testmini-70",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "644dc1cd1497b6a909f966950c580852",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in settlements between 2018 and 2019 if settlements in 2019 were -$30.0 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    settlements_2019 = -30.0\n    settlements_2018 = -7.0\n    \n    # Do math calculation to get the answer\n    answer = (settlements_2019 - settlements_2018) / settlements_2018 * 100\n    \n    return answer",
+  "ground_truth": 328.57142857142856,
+  "question_id": "compshort-testmini-71",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "5cc0af321b8017f332bd759229e8f104",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in net income attributable in relation to the non-controlling shareholders who hold interests in Hilli LLC if the amount in 2019 is $28.3 million? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_income_2019 = 28.3\n    net_income_2018 = 19.7\n\n    # Do math calculation to get the answer\n    answer = ((net_income_2019 - net_income_2018) / net_income_2018) * 100\n\n    return answer",
+  "ground_truth": 43.654822335025386,
+  "question_id": "compshort-testmini-72",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "3aada1e6db62c6458961cf7c12b9b26a",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What proportion of total operating lease obligations would the reported amount due within 3 years represent if total operating lease obligations were $9,500 thousand?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_lease_less_than_1_year = 1699\n    operating_lease_1_to_3_years = 3950\n    total_operating_lease_obligations = 9500\n\n    # Do math calculation to get the answer\n    answer = (operating_lease_less_than_1_year + operating_lease_1_to_3_years) / total_operating_lease_obligations\n    \n    return answer",
+  "ground_truth": 0.5946315789473684,
+  "question_id": "compshort-testmini-73",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "026bb76318a59bbdb53c995d97371548",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "ratio",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If product development Share-based Compensation in 2019 was 1,500 thousands, what would be the increase / (decrease) in the product development Share-based Compensation from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    product_development_2019 = 1500\n    product_development_2018 = 1306\n\n    # Do math calculation to get the answer\n    answer = product_development_2019 - product_development_2018\n\n    return answer",
+  "ground_truth": 194.0,
+  "question_id": "compshort-testmini-74",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "1cc81a28cce96e3723d1704fb64267c0",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in operating income between 2017 and 2018 if the amount in 2018 was 19,283 thousand? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_income_2018 = 19283\n    operating_income_2017 = 10735\n    \n    # Do math calculation to get the answer\n    answer = (operating_income_2018 - operating_income_2017) / operating_income_2017 * 100\n    \n    return answer",
+  "ground_truth": 79.62738705170005,
+  "question_id": "compshort-testmini-75",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "09ff545a3a597379bba3cb99a0b6209e",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "If Asset impairment charges in 2019 were 60,000 thousands, what would be the change from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    asset_impairment_2019 = 60000\n    asset_impairment_2018 = 58166\n    \n    # Do math calculation to get the answer\n    answer = asset_impairment_2019 - asset_impairment_2018\n    \n    return answer",
+  "ground_truth": 1834.0,
+  "question_id": "compshort-testmini-76",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "716064a86a8abdf69818aca255cc9f1b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the change in the net carrying amount between the 2026 and 2027 Notes in 2018 if the net carrying amount in the 2026 notes was $900 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_carrying_amount_2026_notes = 900\n    net_carrying_amount_2027_notes = 395\n\n    # Do math calculation to get the answer\n    answer = net_carrying_amount_2027_notes - net_carrying_amount_2026_notes\n\n    return answer",
+  "ground_truth": -505.0,
+  "question_id": "compshort-testmini-77",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "d8dd52b94d9ef1fe92644f5bb20a0a50",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Carrying Value at December 31, 2019 for Food Care was adjusted to $529.4(in millions) instead, What is the arithmetic average of the year-over-year growth rates of Carrying value for Food Care for 2018 and 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    carrying_value_2017 = 526.9\n    carrying_value_2018 = 519.7\n    adjusted_carrying_value_2019 = 529.4\n\n    # Do math calculation to get the answer\n    growth_rate_2018 = (carrying_value_2018 - carrying_value_2017) / carrying_value_2017\n    growth_rate_2019 = (adjusted_carrying_value_2019 - carrying_value_2018) / carrying_value_2018\n    average_annual_growth_rate = (growth_rate_2018 + growth_rate_2019) / 2\n\n    return average_annual_growth_rate * 100",
+  "ground_truth": 0.24998910820303658,
+  "question_id": "compshort-testmini-78",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "204b8050dc87d3e3220e1d6a3f8a6f7d",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How much would the change of “All Other Fees” from 2017 to 2018 be if the “All Other Fees” in 2017 is $1 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    all_other_fees_2017 = 3\n    new_all_other_fees_2017 = 1\n    \n    # Do math calculation to get the answer\n    answer = all_other_fees_2017 - new_all_other_fees_2017\n    \n    return answer",
+  "ground_truth": 2.0,
+  "question_id": "compshort-testmini-79",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "4fb5faba027d03d65ddadce498d4a93d",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If Short-term restricted cash in 2019 was 845 thousands, what would be the average for 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    short_term_restricted_cash_2019 = 845\n    short_term_restricted_cash_2018 = 645\n    \n    # Do math calculation to get the answer\n    answer = (short_term_restricted_cash_2019 + short_term_restricted_cash_2018) / 2\n    \n    return answer",
+  "ground_truth": 745.0,
+  "question_id": "compshort-testmini-80",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "c194064a78ba269c441622cd67dc0101",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If Adjusted EBITDA in 2019 was 400,000 thousands, what was the increase / (decrease)? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    adjusted_ebitda_2019 = 400000\n    adjusted_ebitda_2018 = 369200\n    \n    # Do math calculation to get the answer\n    answer = adjusted_ebitda_2019 - adjusted_ebitda_2018\n    \n    return answer",
+  "ground_truth": 30800.0,
+  "question_id": "compshort-testmini-81",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "272b31d479bc7fdee454b58d0fd44096",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "CAD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in net total inventory between 2018 and 2019 if net total inventory in 2019 was $120,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_total_inventory_2019_modified = 120000\n    net_total_inventory_2018 = 99848\n    \n    # Do math calculation to get the answer\n    answer = (net_total_inventory_2019_modified - net_total_inventory_2018) / net_total_inventory_2018 * 100\n    \n    return answer",
+  "ground_truth": 20.18267767005849,
+  "question_id": "compshort-testmini-82",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "159de0ef440aca2de056f8d681b118d0",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If effective tax rate in 2017 was -30.0%, what would be the increase / (decrease) in the effective tax rate from 2017 to 2018? (in percentage points)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    effective_tax_rate_2017 = -30.0\n    effective_tax_rate_2018 = -28.0\n    \n    # Do math calculation to get the answer\n    answer = effective_tax_rate_2018 - effective_tax_rate_2017\n    \n    return answer",
+  "ground_truth": 2.0,
+  "question_id": "compshort-testmini-83",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "c65532528300eeff71e8818bbf1bbaf3",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "percentage points",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If publishing generated $200 (in millions) in 2019 instead, what would be its percentage change? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    publishing_2019 = 200\n    publishing_2018 = 115.2\n\n    # Do math calculation to get the answer\n    percentage_change = ((publishing_2019 - publishing_2018) / publishing_2018) * 100\n    \n    return percentage_change",
+  "ground_truth": 73.6111111111111,
+  "question_id": "compshort-testmini-84",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "69bb03ce1d60be258a17fb08d00ddf42",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If revenue for Asia and Australia in 2019 increased to €23,000 million, what would be the increase / (decrease) in revenue for Asia and Australia from 2018 to 2019? (in million euros)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    orders_2019 = 23000\n    orders_2018 = 18147\n    \n    # Do math calculation to get the answer\n    answer = orders_2019 - orders_2018\n    \n    return answer",
+  "ground_truth": 4853.0,
+  "question_id": "compshort-testmini-85",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "38b0005fb1179969876b606ff3f86885",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the total income tax expense for the year ended December 31, 2019 increased to 201 million, by how much would it exceed the total income tax expense for 2018? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    income_tax_benefit_2019 = 201\n    income_tax_benefit_2018 = 96\n    \n    # Do math calculation to get the answer\n    answer = income_tax_benefit_2019 - income_tax_benefit_2018\n    \n    return answer",
+  "ground_truth": 105.0,
+  "question_id": "compshort-testmini-86",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "348cc1c00ff8de8d32fca3cb730c4aa4",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the change in exceptional items in 2019 from 2018 be if the amount in 2019 was $3.0 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    exceptional_items_2019 = 3.0\n    exceptional_items_2018 = 13.0\n\n    # Do math calculation to get the answer\n    answer = exceptional_items_2019 - exceptional_items_2018\n\n    return answer",
+  "ground_truth": -10.0,
+  "question_id": "compshort-testmini-87",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "cbb47175f467e78d713dfe8ce3822c2b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the size of the decrease in research and development expenses as a percentage of the company's 2018 R&D expenses if the decrease in 2019 is $5,000,000 instead while the value in 2018 remains constant? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    change_value = 5000000\n    r_and_d_expenses_2018 = 22450000\n    \n    # Do math calculation to get the answer\n    answer = (change_value / r_and_d_expenses_2018) * 100\n    \n    return answer",
+  "ground_truth": 22.271714922049,
+  "question_id": "compshort-testmini-88",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "c576276e9ecb98b4c4efc2d87128bd30",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the absolute difference in loss per share between 2018 and 2019 if the magnitude of the loss per share in 2018 is halved and then increased by $0.01?",
+  "python_solution": "def solution():\n    loss_magnitude_2018 = 0.35\n    loss_magnitude_2019 = 0.42\n    adjusted_loss_2018 = loss_magnitude_2018 / 2 + 0.01\n    answer = loss_magnitude_2019 - adjusted_loss_2018\n    return answer",
+  "ground_truth": 0.235,
+  "question_id": "compshort-testmini-89",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "9263c3e714bf79e49b513cc745817145",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in the end-of-year valuation allowance from 2018 to 2019 be if the amount in 2019 was 50,000 instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    end_of_year_2019_alternative = 50000\n    end_of_year_2018 = 104858\n\n    # Do math calculation to get the answer\n    answer = (end_of_year_2019_alternative - end_of_year_2018) / end_of_year_2018 * 100\n    \n    return answer",
+  "ground_truth": -52.31646607793397,
+  "question_id": "compshort-testmini-90",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "db784e96a22410dee529b1d6ea14bb07",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in the balance at the end of period between 2018 and 2019 if the balance at the end of 2019 was $10,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2019 = 10000\n    balance_2018 = 8623\n    \n    # Do math calculation to get the answer\n    answer = balance_2019 - balance_2018\n    \n    return answer",
+  "ground_truth": 1377.0,
+  "question_id": "compshort-testmini-91",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "d66b3b2145534458182af24b854f8208",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the average fair value of RSAs vested during the fiscal years ended December 27, 2019, December 28, 2018 and December 29, 2017 if the value in 2017 was $2,000 instead?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    fair_value_2019 = 3742\n    fair_value_2018 = 2936\n    fair_value_2017 = 2000\n    \n    # Do math calculation to get the answer\n    answer = (fair_value_2019 + fair_value_2018 + fair_value_2017) / 3\n    \n    return answer",
+  "ground_truth": 2892.6666666666665,
+  "question_id": "compshort-testmini-92",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "309cf1d8201296c702860a348eacc1b5",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Centrally carried pension expense amounts to (500) million in 2019, what will be the percentage increase / (decrease) from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    centrally_carried_pension_expense_2019 = -500\n    centrally_carried_pension_expense_2018 = -423\n    \n    # Do math calculation to get the answer\n    answer = (centrally_carried_pension_expense_2019 / centrally_carried_pension_expense_2018) - 1\n    \n    return answer * 100",
+  "ground_truth": 18.20330969267139,
+  "question_id": "compshort-testmini-93",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "0c44705bb355b85338a07187397690b9",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in risk-free interest rate between 2017 and 2018 if risk-free interest rate in 2018 was 5.0% instead? (in percentage points)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    risk_free_interest_rate_2018 = 5.0\n    risk_free_interest_rate_2017 = 1.9\n    \n    # Do math calculation to get the answer\n    answer = risk_free_interest_rate_2018 - risk_free_interest_rate_2017\n    \n    return answer",
+  "ground_truth": 3.1,
+  "question_id": "compshort-testmini-94",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "457e144eb9278fe54f49be4c7fcf1b29",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "percentage points",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in the internal-use revenue between 2019 and 2020 if the internal-use revenue in 2019 was $50 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    internal_use_revenue_2020 = 82\n    internal_use_revenue_2019_modified = 50\n    \n    # Do math calculation to get the answer\n    answer = (internal_use_revenue_2020 - internal_use_revenue_2019_modified) / internal_use_revenue_2019_modified * 100\n    \n    return answer",
+  "ground_truth": 64.0,
+  "question_id": "compshort-testmini-95",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "717d5e482e6d89de5b05af1b116784fb",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "If the number of Administrative Staff employed reduce to 521 in 2017, what is the revised average?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    admin_staff_2017 = 521\n    admin_staff_2018 = 784\n    admin_staff_2019 = 833\n\n    # Do math calculation to get the answer\n    answer = (admin_staff_2017 + admin_staff_2018 + admin_staff_2019) / 3\n\n    return answer",
+  "ground_truth": 712.6666666666666,
+  "question_id": "compshort-testmini-96",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "d4b7e06a9da88525289733d6dd6e3e7b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "employees",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How did the company's Denominator for diluted earnings per share change from 2018 to 2019 if the original earnings for 2018 was doubled? (in percent)",
+  "python_solution": "def solution():\n    denominator_2018 = 21017\n    denominator_2019 = 18525\n    answer = (denominator_2019 - denominator_2018) / denominator_2018 * 100\n    return answer",
+  "ground_truth": -11.857068087738497,
+  "question_id": "compshort-testmini-97",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "1746475a7f529949d7bc07083642f7c7",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in staff costs in 2019 from 2018 be if the amount in 2019 was 56.5 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    staff_costs_2018 = -54.5\n    staff_costs_2019 = -56.5\n    \n    # Do math calculation to get the answer\n    answer = ((staff_costs_2019 - staff_costs_2018) / staff_costs_2018) * 100\n    \n    return answer",
+  "ground_truth": 3.669724770642202,
+  "question_id": "compshort-testmini-98",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "251bada5582fe1dc70423e1ddccfd320",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in raw materials between 2018 and 2019 if raw materials in 2019 was $50,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    raw_materials_2019 = 50000\n    raw_materials_2018 = 45333\n    \n    # Do math calculation to get the answer\n    answer = raw_materials_2019 - raw_materials_2018\n    \n    return answer",
+  "ground_truth": 4667.0,
+  "question_id": "compshort-testmini-99",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "e0ac218f8643a00e9335fb73d16956f0",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If Total common shares in 2019 were 510,000,000, what was the percentage increase / (decrease) from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_common_shares_2019 = 510000000\n    total_common_shares_2018 = 514812675\n    \n    # Do math calculation to get the answer\n    answer = (total_common_shares_2019 / total_common_shares_2018 - 1) * 100\n    \n    return answer",
+  "ground_truth": -0.9348400367182097,
+  "question_id": "compshort-testmini-100",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "c1201232145841fa02e144ff847a3dd7",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If network advertising revenue in 2019 was 30.0 million, what would be the change from 2018 to 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    network_advertising_2019 = 30.0\n    network_advertising_2018 = 28.2\n    \n    # Do math calculation to get the answer\n    answer = network_advertising_2019 - network_advertising_2018\n    \n    return answer",
+  "ground_truth": 1.8000000000000007,
+  "question_id": "compshort-testmini-101",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "9ec764030fa4a36ae7830cc7e2322188",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in the value of Finance lease and other financing obligations between 2018 and 2019 if the value in 2018 increases by $1,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    finance_lease_2019 = 3905\n    finance_lease_2018 = 193\n    increase = 1000\n\n    # Do math calculation to get the answer\n    answer = finance_lease_2019 - (increase + finance_lease_2018)\n    \n    return answer",
+  "ground_truth": 2712.0,
+  "question_id": "compshort-testmini-102",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "8909ae7e22050c0c27f0a0f1511db219",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total amount of the top 2 categories of accrued liabilities in 2019, if Other accrued expenses made up $1,000 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    advances = 500\n    other_accrued_expenses = 1000\n    \n    # Do math calculation to get the answer\n    answer = advances + other_accrued_expenses\n    \n    return answer",
+  "ground_truth": 1500.0,
+  "question_id": "compshort-testmini-103",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "259001f3070eb1d94fd898f0f6b17d94",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in total consideration between 2019 and 2018 if 2019 total decreases by 10 million? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_consideration_2019 = 1957\n    total_consideration_2018 = 1314\n    decrease_amount = 10\n\n    # Do math calculation to get the answer\n    answer = (total_consideration_2019 - decrease_amount) - total_consideration_2018\n\n    return answer",
+  "ground_truth": 633.0,
+  "question_id": "compshort-testmini-104",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "2c7b8d0473cdf071fd109092d0de52a1",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "SEK",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the current ratio be in 2019 if the current assets in 2019 was 80,000 thousand instead?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    current_assets = 80000\n    current_liabilities = 34555\n\n    # Do math calculation to get the answer\n    answer = current_assets / current_liabilities\n\n    return answer",
+  "ground_truth": 2.315149761250181,
+  "question_id": "compshort-testmini-105",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "a698e5469411ac923ea6bb18a178ff18",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "ratio",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Consolidated in 2019 increased to 179,893 what is the revised increase / (decrease)? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    consolidated_2019 = 179893\n    consolidated_2018 = 162319\n    \n    # Do math calculation to get the answer\n    answer = consolidated_2019 - consolidated_2018\n    \n    return answer",
+  "ground_truth": 17574.0,
+  "question_id": "compshort-testmini-106",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "e8d3b8470f9963f741d779ee53090628",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in comprehensive income between 2018 and 2019 if comprehensive income in 2019 was $70,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    comprehensive_income_2019 = 70000\n    comprehensive_income_2018 = 53660\n\n    # Do math calculation to get the answer\n    answer = comprehensive_income_2019 - comprehensive_income_2018\n\n    return answer",
+  "ground_truth": 16340.0,
+  "question_id": "compshort-testmini-107",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "6344c5af9229f2afe6498f0319bcbf43",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in nonvested RSUs between 2018 and 2019 if nonvested RSUs in 2019 was 1,100,000 instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    nonvested_2018 = 651045\n    nonvested_2019_modified = 1100000\n    \n    # Do math calculation to get the answer\n    answer = ((nonvested_2019_modified - nonvested_2018) / nonvested_2018) * 100\n    \n    return answer",
+  "ground_truth": 68.95913492922917,
+  "question_id": "compshort-testmini-108",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "a14730c06b89750efc15e39bd86c9fa4",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Japanese Yen Buy position in 2019 increased to 51.4 million, what would be the revised change from December 31, 2018 to 2019? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    japanese_yen_buy_2019 = 51.4\n    japanese_yen_buy_2018 = 29.9\n    \n    # Do math calculation to get the answer\n    answer = japanese_yen_buy_2019 - japanese_yen_buy_2018\n    \n    return answer",
+  "ground_truth": 21.5,
+  "question_id": "compshort-testmini-109",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "bd3cb670ece336cfb3ab9f8f13c0f387",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the average number of basic weighted average common shares in 2017 and 2018 if the number of shares in 2017 is doubled 2 ?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    shares_2017 = 44_855_263\n    shares_2018 = 45_280_161\n\n    # Double the number of shares in 2017\n    shares_2017_doubled = shares_2017 * 2\n\n    # Calculate the average number of basic weighted average common shares in 2017 and 2018\n    answer = (shares_2017_doubled + shares_2018) / 2\n\n    return answer",
+  "ground_truth": 67495343.5,
+  "question_id": "compshort-testmini-110",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "b9e01021106733f8456888c9a6d6cf45",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "shares",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in Sales and marketing between 2017 and 2019 if sales and marketing in 2019 was $10,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    sales_and_marketing_2019 = 10000\n    sales_and_marketing_2017 = 4253\n    \n    # Do math calculation to get the answer\n    percentage_change = ((sales_and_marketing_2019 - sales_and_marketing_2017) / sales_and_marketing_2017) * 100\n    \n    return percentage_change",
+  "ground_truth": 135.12814483893723,
+  "question_id": "compshort-testmini-111",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "2193b529863c9bdc742729af082f9d3c",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the sum of the operating costs in 2018 and 2019 be if the amount for 2019 was -7,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_costs_2019 = -7000\n    operating_costs_2018 = -6946\n    \n    # Do math calculation to get the answer\n    answer = operating_costs_2019 + operating_costs_2018\n    \n    return answer",
+  "ground_truth": -13946.0,
+  "question_id": "compshort-testmini-112",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "4bdddd38752254187c4205deaabdb0a9",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars in table units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the sum of Inter-segment eliminations in 2018 and 2019 be if the amount for 2019 is 750?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    inter_segment_eliminations_2019 = 750\n    inter_segment_eliminations_2018 = 738\n    \n    # Do the math calculation to get the answer\n    answer = inter_segment_eliminations_2019 + inter_segment_eliminations_2018\n    \n    return answer",
+  "ground_truth": 1488.0,
+  "question_id": "compshort-testmini-113",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "f46286ad3abebd5e7f9ed50f540a63e9",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "table dollar units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in the Long-term pension obligations between 2018 and 2019 if the Long-term pension obligations in 2019 was -$4,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    long_term_pension_obligations_2019 = -4000\n    long_term_pension_obligations_2018 = -4188\n    \n    # Do math calculation to get the answer\n    answer = long_term_pension_obligations_2019 - long_term_pension_obligations_2018\n    \n    return answer",
+  "ground_truth": 188.0,
+  "question_id": "compshort-testmini-114",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "991b1248aec9974fc3ec8a4562ca284d",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "For fair value, what would be the percentage constitution of customer relationships among the total intangible assets subject to amortization if the fair value of customer relationships was $30,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    customer_relationships = 30000\n    total_intangible_assets = 52900\n    original_customer_relationships = 16900\n    \n    # Do math calculation to get the answer\n    answer = (customer_relationships / (total_intangible_assets + (customer_relationships - original_customer_relationships))) * 100\n    \n    return answer",
+  "ground_truth": 45.45454545454545,
+  "question_id": "compshort-testmini-115",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "aff10aaba1a936101ead3e34bfbe1848",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in the Returns reserves between 2018 and 2019 if the returns reserves in 2019 was -$500 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    returns_reserves_2019 = -500\n    returns_reserves_2018 = -131\n    \n    # Do math calculation to get the answer\n    answer = returns_reserves_2019 - returns_reserves_2018\n    \n    return answer",
+  "ground_truth": -369.0,
+  "question_id": "compshort-testmini-116",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "6d851a898c180498a20bbd8dcda97bd6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in revenue from 2018 to 2019 if the value in 2019 was $8,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2018 = 7859\n    revenue_2019_modified = 8000\n    \n    # Do math calculation to get the answer\n    answer = (revenue_2019_modified - revenue_2018) / revenue_2018 * 100\n    \n    return answer",
+  "ground_truth": 1.794121389489757,
+  "question_id": "compshort-testmini-117",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "d34f00df41e1c7180fcd6bf956681475",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average subtotal cost of property and equipment that the Company owned from 2018 to 2019 if the subtotal cost of property and equipment in 2018 was $300,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    subtotal_cost_2019 = 324930\n    subtotal_cost_2018 = 300000\n    \n    # Do math calculation to get the answer\n    answer = (subtotal_cost_2019 + subtotal_cost_2018) / 2\n    \n    return answer",
+  "ground_truth": 312465.0,
+  "question_id": "compshort-testmini-118",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "d840a397861a8c55caf372b06cfd5359",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the goodwill of Analog, MEMS & Sensors Group (AMS) is increased to 9 million, what is the revised average goodwill among groups with positive goodwill at December 31, 2018? (in million)",
+  "python_solution": "def solution():\n    initial_total_goodwill = 121\n    original_ams_goodwill = 2\n    new_ams_goodwill = 9\n    revised_total = initial_total_goodwill - original_ams_goodwill + new_ams_goodwill\n    answer = revised_total / 2\n    return answer",
+  "ground_truth": 64.0,
+  "question_id": "compshort-testmini-119",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "02f2981586774f5166506c109b390092",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in operating revenues between Three Months Ended  September and December if the operating revenue in Three Months Ended  December was $2,000 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_revenues_september = 1785.5\n    operating_revenues_december = 2000\n\n    # Do math calculation to get the answer\n    answer = ((operating_revenues_december - operating_revenues_september) / operating_revenues_september) * 100\n\n    return answer",
+  "ground_truth": 12.01344161299356,
+  "question_id": "compshort-testmini-120",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "4732ab5f6196bc53acf8c31ab497fe1f",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average risk-free interest rate used in 2018 and 2019 if the 2019 rate were 0.50 percentage points lower than reported for 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    risk_free_interest_rate_2019 = 2.1\n    risk_free_interest_rate_2018 = 2.84\n    decrease_percent = 0.5\n    \n    # Do math calculation to get the answer\n    answer = (risk_free_interest_rate_2019 - decrease_percent + risk_free_interest_rate_2018) / 2\n    \n    return answer",
+  "ground_truth": 2.2199999999999998,
+  "question_id": "compshort-testmini-121",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "639416b5b8ce631427370eb9ad2fdaef",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average cash, cash equivalents and marketable securities for 2018 and 2019 if cash, cash equivalents and marketable securities as at 2018 year end was $2,100,000 thousands)? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_equivalents_2019 = 2455194\n    cash_equivalents_2018 = 2100000\n    \n    # Do math calculation to get the answer\n    answer = (cash_equivalents_2019 + cash_equivalents_2018) / 2\n    \n    return answer",
+  "ground_truth": 2277597.0,
+  "question_id": "compshort-testmini-122",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "564076b7c87dcfbd66c32218eada9d55",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the Balance at End of Year between 2018 and 2019 if the Balance at End of Year in 2019 was $500 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2018 = 204.5\n    balance_2019_modified = 500\n\n    # Do math calculation to get the answer\n    answer = (balance_2019_modified - balance_2018) / balance_2018 * 100\n\n    return answer",
+  "ground_truth": 144.49877750611248,
+  "question_id": "compshort-testmini-123",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "ab88550021cef0e722b72571b71685cc",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in the amount of research and development between 2018 and 2019 if the amount of research and development in 2018 was $10,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    research_and_development_2019 = 12054\n    research_and_development_2018 = 10000\n    \n    # Do math calculation to get the answer\n    answer = research_and_development_2019 - research_and_development_2018\n    \n    return answer",
+  "ground_truth": 2054.0,
+  "question_id": "compshort-testmini-124",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "942ca8ec32ef71baeb6493d2594ecfef",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "Given that the amount of stock-based compensation in 2019 was 810 million instead, what was the percentage of expenses that went towards it in 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    stock_based_compensation = 810\n    research_and_development = 5063\n    \n    # Do math calculation to get the answer\n    answer = (stock_based_compensation / (stock_based_compensation + research_and_development)) * 100\n    \n    return answer",
+  "ground_truth": 13.791929167376127,
+  "question_id": "compshort-testmini-125",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "306b7fb9868fdad2cb093d43548e0882",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the percentage change in balance as of December 31 between 2018 and 2019 if balance as of December 31, 2019 was $400 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2019 = 400\n    balance_2018 = 282.4\n    \n    # Do math calculation to get the answer\n    answer = (balance_2019 - balance_2018) / balance_2018 * 100\n    \n    return answer",
+  "ground_truth": 41.643059490085,
+  "question_id": "compshort-testmini-126",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "0e5d59be2201c5097466a9932d6806f9",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in Asia sales between 2018 and 2019 if the 2019 sales is doubled and increased by another 400 thousand? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    asia_sales_2019 = 2483\n    asia_sales_2018 = 2133\n    doubling_sales = 2\n    additional_amount = 400\n\n    # Do math calculation to get the answer\n    answer = ((asia_sales_2019 * doubling_sales + additional_amount) - asia_sales_2018) / asia_sales_2018 * 100\n    \n    return answer",
+  "ground_truth": 151.57055789967183,
+  "question_id": "compshort-testmini-127",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "f8fd9ada2809dd83d4d0129002dea325",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in the free cash flow between 2018 and 2019 if the free cash flow in 2019 was $10 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    fcf_2018 = 4.0\n    fcf_2019_new = 10\n\n    # Do math calculation to get the answer\n    answer = (fcf_2019_new - fcf_2018) / fcf_2018 * 100\n    \n    return answer",
+  "ground_truth": 150.0,
+  "question_id": "compshort-testmini-128",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "facbc3b7b31d1f6d13f2c1a4bd0c3741",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in net debt in 2019 from 2018 be if the amount in 2019 was 330.0 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_debt_2019 = 330.0\n    net_debt_2018 = 235.8\n\n    # Do math calculation to get the answer\n    answer = net_debt_2019 - net_debt_2018\n\n    return answer",
+  "ground_truth": 94.19999999999999,
+  "question_id": "compshort-testmini-129",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "c2427e129216b655d70c6858224b9e20",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "GBP",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the total product revenue from all segments between 2017 and 2018 if total product revenue in 2018 was $50,000 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_revenue_2018 = 50000\n    total_revenue_2017 = 35705\n    \n    # Do math calculation to get the answer\n    answer = (total_revenue_2018 - total_revenue_2017) / total_revenue_2017 * 100\n    \n    return answer",
+  "ground_truth": 40.03640946646128,
+  "question_id": "compshort-testmini-130",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "10614c8cc8f3ddb4c261b0906e591198",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in operating income between 2017 and 2018 if the operating income in 2017 was $200 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_income_2018 = 265.0\n    operating_income_2017 = 200.0\n    \n    # Do calculation to get the change in operating income\n    change_in_operating_income = operating_income_2018 - operating_income_2017\n    \n    return change_in_operating_income",
+  "ground_truth": 65.0,
+  "question_id": "compshort-testmini-131",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "e46004d161f709428d3e76ce6590c708",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the net cash flow from all three activities in 2019 if the cash used in investing activities was $1,400 million? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_activities = 1461.8\n    investing_activities = -1400\n    financing_activities = 177.0\n\n    # Do math calculation to get the answer\n    answer = operating_activities + investing_activities + financing_activities\n\n    return answer",
+  "ground_truth": 238.79999999999995,
+  "question_id": "compshort-testmini-132",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "0d6f3e583facaf4516b1ac05c568488f",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the sum of the adjusted EBITDA in 2018 and 2019 be if the amount for 2019 is 5,400?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    adjusted_EBITDA_2019 = 5400\n    adjusted_EBITDA_2018 = 5321\n    \n    # Do math calculation to get the answer\n    answer = adjusted_EBITDA_2019 + adjusted_EBITDA_2018\n    \n    return answer",
+  "ground_truth": 10721.0,
+  "question_id": "compshort-testmini-133",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "8a6b0308dfe0e316a541039dadc10c2a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars in table units",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How much is the change in Promotion and advertising expenses from 2018 to 2019 if 2019 Promotion and advertising expenses was 15,000? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    promotion_and_advertising_expenses_2019 = 15000\n    promotion_and_advertising_expenses_2018 = 19806\n    \n    # Do math calculation to get the answer\n    answer = promotion_and_advertising_expenses_2019 - promotion_and_advertising_expenses_2018\n    \n    return answer",
+  "ground_truth": -4806.0,
+  "question_id": "compshort-testmini-134",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "10cfa654fe9325965e83209c0b6431dd",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "RMB",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the price of outstanding shares as of August 29, 2019, if the Weighted-Average Exercise Price Per Share is $27?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    num_outstanding_shares = 12\n    new_weighted_avg_exercise_price = 27\n    \n    # Do math calculation to get the answer\n    answer = num_outstanding_shares * new_weighted_avg_exercise_price\n    \n    return answer",
+  "ground_truth": 324.0,
+  "question_id": "compshort-testmini-135",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "26663c437d788bf4772392e9fff3ad5b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in Notional U.S. federal income tax expense at the statutory rate in 2019 from 2018 be if the amount in 2019 was $451 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    notional_us_federal_income_tax_expense_2019 = 451\n    notional_us_federal_income_tax_expense_2018 = 551\n\n    # Do math calculation to get the answer\n    answer = (notional_us_federal_income_tax_expense_2019 - notional_us_federal_income_tax_expense_2018) / notional_us_federal_income_tax_expense_2018 * 100\n\n    return answer",
+  "ground_truth": -18.148820326678766,
+  "question_id": "compshort-testmini-136",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "534142438270dcdc4b216d44097b934b",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average total liabilities for 2018 and 2019 if 2018 year end's total liabilities was $175,000 thousands? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables\n    total_liabilities_2019 = 473745\n    total_liabilities_2018 = 175000\n    \n    # Calculate the average total liabilities for 2018 and 2019\n    answer = (total_liabilities_2019 + total_liabilities_2018) / 2\n    \n    return answer",
+  "ground_truth": 324372.5,
+  "question_id": "compshort-testmini-137",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "01ef18707c1785bd0b08b5398db2b89f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the amount of trade between 2018 and 2019 if the amount of trade in 2019 was $200,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    trade_2019 = 200000\n    trade_2018 = 166459\n\n    # Do math calculation to get the answer\n    answer = (trade_2019 - trade_2018) / trade_2018 * 100\n\n    return answer",
+  "ground_truth": 20.149706534341792,
+  "question_id": "compshort-testmini-138",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "5d26194d50f0966b709cf0f2ebb42605",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the total research and development expenses in 2018 and 2019 if the value of the 2019 expenses is decreased by 10%? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    RnD_2019 = 17845\n    RnD_2018 = 22450\n    decrease_percentage = 0.1\n\n    # Do math calculation to get the answer\n    RnD_2019_reduced = RnD_2019 * (1 - decrease_percentage)\n    answer = RnD_2018 + RnD_2019_reduced\n    \n    return answer",
+  "ground_truth": 38510.5,
+  "question_id": "compshort-testmini-139",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "a73b6930d76691072ff0f7318c159de2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the percentage change in cash and cash equivalents between 2018 and 2019 if the amount of cash and cash equivalents in 2019 was $7,000 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_2018 = 4225\n    cash_2019 = 7000\n    \n    # Do math calculation to get the answer\n    answer = ((cash_2019-cash_2018)/cash_2018) * 100\n    \n    return answer",
+  "ground_truth": 65.68047337278107,
+  "question_id": "compshort-testmini-140",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "aa83e0cf67bf82b77132bdd1b7e7a458",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in revenue between 2018 and 2019 if the revenue in 2019 is increased by $5,000 thousand? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2019 = 10310\n    revenue_2018 = 12629\n    increase_amount = 5000\n    \n    # Do math calculation to get the answer\n    new_revenue_2019 = revenue_2019 + increase_amount\n    percentage_change = ((new_revenue_2019 - revenue_2018) / revenue_2018) * 100\n    \n    return percentage_change",
+  "ground_truth": 21.228917570670678,
+  "question_id": "compshort-testmini-141",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "c68b9ecf1bba858abba72c17aecb88a6",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the nominal difference for the fees paid in F19 and F20 to a member in the board if the fees paid in F20 is $300,000?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    f20_fee = 300000\n    f19_fee = 254990\n    \n    # Do math calculation to get the answer\n    answer = f20_fee - f19_fee\n    \n    return answer",
+  "ground_truth": 45010.0,
+  "question_id": "compshort-testmini-142",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "dba2629e34c983818ae2d3a527e1d58a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total IT services and hardware between 2017 to 2019 if the 2017 is half its current value? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    IT_services_hardware_2019 = 567.4\n    IT_services_hardware_2018 = 550.9\n    IT_services_hardware_2017 = 385.1\n    \n    # Do math calculation to get the answer\n    answer = IT_services_hardware_2019 + IT_services_hardware_2018 + (IT_services_hardware_2017 / 2)\n    \n    return answer",
+  "ground_truth": 1310.85,
+  "question_id": "compshort-testmini-143",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "092c29f14963eed7830982fd244b8878",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What percentage of total unrealised gains for short-term investments would consist of US treasury securities if total unrealised gains for short-term investments were 200 thousands instead without change to unrealised gains in US treasury securities? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    unrealized_gains_us_treasury_securities = 62\n    total_unrealized_gains_short_term_investments = 200\n    \n    # Do math calculation to get the answer\n    answer = (unrealized_gains_us_treasury_securities / total_unrealized_gains_short_term_investments) * 100\n    \n    return answer",
+  "ground_truth": 31.0,
+  "question_id": "compshort-testmini-144",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "8db1dc6aae19b6f500808a989a111c6d",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in net income per diluted share between 2018 and 2019 if the value in 2019 was $0.75 instead?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_income_per_diluted_share_2019 = 0.75\n    net_income_per_diluted_share_2018 = 0.70\n    \n    # Do math calculation to get the answer\n    answer = net_income_per_diluted_share_2019 - net_income_per_diluted_share_2018\n    \n    return answer",
+  "ground_truth": 0.050000000000000044,
+  "question_id": "compshort-testmini-145",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "fb9e0cba69a7d4df7d0e5914bdc89707",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD per share",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If Realized gains (losses) on maturity and/or partial termination of cross currency swap in 2019 was -50,000 thousands, what would be the change from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    realized_gains_losses_2019 = -50000\n    realized_gains_losses_2018 = -42271\n    \n    # Do math calculation to get the answer\n    answer = realized_gains_losses_2019 - realized_gains_losses_2018\n    \n    return answer",
+  "ground_truth": -7729.0,
+  "question_id": "compshort-testmini-146",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "5e250869842130e5b281a00c084ded5a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the average money market funds if 2018 money market funds was 3,000 €m? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    money_market_funds_2019 = 9007\n    money_market_funds_2018 = 3000\n    \n    # Do math calculation to get the answer\n    answer = (money_market_funds_2019 + money_market_funds_2018) / 2\n    \n    return answer",
+  "ground_truth": 6003.5,
+  "question_id": "compshort-testmini-147",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "ead23f74e86adcde1dc22abc9122321b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the Balance at January 1 in 2019 increases to 7,871, what is the revised average? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_jan_1_2019 = 7871\n    balance_jan_1_2018 = 7031\n    balance_jan_1_2017 = 3740\n\n    # Do math calculation to get the answer\n    answer = (balance_jan_1_2019 + balance_jan_1_2018 + balance_jan_1_2017) / 3\n\n    return answer",
+  "ground_truth": 6214.0,
+  "question_id": "compshort-testmini-148",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "0e28628efe1b6636c3ed2818729e4c35",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If Support, maintenance and subscription services in 2019 was 70,000, what would be the average Support, maintenance and subscription services for 2018-2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    support_2019 = 70000\n    support_2018 = 69068\n    \n    # Do math calculation to get the answer\n    answer = (support_2019 + support_2018) / 2\n    \n    return answer",
+  "ground_truth": 69534.0,
+  "question_id": "compshort-testmini-149",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "bfe12b80500e20d23a09751ed84b61cc",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in total operating expense between 2018 and 2019 if total operating expense in 2019 was $2,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_operating_expense_2019 = 2000\n    total_operating_expense_2018 = 96\n    \n    # Do math calculation to get the answer\n    answer = (total_operating_expense_2019 - total_operating_expense_2018) / total_operating_expense_2018 * 100\n    \n    return answer",
+  "ground_truth": 1983.3333333333333,
+  "question_id": "compshort-testmini-150",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "9713e0f50e1b3f8783cc689c2d27f80e",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Guarantee liabilities in December 31, 2019 reduced to 8,137 thousand, what would be the revised change between 2018 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    guarantee_liabilities_2019 = 8137\n    guarantee_liabilities_2018 = 9434\n    \n    # Do math calculation to get the answer\n    answer = guarantee_liabilities_2019 - guarantee_liabilities_2018\n    \n    return answer",
+  "ground_truth": -1297.0,
+  "question_id": "compshort-testmini-151",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "e8bd35024b842467bd4c8348e2a5b855",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in nondeductible expenses in 2019 from 2018 be if the amount in 2019 was $1,700 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    nondeductible_expenses_2019 = 1700\n    nondeductible_expenses_2018 = 1186\n    \n    # Do math calculation to get the answer\n    answer = (nondeductible_expenses_2019 - nondeductible_expenses_2018) / nondeductible_expenses_2018 * 100\n    \n    return answer",
+  "ground_truth": 43.3389544688027,
+  "question_id": "compshort-testmini-152",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "a52920e83eeb987415490de55f48f6eb",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the total prepaid expenses and other current assets in 2018 increased by 500 thousand, what will be the percentage change in total prepaid expenses and other current assets from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_prepaid_expenses_2019 = 276455\n    total_prepaid_expenses_2018 = 243061\n    increase_in_2018 = 500\n\n    # Do math calculation to get the answer\n    new_total_prepaid_expenses_2018 = total_prepaid_expenses_2018 + increase_in_2018\n    percentage_change = (total_prepaid_expenses_2019 - new_total_prepaid_expenses_2018) / new_total_prepaid_expenses_2018 * 100\n    \n    return percentage_change",
+  "ground_truth": 13.505446274239308,
+  "question_id": "compshort-testmini-153",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "26fc672eb360447acc13032cdc0c6b1f",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average income from operations in 2018 and 2019 if the value in 2019 decreased by $200 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    income_from_operations_2019 = 4461\n    income_from_operations_2018 = 4973\n    decrease_amount = 200\n\n    # Do math calculation to get the answer\n    answer = (income_from_operations_2019 - decrease_amount + income_from_operations_2018) / 2\n\n    return answer",
+  "ground_truth": 4617.0,
+  "question_id": "compshort-testmini-154",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "5b0988b90b840257df5509c7f1dd1706",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the percentage of borrowings (including interest) that matures over 5 years in the total borrowings in 2019 if the amount maturing over 5 years is now (2,000) million? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    over_5_years = 2000\n    old_over_5_years = 1716.1\n    total_borrowings_2019 = 5657.8\n    \n    # Do math calculation to get the answer\n    new_total_borrowings = (total_borrowings_2019 - old_over_5_years + over_5_years)\n    answer = (over_5_years / new_total_borrowings) * 100\n    \n    return answer",
+  "ground_truth": 33.660400222158636,
+  "question_id": "compshort-testmini-155",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "8b300da2467285e6edbcc052ea7cba03",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the total long-term debt due within one year in 2018 and 2019 be if the amount in 2019 is 875?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    long_term_debt_2019 = 875\n    long_term_debt_2018 = 525\n    \n    # Do math calculation to get the answer\n    answer = long_term_debt_2019 + long_term_debt_2018\n    \n    return answer",
+  "ground_truth": 1400.0,
+  "question_id": "compshort-testmini-156",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "93ca6c5fa64a73546fda3696b9e48b8f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the combined balance of the asset accounts shown in the ASC 606 disclosure at March 1, 2018 if other assets were now $20,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    prepaid_expenses_and_other_current_assets = 13891\n    deferred_income_tax_assets = 32113\n    other_assets_new = 20000\n    \n    # Do math calculation to get the answer\n    answer = prepaid_expenses_and_other_current_assets + deferred_income_tax_assets + other_assets_new\n    \n    return answer",
+  "ground_truth": 66004.0,
+  "question_id": "compshort-testmini-157",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "9c46a43002316ae92feaa24ce42c85db",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the share of plan asset fair value allocated in Canada equity securities between 2018 and 2019 if the percentage accorded in 2019 is doubled and then increased by 5% of the doubled share? (in percent)",
+  "python_solution": "def solution():\n    canada_equity_securities_2019 = 22.3\n    canada_equity_securities_2018 = 20.8\n    multiplier = 2\n    percentage_increase = 5\n    revised_share = canada_equity_securities_2019 * multiplier * (1 + percentage_increase / 100)\n    answer = (revised_share - canada_equity_securities_2018) / canada_equity_securities_2018 * 100\n    return answer",
+  "ground_truth": 125.14423076923077,
+  "question_id": "compshort-testmini-158",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "0e583b16205fdc4f47047dca5e9c6d9a",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Balance at December 31 in 2019 increases to 7,961, what is the revised average? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_dec_2019 = 7961\n    balance_dec_2018 = 6759\n    balance_dec_2017 = 7031\n    \n    # Do math calculation to get the answer\n    answer = (balance_dec_2019 + balance_dec_2018 + balance_dec_2017) / 3\n    \n    return answer",
+  "ground_truth": 7250.333333333333,
+  "question_id": "compshort-testmini-159",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "328f9baa50ba15e831758b7706adf5c3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the average contingent rentals for years 2017, 2018 and 2019 if the value in 2017 is 2,500? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    contingent_rentals_2019 = 2255\n    contingent_rentals_2018 = 2221\n    contingent_rentals_2017 = 2500\n    \n    # Do math calculation to get the average\n    average_contingent_rentals = (contingent_rentals_2019 + contingent_rentals_2018 + contingent_rentals_2017) / 3\n    \n    return average_contingent_rentals",
+  "ground_truth": 2325.3333333333335,
+  "question_id": "compshort-testmini-160",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "dd03f7751ed147a2645d0a79ecf11261",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in non-current assets between 2018 and 2019 if the amount in 2019 was 1,489,320 thousand? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    non_current_assets_2019 = 1_489_320\n    non_current_assets_2018 = 1_392_710\n    \n    # Do math calculation to get the answer\n    answer = ((non_current_assets_2019 - non_current_assets_2018) / non_current_assets_2018) * 100\n    \n    return answer",
+  "ground_truth": 6.936835378506652,
+  "question_id": "compshort-testmini-161",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "37f6fa3c82046fe8274a7e874ff20dca",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the total goodwill obtained from acquisitions in 2018 and 2019 if the goodwill from the MCI acquisition is doubled and then decreased by $50,000? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    goodwill_beginning = 3178\n    golden_ridge_acquisition = 3178\n    mgi_acquisition = 737\n\n    # Do math calculation to get the answer\n    answer = goodwill_beginning + (mgi_acquisition * 2) - 50\n\n    return answer",
+  "ground_truth": 4602.0,
+  "question_id": "compshort-testmini-162",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "314fa87fee3329febd45906dbc2b8569",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in the Net actuarial loss for Other Benefits between 2018 and 2019 if the Net actuarial loss in 2019 was -$100 thousand instead?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_actuarial_loss_2019 = -100\n    net_actuarial_loss_2018 = -879\n    \n    # Do math calculation to get the answer\n    answer = net_actuarial_loss_2019 - net_actuarial_loss_2018\n    \n    return answer",
+  "ground_truth": 779.0,
+  "question_id": "compshort-testmini-163",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "2209faf940a8bef29240b70f4cb63e32",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "In fiscal year ended June 30, 2019, what would be the difference in the weighted-average ordinary shares outstanding between the basic and the diluted if number of basic shares outstanding increased by 50,000 thousand with diluted shares constant?",
+  "python_solution": "def solution():\n    basic_shares_outstanding = 238611\n    diluted_shares_outstanding = 238611\n    increase_in_basic_shares = 50000\n    answer = (increase_in_basic_shares + basic_shares_outstanding) - diluted_shares_outstanding\n    return answer",
+  "ground_truth": 50000.0,
+  "question_id": "compshort-testmini-164",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "973f656037383e121124f46477e8b280",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "shares",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in Issuance of shares under employee stock plans in 2019 from 2018 be if the amount in 2019 was $12,000 thousand instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    issuance_2019 = 12000\n    issuance_2018 = 10574\n\n    # Do math calculation to get the answer\n    answer = (issuance_2019 - issuance_2018) / issuance_2018 * 100\n    \n    return answer",
+  "ground_truth": 13.48590883298657,
+  "question_id": "compshort-testmini-165",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "8b3e35a8db962b465a7682f0bc687e5d",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the research and development expenses in 2018 were $7,163 million excluding stock-based compensation, how much more would they have been than the 2019 research and development expenses on the same basis? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    research_expense_2018 = 7163\n    research_expense_2019 = 5063\n    \n    # Do math calculation to get the answer\n    answer = research_expense_2018 - research_expense_2019\n    \n    return answer",
+  "ground_truth": 2100.0,
+  "question_id": "compshort-testmini-166",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "56aacc8f07d441d99a7c37def6a56afd",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If Net deferred tax assets for 2019 was $208.3(in millions) instead, What is the percentage change of Net deferred tax assets from 2018 to 2019? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_deferred_tax_assets_2019 = 208.3\n    net_deferred_tax_assets_2018 = 150.0\n    \n    # Do math calculation to get the answer\n    answer = ((net_deferred_tax_assets_2019 - net_deferred_tax_assets_2018) / net_deferred_tax_assets_2018) * 100\n    \n    return answer",
+  "ground_truth": 38.866666666666674,
+  "question_id": "compshort-testmini-167",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "5af8fbf401459fe681449cf52509ed9c",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in total stock-based compensation expense, net of tax, between 2017 and 2018 if total stock-based compensation expense in 2018 was $7,000 thousand net of tax instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    stock_expense_2017 = 5734\n    stock_expense_2018 = 7000\n\n    # Do math calculation to get the answer\n    answer = ((stock_expense_2018 - stock_expense_2017) / stock_expense_2017) * 100\n    \n    return answer",
+  "ground_truth": 22.078828043250784,
+  "question_id": "compshort-testmini-168",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "436351527fab261e7a053ef530f0540c",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the debts to assets ratio in 2019 be if the total liabilities in 2019 was 70,000 thousand instead?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_liabilities = 70000\n    total_assets = 226067\n    \n    # Do math calculation to get the answer\n    answer = total_liabilities / total_assets\n    \n    return answer",
+  "ground_truth": 0.30964271653978687,
+  "question_id": "compshort-testmini-169",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "e16d9c7f19b3e6402534c85470857c29",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "ratio",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the term loan for fiscal year 2021-2022 is the same as that for 2020, what is the amount of notes for fiscal years 2021-2024? (in million)",
+  "python_solution": "def solution():\n    notes_2021_2022 = 541.7\n    notes_2023_2024 = 422.3\n    answer = notes_2021_2022 + notes_2023_2024\n    return answer",
+  "ground_truth": 964.0,
+  "question_id": "compshort-testmini-170",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "1d6cdf3a7b2b0be75ef6069be294a476",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "If the reported CFO target total pay for 2020 increases by 10%, what will be the revised difference between CEO and CFO target total pay for 2020? (in million)",
+  "python_solution": "def solution():\n    CEO_target_total_pay = 6043\n    CFO_target_total_pay = 3869\n    increase_percentage = 0.1\n    revised_CFO_pay = CFO_target_total_pay * (1 + increase_percentage)\n    answer = (CEO_target_total_pay - revised_CFO_pay) / 1000\n    return answer",
+  "ground_truth": 1.7870999999999995,
+  "question_id": "compshort-testmini-171",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "59b8dd7111e5a7bb149efbdefd490983",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "EUR",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the proportion of cash charges that have resulted or will result in cash outflows over total consolidated pre-tax expenses if the total consolidated pre-tax expenses were $200 million?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_charges = 163.5\n    total_consolidated_expenses = 200\n    \n    # Do math calculation to get the answer\n    answer = cash_charges / total_consolidated_expenses\n    \n    return answer",
+  "ground_truth": 0.8175,
+  "question_id": "compshort-testmini-172",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "bdab5c50f53d13a2ba1dadd87e74c94c",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "proportion",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If the Net income (loss) in 2019 reduced to (14,047 thousand) what would be the increase/ (decrease) in Net income (loss) from 2018 to 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_income_loss_2019 = -14047\n    net_income_loss_2018 = -50571\n    \n    # Do math calculation to get the answer\n    answer = net_income_loss_2019 - net_income_loss_2018\n    \n    return answer",
+  "ground_truth": 36524.0,
+  "question_id": "compshort-testmini-173",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "636f1cf585c398ca0aa24af997a71151",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the perpetual license support ARR from 2018 to 2019, if the perpetual license support ARR for 2019 was $69 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    perpetual_license_support_ARR_2019 = 69\n    perpetual_license_support_ARR_2018 = 66.7\n    \n    # Do math calculation to get the answer\n    answer = (perpetual_license_support_ARR_2019 - perpetual_license_support_ARR_2018) / perpetual_license_support_ARR_2018 * 100\n    \n    return answer",
+  "ground_truth": 3.4482758620689613,
+  "question_id": "compshort-testmini-174",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "b1266bb564be8515ffc36e9d120c529f",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in U.S. Income before income taxes in 2019 from 2018 if the amount in 2019 was $193,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    us_income_2019 = 193000\n    us_income_2018 = 189691\n\n    # Do math calculation to get the answer\n    answer = us_income_2019 - us_income_2018\n    \n    return answer",
+  "ground_truth": 3309.0,
+  "question_id": "compshort-testmini-175",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "163be2df17ba92576865f773f1194a06",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the change in the amount for Performance Share Plan from 2018 to 2019 be if the amount in 2019 was 5.7 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    performance_share_plan_2019 = 5.7\n    performance_share_plan_2018 = 4.7\n    \n    # Do math calculation to get the answer\n    answer = performance_share_plan_2019 - performance_share_plan_2018\n    \n    return answer",
+  "ground_truth": 1.0,
+  "question_id": "compshort-testmini-176",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "2e0bdec23cc7f08593baa91342151ebf",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "GBP",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the number of shares underlying outstanding options at the end of 2018 compared to the start of 2018 if the number of shares underlying outstanding options on December 31, 2018, was 1,750,000? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    shares_outstanding_start_2018 = 1368772\n    shares_outstanding_end_2018 = 1750000\n    \n    # Do math calculation to get the answer\n    answer = ((shares_outstanding_end_2018 - shares_outstanding_start_2018) / shares_outstanding_start_2018) * 100\n    \n    return answer",
+  "ground_truth": 27.85182630854518,
+  "question_id": "compshort-testmini-177",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "1b4d4f64057384141c4cfb4f21cd8db6",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the percentage change in accrued incentive compensation from 2018 to 2019 if the value in 2018 is 2,500? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    accrued_incentive_compensation_2019 = 2617\n    accrued_incentive_compensation_2018 = 2500\n    \n    # Do math calculation to get the answer\n    answer = (accrued_incentive_compensation_2019 - accrued_incentive_compensation_2018) / accrued_incentive_compensation_2018\n    \n    return answer * 100",
+  "ground_truth": 4.68,
+  "question_id": "compshort-testmini-178",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "f2ef11181a0878e5dbf25255bae50876",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "How much did net interest and investment expense increase over fiscal year ending January 31, 2019 if it was -$40 million in the prior year? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_expense_2019 = 52.1\n    interest_expense_prior_year = 40\n    \n    # Do math calculation to get the answer\n    answer = (interest_expense_2019 - interest_expense_prior_year) / interest_expense_prior_year * 100\n    \n    return answer",
+  "ground_truth": 30.250000000000004,
+  "question_id": "compshort-testmini-179",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "935eeb10dcf07300803c87d50e00b1b6",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the average of total contractual obligations across the different maturity periods if total contractual obligations due in more than 5 years were $300 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    less_than_1_year = 1830\n    one_to_three_years = 4095\n    three_to_five_years = 2926\n    more_than_five_years_new = 300\n    \n    # Do math calculation to get the answer\n    answer = (less_than_1_year + one_to_three_years + three_to_five_years + more_than_five_years_new) / 4\n    \n    return answer",
+  "ground_truth": 2287.75,
+  "question_id": "compshort-testmini-180",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "573aaa0526f08f06e8f276683e7d3a04",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the average amount of revenues in 2018 and 2019 if the value in 2019 decreased by $200 thousand? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenue_2019 = 6490\n    revenue_decrease = 200\n    revenue_2018 = 7859\n    \n    # Do math calculation to get the answer\n    average_revenue = (revenue_2019 - revenue_decrease + revenue_2018) / 2\n    \n    return average_revenue",
+  "ground_truth": 7074.5,
+  "question_id": "compshort-testmini-181",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "b3cb8fbf615158c7bc4fe01e9603435e",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in the intensity ratio in 2019 from 2018 be if the ratio in 2019 was 10.0 instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    intensity_ratio_2019 = 10.0\n    intensity_ratio_2018 = 12.9\n    \n    # Do math calculation to get the answer\n    answer = (intensity_ratio_2019 - intensity_ratio_2018) / intensity_ratio_2018 * 100\n    \n    return answer",
+  "ground_truth": -22.48062015503876,
+  "question_id": "compshort-testmini-182",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "138c7e465e90e77df38f4c672a110db8",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the total debt obligations as a percentage of total contractual obligations if total debt obligations were $500 million instead while total contractual obligations remained unchanged? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_debt_obligations = 500\n    total_contractual_obligations = 1206.6\n    \n    # Do math calculation to get the answer\n    answer = (total_debt_obligations / total_contractual_obligations) * 100\n    \n    return answer",
+  "ground_truth": 41.43875352229405,
+  "question_id": "compshort-testmini-183",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "e3d6810935194813a42ec28ddd657481",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in interest income in 2019 from 2018 be if the amount in 2019 was $0.2 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_income_2019 = 0.2\n    interest_income_2018 = 0.3\n\n    # Do math calculation to get the answer\n    percentage_change = ((interest_income_2019 - interest_income_2018) / interest_income_2018) * 100\n    \n    return percentage_change",
+  "ground_truth": -33.33333333333333,
+  "question_id": "compshort-testmini-184",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "e1a46a4dc2da37c617aab73749da25bf",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What will be the increase in prepaid expenses from 2018 to 2019 if the amount of prepaid expense in 2019 was 20% higher than reported for 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    prepaid_expenses_2019 = 137927\n    prepaid_expenses_2018 = 90981\n    increase_rate = 0.2\n    \n    # Do math calculation to get the answer\n    increased_prepaid_expenses_2019 = prepaid_expenses_2019 * (1 + increase_rate)\n    answer = increased_prepaid_expenses_2019 - prepaid_expenses_2018\n    \n    return answer",
+  "ground_truth": 74531.4,
+  "question_id": "compshort-testmini-185",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "e15f19c9245d288322561a0f72e28733",
+  "question_revised": true,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "If Income (loss) before provision for (benefit from) income taxes in 2019 was 30,000, What would be the change in Income (loss) before provision for (benefit from) income taxes between 2017 and 2019? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    income_2019 = 30000\n    income_2017 = 28526\n    \n    # Do math calculation to get the answer\n    answer = income_2019 - income_2017\n    \n    return answer",
+  "ground_truth": 1474.0,
+  "question_id": "compshort-testmini-186",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "f910c358d3c1f98a87b6fa6deb09e922",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the total allowance for credit loss between 2018 and 2019 if the total allowance for credit loss in 2018 was $100 million instead and the 2019 closing balance remained as reported? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    allowance_2018 = 100\n    allowance_2019 = 126\n\n    # Do math calculation to get the answer\n    answer = (allowance_2019 - allowance_2018) / allowance_2018 * 100\n    \n    return answer",
+  "ground_truth": 26.0,
+  "question_id": "compshort-testmini-187",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "e2994ec6a8e5a5dc8467b94fddad9477",
+  "question_revised": true,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in the shares of common stock repurchased between fiscal 2018 and 2019 if the number of shares repurchased in 2019 is increased by 5,000? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    shares_repurchased_2018 = 74880\n    shares_repurchased_2019 = 75113\n    additional_shares = 5000\n    \n    # Do math calculation to get the answer\n    new_shares_repurchased_2019 = shares_repurchased_2019 + additional_shares\n    percentage_change = ((new_shares_repurchased_2019 - shares_repurchased_2018) / shares_repurchased_2018) * 100\n    \n    return percentage_change",
+  "ground_truth": 6.988514957264957,
+  "question_id": "compshort-testmini-188",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "39e06d2c5fc9c0a4411132bfca751584",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in the shares from 31 December 2018 to 31 December 2019 if the amount in 2019 is now 12.0 million? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    shares_2018 = 11.2\n    shares_2019_new = 12.0\n    \n    # Do math calculation to get the answer\n    answer = (shares_2019_new - shares_2018) / shares_2018 * 100\n    \n    return answer",
+  "ground_truth": 7.1428571428571495,
+  "question_id": "compshort-testmini-189",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "b315a56c2f49e6f573bf9d99db0b8e90",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in the number of RSUs and cash-based awards outstanding at the end of the year in 2019 from 2018 be if the amount in 2019 was 15,340 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    outstanding_2019 = 15340\n    outstanding_2018 = 14840\n    \n    # Do math calculation to get the answer\n    answer = outstanding_2019 - outstanding_2018\n    \n    return answer",
+  "ground_truth": 500.0,
+  "question_id": "compshort-testmini-190",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "8395c53037b4e220c5037c561f6b217c",
+  "question_revised": false,
+  "answer_type": "count",
+  "percent_stated": false,
+  "answer_unit": "RSUs and cash-based awards",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in Other assets  due to the adjustments if the balance on April 1 was $90 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    initial_balance = 71.8\n    adjusted_balance = 90\n\n    # Do math calculation to get the answer\n    answer = ((adjusted_balance - initial_balance) / initial_balance) * 100\n\n    return answer",
+  "ground_truth": 25.348189415041787,
+  "question_id": "compshort-testmini-191",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "89be50b290c9b267a2e46c53c6d9b63d",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the percentage change in share-based compensation for sales and marketing between 2018 and 2019 if the compensation expense in 2019 is increased by 15%? (in percent)",
+  "python_solution": "def solution():\n    sales_marketing_2019 = 38325\n    sales_marketing_2018 = 27324\n    increase_percent = 0.15\n    revised_2019 = sales_marketing_2019 + sales_marketing_2019 * increase_percent\n    answer = (revised_2019 - sales_marketing_2018) / sales_marketing_2018 * 100\n    return answer",
+  "ground_truth": 61.30050505050505,
+  "question_id": "compshort-testmini-192",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "79ec90c09688ecab5cbddc33283f6c22",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would be the change in Non-marketable equity and other investments between 2017 and 2018 if Non-marketable equity and other investments in 2018 was $20 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    non_marketable_equity_2018 = 20\n    non_marketable_equity_2017 = -46\n    \n    # Do math calculation to get the answer\n    answer = non_marketable_equity_2018 - non_marketable_equity_2017\n    \n    return answer",
+  "ground_truth": 66.0,
+  "question_id": "compshort-testmini-193",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "bfccc8403ac51feb831c69116ce4281f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "dollars",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the percentage change in revenues between 2018 and 2019 if revenues in 2019 was $2,000 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenues_2019 = 2000\n    revenues_2018 = 1114.0\n    \n    # Do math calculation to get the answer\n    answer = (revenues_2019 - revenues_2018) / revenues_2018 * 100\n    \n    return answer",
+  "ground_truth": 79.53321364452424,
+  "question_id": "compshort-testmini-194",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "7f7b009ebaaa05db22c2a75dcdde4eef",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the change in the amount under Foreign in 2019 from 2018 be if the amount in 2019 was $55,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    foreign_2019 = 55000\n    foreign_2018 = 65935\n    \n    # Do math calculation to get the answer\n    answer = foreign_2019 - foreign_2018\n    \n    return answer",
+  "ground_truth": -10935.0,
+  "question_id": "compshort-testmini-195",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "84e98c4a66cb5406e475ce2ba4ec9ea6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in Intrinsic value of exercises between 2017 and 2018 if the Intrinsic value of exercises in 2017 was $30 million instead? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    intrinsic_value_2018 = 37\n    intrinsic_value_2017 = 30\n    \n    # Do math calculation to get the answer\n    answer = intrinsic_value_2018 - intrinsic_value_2017\n    \n    return answer",
+  "ground_truth": 7.0,
+  "question_id": "compshort-testmini-196",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "f0c2040f5f2ecf2a24229fe828befa00",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What would the percentage change in Buildings and building equipment in 2019 from 2018 be if the amount in 2019 was $510.0 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    buildings_2019 = 510.0\n    buildings_2018 = 500.0\n    \n    # Do math calculation to get the answer\n    answer = (buildings_2019 - buildings_2018) / buildings_2018 * 100\n    \n    return answer",
+  "ground_truth": 2.0,
+  "question_id": "compshort-testmini-197",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "35fb7180d859d2818498c8d7f4688e6f",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What would the percentage change in the cash at bank be if the amount in 2019 was $100.0 million instead? (in percent)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_at_bank_2019 = 100.0\n    cash_at_bank_2018 = 57.7\n    \n    # Do math calculation to get the answer\n    answer = (cash_at_bank_2019 - cash_at_bank_2018) / cash_at_bank_2018 * 100\n    \n    return answer",
+  "ground_truth": 73.31022530329288,
+  "question_id": "compshort-testmini-198",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [],
+  "source": "tathqa",
+  "original_question_id": "e8c08e89cc73dfd35066e3c7b8880f05",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": true
+ },
+ {
+  "question": "What would be the change in the cost of revenue between 2017 and 2018 if the cost of revenue in 2017 was $160,000 thousand instead? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cost_of_revenue_2017 = 160000\n    cost_of_revenue_2018 = 160439\n    \n    # Do math calculation to get the answer\n    answer = cost_of_revenue_2018 - cost_of_revenue_2017\n    \n    return answer",
+  "ground_truth": 439.0,
+  "question_id": "compshort-testmini-199",
+  "table_evidence": [
+   0
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "tathqa",
+  "original_question_id": "79d408c2059e35b4ed0b9bbf93490b59",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ }
+]

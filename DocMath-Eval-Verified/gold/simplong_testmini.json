@@ -1,0 +1,1409 @@
+[
+ {
+  "question": "what is the total mw capacity of the boiling water reactors?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    pilgrim_capacity = 688\n    fitzpatrick_capacity = 838\n    vermont_yankee_capacity = 605\n\n    # Do math calculation to get the answer\n    answer = pilgrim_capacity + fitzpatrick_capacity + vermont_yankee_capacity\n    \n    return answer",
+  "ground_truth": 2131.0,
+  "question_id": "simplong-testmini-0",
+  "table_evidence": [
+   20
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "3956108c93fa44b1982c52f009dac77e",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "MW",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the ratio of Construction to the total in2015 for Commercial real estate?",
+  "python_solution": "def solution():\n    construction = 1031\n    total_commercial_real_estate = 5268\n\n    answer = (construction / total_commercial_real_estate) * 100\n    \n    return answer",
+  "ground_truth": 19.5709946848899,
+  "question_id": "simplong-testmini-1",
+  "table_evidence": [
+   42
+  ],
+  "paragraph_evidence": [
+   41
+  ],
+  "source": "multihiertt",
+  "original_question_id": "a5a2f90df90d4b75bb43261dd256e07c",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "If Total operating revenues develops with the same increasing rate in 2011, what will it reach in 2012? (in million)",
+  "python_solution": "def solution():\n    # Define variables\n    total_operating_revenues_2011 = 4092.2\n    total_operating_revenues_2010 = 3487.7\n\n    # Calculate the rate of increase\n    rate_of_increase = (total_operating_revenues_2011 - total_operating_revenues_2010) / total_operating_revenues_2010\n\n    # Estimate the total operating revenues for 2012\n    answer = total_operating_revenues_2011 * (1 + rate_of_increase)\n\n    return answer",
+  "ground_truth": 4801.473991455687,
+  "question_id": "simplong-testmini-2",
+  "table_evidence": [
+   71
+  ],
+  "paragraph_evidence": [
+   70
+  ],
+  "source": "multihiertt",
+  "original_question_id": "71c52a7bfd964525bc87137f0ac6df84",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percentage change in net sales from 2011 to 2012?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_sales_2012 = 156508\n    net_sales_2011 = 108249\n    \n    # Do math calculation to get the answer\n    sales_difference = net_sales_2012 - net_sales_2011\n    answer = (sales_difference / net_sales_2011) * 100\n    \n    return answer",
+  "ground_truth": 44.58147419375699,
+  "question_id": "simplong-testmini-3",
+  "table_evidence": [
+   5
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "317533683dd34bd098fcf9ceff439b4d",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the average value of Greater than 4% of Individual Fixed Annuities in Table 0 and Cash at beginning of year in Table 2 in 2009? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    individual_fixed_annuities_greater_than_4_percent = 23885\n    cash_at_beginning_of_year = 8642\n    \n    # Do math calculation to get the answer\n    answer = (individual_fixed_annuities_greater_than_4_percent + cash_at_beginning_of_year) / 2\n    \n    return answer",
+  "ground_truth": 16263.5,
+  "question_id": "simplong-testmini-4",
+  "table_evidence": [
+   5,
+   46
+  ],
+  "paragraph_evidence": [
+   4,
+   45
+  ],
+  "source": "multihiertt",
+  "original_question_id": "f3a2928398de4df5be892c6b5cd90dd3",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the total value of Labor and related benefitsTransfer and disposal costs Maintenance and repairs Subcontractor costs in 2013?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    labor_and_related_benefits = 2506\n    transfer_and_disposal_costs = 973\n    maintenance_and_repairs = 1181\n    subcontractor_costs = 1182\n    \n    # Do math calculation to get the answer\n    answer = labor_and_related_benefits + transfer_and_disposal_costs + maintenance_and_repairs + subcontractor_costs\n    \n    return answer",
+  "ground_truth": 5842.0,
+  "question_id": "simplong-testmini-6",
+  "table_evidence": [
+   9
+  ],
+  "paragraph_evidence": [
+   8,
+   10
+  ],
+  "source": "multihiertt",
+  "original_question_id": "8b34b9ccb8c34ae2ae073f86cb1804f9",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the sum of Interest on debt of After 5years, Fair value of plan assets of 2016, and Total assets of December 31, 2012 Total ?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_on_debt_after_5_years = 3427.0\n    fair_value_of_plan_assets_2016 = 56530.0\n    total_assets_december_31_2012 = 4721.0\n    \n    # Do math calculation to get the answer\n    answer = interest_on_debt_after_5_years + fair_value_of_plan_assets_2016 + total_assets_december_31_2012\n    \n    return answer",
+  "ground_truth": 64678.0,
+  "question_id": "simplong-testmini-8",
+  "table_evidence": [
+   14,
+   20,
+   42
+  ],
+  "paragraph_evidence": [
+   19
+  ],
+  "source": "multihiertt",
+  "original_question_id": "21243ea14e6a44b09731efb7d910e39a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the sum of purchased impaired in the range of 200 and 3000 in 2011? (in million)",
+  "python_solution": "def solution():\n    # Define variables\n    purchased_impaired_value1 = 712\n    purchased_impaired_value2 = 2764\n\n    # Add both values\n    answer = purchased_impaired_value1 + purchased_impaired_value2\n\n    return answer",
+  "ground_truth": 3476.0,
+  "question_id": "simplong-testmini-11",
+  "table_evidence": [
+   35
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "a13890653e5b42f98b5803cbc2d68410",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the ratio of Attritional for Current Year to the total in 2013?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    attritional_current_year = 781.8\n    total_2013 = 833.6\n    \n    # Do math calculation to get the answer\n    answer = (attritional_current_year / total_2013) * 100\n    \n    return answer",
+  "ground_truth": 93.78598848368522,
+  "question_id": "simplong-testmini-12",
+  "table_evidence": [
+   34
+  ],
+  "paragraph_evidence": [
+   33
+  ],
+  "source": "multihiertt",
+  "original_question_id": "cc33c2772622429db66921ae69468dd7",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "In the year with largest amount of Net income, what's the sum ofNet income and Depreciation and amortization? (in thousands)",
+  "python_solution": "def solution():\n    step_0 = 118712 + 97879\n    answer = round(step_0, 5)\n    return answer",
+  "ground_truth": 216591.0,
+  "question_id": "simplong-testmini-13",
+  "table_evidence": [
+   8,
+   31
+  ],
+  "paragraph_evidence": [
+   7,
+   30
+  ],
+  "source": "multihiertt",
+  "original_question_id": "a008a089ae0e4692b174628a5f738d24",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the average price of the increased electricity usage per gwh?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    increased_revenue = 18.9 * 1000000\n    increased_usage = 1046\n\n    # Calculate the average price of the increased electricity usage per GWh\n    answer = increased_revenue / increased_usage\n\n    return answer",
+  "ground_truth": 18068.83365200765,
+  "question_id": "simplong-testmini-14",
+  "table_evidence": [
+   24
+  ],
+  "paragraph_evidence": [
+   25
+  ],
+  "source": "multihiertt",
+  "original_question_id": "417efd8e13d8479591443c95c88a04fa",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD/GWh",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what percent did the balance increase from the beginning of 2016 to the end of 2017?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    ending_balance = 219\n    beginning_balance = 143\n    \n    # Do math calculation to get the answer\n    answer = ((ending_balance / beginning_balance) - 1) * 100\n    \n    return answer",
+  "ground_truth": 53.14685314685315,
+  "question_id": "simplong-testmini-15",
+  "table_evidence": [
+   43
+  ],
+  "paragraph_evidence": [
+   42
+  ],
+  "source": "multihiertt",
+  "original_question_id": "022e22592e354d7c9c9489e9a91ff4e6",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "as of february 19 , 2016 what was the market capitalization",
+  "python_solution": "def solution():\n    # Define variables name and value\n    outstanding_shares = 423897556\n    share_price = 87.32\n    \n    # Do math calculation to get the answer\n    answer = outstanding_shares * share_price\n    \n    return answer",
+  "ground_truth": 37014734589.92,
+  "question_id": "simplong-testmini-16",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   3,
+   4
+  ],
+  "source": "multihiertt",
+  "original_question_id": "9e8eb2e5a768431c99abaef9de32a4ec",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the ratio of Greater than twelve to twenty-four months for Carrying amount of Private to the total in 2009?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    private_carrying_amount_greater_than_twelve_to_twenty_four_months = 365.6\n    total_private_carrying_amount = 922.4\n    \n    # Do math calculation to get the answer\n    answer = (private_carrying_amount_greater_than_twelve_to_twenty_four_months / total_private_carrying_amount) * 100\n    \n    return answer",
+  "ground_truth": 39.6357328707719,
+  "question_id": "simplong-testmini-17",
+  "table_evidence": [
+   111
+  ],
+  "paragraph_evidence": [
+   110
+  ],
+  "source": "multihiertt",
+  "original_question_id": "a45eae0985df4a328a05aa1baae2ad51",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the sum of Operating profit of 2012, and Net income of Year Ended December 31, 2002 3,4 is ?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_profit_2012 = 1083.0\n    net_income_2002 = 3050.0\n    \n    # Do math calculation to get the answer\n    answer = operating_profit_2012 + net_income_2002\n    \n    return answer",
+  "ground_truth": 4133.0,
+  "question_id": "simplong-testmini-19",
+  "table_evidence": [
+   2,
+   42
+  ],
+  "paragraph_evidence": [
+   41
+  ],
+  "source": "multihiertt",
+  "original_question_id": "a6b282703810484a89512a3a62445d60",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the total amount of assets for Assumed in 2014? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    assets_assumed_2014 = 491\n    assets_assumed_other = 112\n    \n    # Do math calculation to get the answer\n    answer = assets_assumed_2014 + assets_assumed_other\n    \n    return answer",
+  "ground_truth": 603.0,
+  "question_id": "simplong-testmini-20",
+  "table_evidence": [
+   78
+  ],
+  "paragraph_evidence": [
+   77
+  ],
+  "source": "multihiertt",
+  "original_question_id": "e15b005f03c94f4aafef2bf7a3d0ffe4",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percentage cumulative total shareholder return on disca for the five year period ended december 31 , 2018?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    ending_value = 53.56\n    starting_value = 100\n    \n    # Do math calculation to get the answer\n    answer = ((ending_value - starting_value) / starting_value) * 100\n    \n    return answer",
+  "ground_truth": -46.44,
+  "question_id": "simplong-testmini-21",
+  "table_evidence": [
+   70
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "a5a789d270ed4d80b81269e54a97222f",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "In the year with lowest amount of Commercial for TotalLoans, what's the increasing rate of Equipment lease financing for TotalLoans?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    equipment_lease_financing_previous = 6416\n    equipment_lease_financing_current = 7247\n    \n    # Do math calculation to get the answer\n    difference = equipment_lease_financing_current - equipment_lease_financing_previous\n    answer = (difference / equipment_lease_financing_previous) * 100\n    \n    return answer",
+  "ground_truth": 12.951995012468828,
+  "question_id": "simplong-testmini-23",
+  "table_evidence": [
+   27
+  ],
+  "paragraph_evidence": [
+   26
+  ],
+  "source": "multihiertt",
+  "original_question_id": "7bdaba65bd6745c2b9c871578ab55fb7",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "In the year with lowest amount of Sales Commissions, what's the increasing rate of Occupancy and Equipment?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    occupancy_and_equipment_2009 = 79072\n    occupancy_and_equipment_2008 = 73253\n    \n    # Do math calculation to get the answer\n    difference = occupancy_and_equipment_2009 - occupancy_and_equipment_2008\n    answer = (difference / occupancy_and_equipment_2008) * 100\n    \n    return answer",
+  "ground_truth": 7.943701964424665,
+  "question_id": "simplong-testmini-24",
+  "table_evidence": [
+   46
+  ],
+  "paragraph_evidence": [
+   45,
+   47
+  ],
+  "source": "multihiertt",
+  "original_question_id": "c8d541d7e0ee4009b2911fed6f276ebf",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the total amount of Operating earnings of 2008, and FUNDED STATUS CHANGE IN PLAN ASSETS of Con Edison 2013 ?",
+  "python_solution": "def solution():\n    step_0 = 1021 + (-1442)\n    answer = round(step_0, 5)\n    return answer",
+  "ground_truth": -421.0,
+  "question_id": "simplong-testmini-27",
+  "table_evidence": [
+   2,
+   20
+  ],
+  "paragraph_evidence": [
+   1
+  ],
+  "source": "multihiertt",
+  "original_question_id": "e7a8899814ae446480d9b92145f9f738",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "In the year with lowest amount of Other analog, what's the increasing rate of Converters?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    converters_2014 = 1285368\n    converters_2013 = 1180072\n    \n    # Do math calculation to get the answer\n    increase_amount = converters_2014 - converters_2013\n    increase_rate = (increase_amount / converters_2013) * 100\n    \n    return increase_rate",
+  "ground_truth": 8.922845385705278,
+  "question_id": "simplong-testmini-28",
+  "table_evidence": [
+   11
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "7d672b76304d4a65bfd3b8cb0a0f7e6d",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average value of the Cost of goods sold in the years where External net sales is positive?",
+  "python_solution": "def solution():\n    step_0 = (-130.4) + (-131.0)\n    step_1 = step_0 / 2\n    answer = round(step_1, 5)\n    return answer",
+  "ground_truth": -130.7,
+  "question_id": "simplong-testmini-29",
+  "table_evidence": [
+   49
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "a5d4ca36f39045a58e272321703b2723",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the total amount of active, iSharesETFs and Non-ETF index in 2016 in equity (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    active_equity_2016 = 275033\n    iSharesETFs_equity_2016 = 951252\n    non_ETFI_index_equity_2016 = 1430891\n\n    # Do math calculation to get the answer\n    answer = active_equity_2016 + iSharesETFs_equity_2016 + non_ETFI_index_equity_2016\n    \n    return answer",
+  "ground_truth": 2657176.0,
+  "question_id": "simplong-testmini-35",
+  "table_evidence": [
+   67
+  ],
+  "paragraph_evidence": [
+   66
+  ],
+  "source": "multihiertt",
+  "original_question_id": "ada8e738988847ae98317bfc1985941c",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the total value of rsus converted to bhge rsus , in millions?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    number_of_rsus = 1.7\n    value_per_rsu = 40.18\n    \n    # Do math calculation to get the answer\n    answer = number_of_rsus * value_per_rsu\n    \n    return answer",
+  "ground_truth": 68.306,
+  "question_id": "simplong-testmini-36",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   33
+  ],
+  "source": "multihiertt",
+  "original_question_id": "9affde6170bc49b59283cebb8d92396d",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the total amount of Corporate notes and bonds of 2010 Fair Value, and Net sales of 2011 ?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    corporate_notes_and_bonds_2010_fair_value = 1133.0\n    net_sales_2011 = 9381.0\n\n    # Do math calculation to get the answer\n    answer = corporate_notes_and_bonds_2010_fair_value + net_sales_2011\n\n    return answer",
+  "ground_truth": 10514.0,
+  "question_id": "simplong-testmini-37",
+  "table_evidence": [
+   13,
+   30
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "f315e4b976894fd79105ad6733b481e6",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average value of Service cost, Interest cost, Employer contributions in 2015 for Pension Benefits? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    service_cost = 150\n    interest_cost = 242\n    employer_contributions = 103\n    const_3 = 3\n\n    # Do math calculation to get the answer\n    average_value = (service_cost + interest_cost + employer_contributions) / const_3\n    \n    return average_value",
+  "ground_truth": 165.0,
+  "question_id": "simplong-testmini-38",
+  "table_evidence": [
+   1
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "multihiertt",
+  "original_question_id": "25caa867898c45fdad7ea9a59b3ab472",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "percent change of average shares outstanding when taking dilution into consideration in 2008?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    weighted_average_shares_diluted = 228.3\n    weighted_average_shares_basic = 227.3\n\n    # Do math calculation to get the answer\n    answer = ((weighted_average_shares_diluted / weighted_average_shares_basic) - 1) * 100\n\n    return answer",
+  "ground_truth": 0.439947206335245,
+  "question_id": "simplong-testmini-39",
+  "table_evidence": [
+   63
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "441b9e5ac1b0403f83ad3e916867d236",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the sum of the Finance — Finance Companies in the sections where Finance — Finance Companies is positive? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    finance_companies_positive = [265.2, 9.0, 18.7, 255.5]\n    \n    # Do math calculation to get the answer\n    answer = sum(finance_companies_positive)\n    \n    return answer",
+  "ground_truth": 548.4,
+  "question_id": "simplong-testmini-42",
+  "table_evidence": [
+   23
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "ff53a2a4052d40df998a5eb253c97897",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "In the year with largest amount of Interest rate what's the sum of Equity and Credit derivatives for Notional amounts? (in billion)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    equity = 458\n    credit_derivatives = 2241\n    \n    # Do math calculation to get the answer\n    answer = equity + credit_derivatives\n    \n    return answer",
+  "ground_truth": 2699.0,
+  "question_id": "simplong-testmini-43",
+  "table_evidence": [
+   1
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "multihiertt",
+  "original_question_id": "2b2f7a20787b4695addf24f47fb8cb64",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "billion",
+  "scale_stated": true
+ },
+ {
+  "question": "What's the increasing rate of Goodwill in 2016? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    goodwill_end_2016 = 6876\n    goodwill_start_2016 = 6876\n\n    # Do math calculation to get the answer\n    answer = ((goodwill_end_2016 - goodwill_start_2016) / goodwill_start_2016) * 100\n\n    return answer",
+  "ground_truth": 0.0,
+  "question_id": "simplong-testmini-44",
+  "table_evidence": [
+   19
+  ],
+  "paragraph_evidence": [
+   20
+  ],
+  "source": "multihiertt",
+  "original_question_id": "f2baac02e2ac497a9afdaf0918105e33",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage change in revenues for investments in 50% ( 50 % ) or less owned investments accounted for using the equity method between 2000 and 2001?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    revenues_2001 = 6147\n    revenues_2000 = 6241\n    \n    # Do math calculation to get the answer\n    change_in_revenues = revenues_2001 - revenues_2000\n    percentage_change_in_revenues = (change_in_revenues / revenues_2000) * 100\n    \n    return percentage_change_in_revenues",
+  "ground_truth": -1.506168883191796,
+  "question_id": "simplong-testmini-45",
+  "table_evidence": [
+   18
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "a0fc72c3a7ce42fc9080ad67631fc035",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the proportion of Asset Management to the total Mortgage and other loans receivable, net of allowance in 2006?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    asset_management = 4884\n    total_mortgage_and_other_loans_receivable = 28418\n    \n    # Do math calculation to get the answer\n    answer = (asset_management / total_mortgage_and_other_loans_receivable) * 100\n    \n    return answer",
+  "ground_truth": 17.18629037933704,
+  "question_id": "simplong-testmini-46",
+  "table_evidence": [
+   40
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "032145bd6fdd4712b05cd5495f7c8f35",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the growth rate of Swaps in terms of Interest rate contracts with Contract/ Notional in 2005?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    swaps_2005 = 11597813\n    swaps_2004 = 14401577\n    \n    # Do math calculation to get the answer\n    difference = swaps_2004 - swaps_2005\n    growth_rate = (difference / swaps_2005) * 100\n    \n    return growth_rate",
+  "ground_truth": 24.174937119610394,
+  "question_id": "simplong-testmini-48",
+  "table_evidence": [
+   11
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "0f1298e58eb940dfb52c608842aa13b7",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the proportion of Pensions' Service cost of of net periodic benefit cost in U.S. Plans to the total in 2006?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    us_plans_service_cost = 130\n    total_service_cost = 208\n\n    # Do math calculation to get the answer\n    answer = (us_plans_service_cost / total_service_cost) * 100\n\n    return answer",
+  "ground_truth": 62.5,
+  "question_id": "simplong-testmini-50",
+  "table_evidence": [
+   18
+  ],
+  "paragraph_evidence": [
+   17
+  ],
+  "source": "multihiertt",
+  "original_question_id": "0bcf9238356d41029754e323fa14108d",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage change in research and development expense from 2015 to 2016?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    r_and_d_expense_2015 = 119\n    r_and_d_expense_2016 = 78\n\n    # Do math calculation to get the answer\n    difference = r_and_d_expense_2016 - r_and_d_expense_2015\n    percentage_change = (difference / r_and_d_expense_2015) * 100\n\n    return percentage_change",
+  "ground_truth": -34.45378151260504,
+  "question_id": "simplong-testmini-52",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   6
+  ],
+  "source": "multihiertt",
+  "original_question_id": "ee80ef04eaf24baeb8740856808c6501",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the total value of all net income for before consolidation that are in the range of 10 and 600 in 2010? (in million)",
+  "python_solution": "def solution():\n    answer = 456.1\n    return answer",
+  "ground_truth": 456.1,
+  "question_id": "simplong-testmini-53",
+  "table_evidence": [
+   37
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "a370868d5efb4b0b8c30331074e651ce",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percentage change in research and development net from 2011 to 2012?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_research_2012 = 453\n    net_research_2011 = 428\n    \n    # Do math calculation to get the answer\n    difference = net_research_2012 - net_research_2011\n    percentage_change = (difference / net_research_2011) * 100\n    \n    return percentage_change",
+  "ground_truth": 5.841121495327103,
+  "question_id": "simplong-testmini-56",
+  "table_evidence": [
+   57
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "0c64b517b1594ee2a73d7b1e18fcdb83",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the sum of Capital lease obligations for payments due by period ? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    less_than_1_year = 6139\n    one_to_three_years = 11794\n    four_to_five_years = 11139\n    after_five_years = 56879\n    \n    # Do math calculation to get the answer\n    answer = less_than_1_year + one_to_three_years + four_to_five_years + after_five_years\n    \n    return answer",
+  "ground_truth": 85951.0,
+  "question_id": "simplong-testmini-57",
+  "table_evidence": [
+   50
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "925baee59589424285de9bbfd8af8d07",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the sum of Home equity in 2011 and Operating lease obligations for Total? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    home_equity_2011 = 2057.7\n    operating_lease_obligations_total = 1494\n    \n    # Do math calculation to get the answer\n    answer = home_equity_2011 + operating_lease_obligations_total\n    \n    return answer",
+  "ground_truth": 3551.7,
+  "question_id": "simplong-testmini-59",
+  "table_evidence": [
+   10,
+   53
+  ],
+  "paragraph_evidence": [
+   9,
+   52,
+   54
+  ],
+  "source": "multihiertt",
+  "original_question_id": "637e8f8102ea4f96b8d02eb850c1050b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What was the total amount of the adjusted profit in the years / sections where profit of profit before taxes is greater than 5000? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    profit_before_taxes_2018 = 7822\n    profit_before_taxes_2017 = 0\n    restructuring_costs_2018 = 386\n    mark_to_market_losses_2018 = 495\n    \n    # Do math calculation to get the answer\n    answer = (profit_before_taxes_2018 + restructuring_costs_2018) + (profit_before_taxes_2017 + mark_to_market_losses_2018)\n    \n    return answer\n\nprint(solution())",
+  "ground_truth": 8703.0,
+  "question_id": "simplong-testmini-60",
+  "table_evidence": [
+   17
+  ],
+  "paragraph_evidence": [
+   16
+  ],
+  "source": "multihiertt",
+  "original_question_id": "dcdd02ea33e744768a413fae0568f25a",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "In the year with largest amount of Management and financial advice fees, what's the sum of Distribution fees and Net investment income? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    distribution_fees = 91\n    net_investment_income = 439\n    \n    # Do math calculation to get the answer\n    answer = distribution_fees + net_investment_income\n    \n    return answer",
+  "ground_truth": 530.0,
+  "question_id": "simplong-testmini-61",
+  "table_evidence": [
+   1
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "multihiertt",
+  "original_question_id": "7e21bec5529046e495f4ad6c274780d2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the value , in millions of dollars , of net revenues in 2007?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_revenue_2008 = 2.12 * 1000\n    decrease_from_2007 = 112\n    \n    # Do math calculation to get the answer\n    net_revenue_2007 = net_revenue_2008 + decrease_from_2007\n    \n    return net_revenue_2007",
+  "ground_truth": 2232.0,
+  "question_id": "simplong-testmini-62",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   61
+  ],
+  "source": "multihiertt",
+  "original_question_id": "f078da0e81734e75a1796b1a986e8f47",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "In the year with largest amount of Payments, what's the increasing rate of Marketplaces?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    marketplaces_2010 = 1071499\n    marketplaces_2009 = 968266\n    \n    # Do math calculation to get the answer\n    increase = marketplaces_2010 - marketplaces_2009\n    answer = (increase / marketplaces_2009) * 100\n    \n    return answer",
+  "ground_truth": 10.661636368518568,
+  "question_id": "simplong-testmini-63",
+  "table_evidence": [
+   1
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "multihiertt",
+  "original_question_id": "82dd8f4de6b34fe1848d2477760c921a",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the total amount of Balance% in the range of 0 and 200000 in 2009 ? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    value1 = 163951\n    value2 = 22816\n\n    # Do math calculation to get the answer\n    answer = value1 + value2\n\n    return answer",
+  "ground_truth": 186767.0,
+  "question_id": "simplong-testmini-64",
+  "table_evidence": [
+   84
+  ],
+  "paragraph_evidence": [
+   83
+  ],
+  "source": "multihiertt",
+  "original_question_id": "6e0b921bdc8b4eef9795545de529ccd8",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What's the current increasing rate of Pass-through securities? (in %)",
+  "python_solution": "def solution():\n    pass_through_securities_2008 = 10003\n    pass_through_securities_2007 = 18692\n    \n    difference = pass_through_securities_2008 - pass_through_securities_2007\n    increase_rate = (difference / pass_through_securities_2007) * 100\n    \n    return increase_rate",
+  "ground_truth": -46.485127327198796,
+  "question_id": "simplong-testmini-65",
+  "table_evidence": [
+   91
+  ],
+  "paragraph_evidence": [
+   90
+  ],
+  "source": "multihiertt",
+  "original_question_id": "800dfc504b4f493dbc61abdba37d6ee0",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the sum of all element that are greater than 10000 in Mar 31, 2008 (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    num1 = 12402\n    num2 = 19295\n    num3 = 22939\n    num4 = 11018\n    num5 = 19975\n\n    # Do math calculation to get the answer\n    answer = num1 + num2 + num3 + num4 + num5\n\n    return answer",
+  "ground_truth": 85629.0,
+  "question_id": "simplong-testmini-67",
+  "table_evidence": [
+   28
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "fd3898a30db345e69d7407b555261a8f",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What will Purchase of minerals in-place reach in 2014 if it continues to grow at its current rate? (in thousand)",
+  "python_solution": "def solution():\n    step_0 = 3713 / 18549\n    step_1 = 3713 * step_0\n    answer = round(step_1, 5)\n    return answer",
+  "ground_truth": 743.24055,
+  "question_id": "simplong-testmini-68",
+  "table_evidence": [
+   49
+  ],
+  "paragraph_evidence": [
+   48,
+   50
+  ],
+  "source": "multihiertt",
+  "original_question_id": "1715c5bee969430ca87138f595352a89",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "barrels",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the sum of Net written premiums in the range of 1 and 3000 in 2014? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    net_written_premiums_1 = 2839\n    net_written_premiums_2 = 2817\n    net_written_premiums_3 = 880\n    \n    # Do math calculation to get the answer\n    answer = net_written_premiums_1 + net_written_premiums_2 + net_written_premiums_3\n    \n    return answer",
+  "ground_truth": 6536.0,
+  "question_id": "simplong-testmini-69",
+  "table_evidence": [
+   28
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "5b517a2f25604d1da72d9b9ab5d7f7f2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the sum of the Total Loans in the sections where Commercial Loans is positive? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    commercial_loans_positive = 534893\n    loans_1_year_to_5_years = 3558994\n    loans_greater_than_5_years = 2687348\n\n    # Do math calculation to get the answer\n    answer = commercial_loans_positive + loans_1_year_to_5_years + loans_greater_than_5_years\n    \n    return answer\n\nsolution()",
+  "ground_truth": 6781235.0,
+  "question_id": "simplong-testmini-70",
+  "table_evidence": [
+   54
+  ],
+  "paragraph_evidence": [
+   53
+  ],
+  "source": "multihiertt",
+  "original_question_id": "d8101694e8474f8286adf9b9e4f6be55",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the sum of the Price/mix-1 in the sections where Volume – Units is positive?",
+  "python_solution": "def solution():\n    step_0 = 133.0 + 8.0\n    answer = round(step_0, 5)\n    return answer",
+  "ground_truth": 141.0,
+  "question_id": "simplong-testmini-71",
+  "table_evidence": [
+   71,
+   73
+  ],
+  "paragraph_evidence": [
+   74
+  ],
+  "source": "multihiertt",
+  "original_question_id": "c98d79603f7f4fec8cab9147fa147fb2",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the total amount of Defined benefit plans excluding those negative ones in 2015?",
+  "python_solution": "def solution():\n    step_0 = 2 + 737\n    step_1 = step_0 + 1\n    step_2 = step_1 + 3\n    step_3 = step_2 + 50\n    step_4 = step_3 + 28\n    step_5 = step_4 + 112\n    answer = round(step_5, 5)\n    return answer",
+  "ground_truth": 933.0,
+  "question_id": "simplong-testmini-72",
+  "table_evidence": [
+   6
+  ],
+  "paragraph_evidence": [
+   5
+  ],
+  "source": "multihiertt",
+  "original_question_id": "957ef731274e4404b16caada9e4e0652",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the sum of allCash and cash equivalents and Unsettled fund receivables that are positive in 2011? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    cash_and_cash_equivalents = 727.4\n    unsettled_fund_receivables = 444.4\n    \n    # Do math calculation to get the answer\n    answer = cash_and_cash_equivalents + unsettled_fund_receivables\n    \n    return answer",
+  "ground_truth": 1171.8,
+  "question_id": "simplong-testmini-74",
+  "table_evidence": [
+   16
+  ],
+  "paragraph_evidence": [
+   15
+  ],
+  "source": "multihiertt",
+  "original_question_id": "6534c62000d74d98b626c89358ed2475",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "In the section with largest amount of Fixed maturities, what's the sum of Policy loans and Swaps ? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    policy_loans = 10751\n    swaps = 525\n\n    # Do math calculation to get the answer\n    answer = policy_loans - swaps\n\n    return answer",
+  "ground_truth": 10226.0,
+  "question_id": "simplong-testmini-75",
+  "table_evidence": [
+   86
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "0ab6a6eab2394b6f8fd4f7aee7446435",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What is the sum of Elba Express and FEP in MilesofPipeline?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    elba_express = 200\n    fep = 185\n    \n    # Do math calculation to get the answer\n    answer = elba_express + fep\n    \n    return answer",
+  "ground_truth": 385.0,
+  "question_id": "simplong-testmini-76",
+  "table_evidence": [
+   30
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "474b763e84654f798df3fffb8f14a0a0",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "miles",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the total amount of the Total revenues in the years where Net realized capital gains (losses) is greater than -716?",
+  "python_solution": "def solution():\n    # Define variables\n    total_revenues_2012 = 65656\n    total_revenues_2011 = 59812\n\n    # Calculate the answer\n    answer = total_revenues_2012 + total_revenues_2011\n    \n    return answer",
+  "ground_truth": 125468.0,
+  "question_id": "simplong-testmini-77",
+  "table_evidence": [
+   39
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "c9c72ec704974d758d72b4c83d24e19d",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the sum of Repurchases from securitization trusts of Residential Mortgage Agency 2015, and U.S. credit card Loans and leases charged off of 2013 ?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    repurchases_2015 = 3716.0\n    us_credit_card_2013 = 4004.0\n    \n    # Do math calculation to get the answer\n    answer = repurchases_2015 + us_credit_card_2013\n    \n    return answer",
+  "ground_truth": 7720.0,
+  "question_id": "simplong-testmini-78",
+  "table_evidence": [
+   1,
+   58
+  ],
+  "paragraph_evidence": [
+   0,
+   57
+  ],
+  "source": "multihiertt",
+  "original_question_id": "f9ef2efc42da4fbdac9844e2c88d1172",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the percentage change in rent expense for operating leases from 2001 to 2002?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    rent_expense_2001 = 14\n    rent_expense_2002 = 16\n    \n    # Do math calculation to get the answer\n    answer = ((rent_expense_2002 - rent_expense_2001) / rent_expense_2001) * 100\n    \n    return answer",
+  "ground_truth": 14.285714285714285,
+  "question_id": "simplong-testmini-79",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   11
+  ],
+  "source": "multihiertt",
+  "original_question_id": "f323004ecbe24a30a4bd8019fef84725",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the increasing rate of Total operating revenues in 2011?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    total_operating_revenues_2011 = 4092.2\n    total_operating_revenues_2010 = 3487.7\n    \n    # Do math calculation to get the answer\n    difference = total_operating_revenues_2011 - total_operating_revenues_2010\n    increasing_rate = (difference / total_operating_revenues_2010) * 100\n    \n    return increasing_rate",
+  "ground_truth": 17.33233936405081,
+  "question_id": "simplong-testmini-80",
+  "table_evidence": [
+   71
+  ],
+  "paragraph_evidence": [
+   70
+  ],
+  "source": "multihiertt",
+  "original_question_id": "d8ad938c796c455c908be6ddca4f44c1",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what was the percentage decline in pipeline barrels from 2007 to 2009?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    barrels_2007 = 2500\n    barrels_2009 = 2232\n    \n    # Do math calculation to get the answer\n    difference = barrels_2007 - barrels_2009\n    percentage_decline = (difference / barrels_2007) * 100\n    \n    return percentage_decline",
+  "ground_truth": 10.72,
+  "question_id": "simplong-testmini-81",
+  "table_evidence": [
+   59
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "f966ab6e473d4c2c84e5c86780374877",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What do all Benefits earned during the year sum up, excluding those negative ones in 2010 for Pension plans ? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    benefit_earned_us = 14\n    benefit_earned_non_us = 167\n    \n    # Do math calculation to get the answer\n    answer = benefit_earned_us + benefit_earned_non_us\n    \n    return answer",
+  "ground_truth": 181.0,
+  "question_id": "simplong-testmini-82",
+  "table_evidence": [
+   10
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "01f45f4d3645476d8e6ba16beab0ff28",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what was the percent change in operating leases between 2011/12 and 2013/4?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_leases_2011_2012 = 47.6\n    operating_leases_2013_2014 = 26.6\n    \n    # Do math calculation to get the answer\n    difference = operating_leases_2013_2014 - operating_leases_2011_2012\n    percent_change = (difference / operating_leases_2011_2012) * 100\n    \n    return percent_change",
+  "ground_truth": -44.11764705882353,
+  "question_id": "simplong-testmini-83",
+  "table_evidence": [
+   34
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "2c801a8d730d4dafab1b4fdda96edb46",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What was the average of the Operating Expenses in the years where Revenue is positive? (in million)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_expenses_2014 = 53264\n    operating_expenses_2013 = 48404\n    operating_expenses_2012 = 52784\n    const_3 = 3\n    \n    # Do math calculation to get the answer\n    answer = (operating_expenses_2014 + operating_expenses_2013 + operating_expenses_2012) / const_3\n    \n    return answer",
+  "ground_truth": 51484.0,
+  "question_id": "simplong-testmini-85",
+  "table_evidence": [
+   14
+  ],
+  "paragraph_evidence": [
+   13,
+   15
+  ],
+  "source": "multihiertt",
+  "original_question_id": "7a83b5d5590148729af09cb52c7acbaf",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What's the current increasing rate of U.S. high-grade?",
+  "python_solution": "def solution():\n    step_0 = 45465 - 40310\n    step_1 = step_0 / 40310\n    answer = round(round(step_1, 5) * 100, 3)\n    return answer",
+  "ground_truth": 12.788,
+  "question_id": "simplong-testmini-87",
+  "table_evidence": [
+   24
+  ],
+  "paragraph_evidence": [
+   23
+  ],
+  "source": "multihiertt",
+  "original_question_id": "eec7fa663f7a4657b53eea3da96d208e",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the average of Interest expense in 2009? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    interest_expense_q4 = 177271\n    interest_expense_q3 = 191027\n    interest_expense_q2 = 213105\n    interest_expense_q1 = 232452\n    quarters = 4\n    \n    # Do math calculation to get the answer\n    answer = (interest_expense_q4 + interest_expense_q3 + interest_expense_q2 + interest_expense_q1) / quarters\n    \n    return answer",
+  "ground_truth": 203463.75,
+  "question_id": "simplong-testmini-89",
+  "table_evidence": [
+   1
+  ],
+  "paragraph_evidence": [
+   0
+  ],
+  "source": "multihiertt",
+  "original_question_id": "07512f3fb9b140cfb4b3170f1aaf35fd",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "In the year with largest amount of Commercial of Gross Recoveries, what's the increasing rate of Total gross recoveries?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    gross_recoveries_current_year = 235\n    gross_recoveries_previous_year = 221\n    \n    # Do math calculation to get the answer\n    increase_amount = gross_recoveries_current_year - gross_recoveries_previous_year\n    increase_rate = (increase_amount / gross_recoveries_previous_year) * 100\n    \n    return increase_rate",
+  "ground_truth": 6.334841628959276,
+  "question_id": "simplong-testmini-91",
+  "table_evidence": [
+   2
+  ],
+  "paragraph_evidence": [
+   3
+  ],
+  "source": "multihiertt",
+  "original_question_id": "f1cf88babc7d4f61a58de77f429da3f8",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What is the sum of Europe of Year Ended December 31, 2007, Retained earnings of December 31, 2014 As Revised, and Total of Year Ended December 31, 2008 ?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    europe_2007 = 1081.0\n    retained_earnings_2014 = 8362.1\n    total_2008 = 4121.1\n    \n    # Do math calculation to get the sum\n    sum_result = europe_2007 + retained_earnings_2014 + total_2008\n    \n    return sum_result",
+  "ground_truth": 13564.2,
+  "question_id": "simplong-testmini-92",
+  "table_evidence": [
+   23,
+   60
+  ],
+  "paragraph_evidence": [
+   22
+  ],
+  "source": "multihiertt",
+  "original_question_id": "e3cd521c99464beeb1d2b2b1ff062a2d",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": false
+ },
+ {
+  "question": "What will Balance of Derivatives be like in 2009 if it develops with the same increasing rate as current? (in dollars in millions)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    balance_2008 = -3458\n    balance_2007 = -4402\n    \n    # Do math calculation to get the answer\n    change = balance_2008 - balance_2007\n    growth_rate = change / balance_2007\n    balance_2009 = balance_2008 * (1 + growth_rate)\n    \n    return balance_2009",
+  "ground_truth": -2716.438891412994,
+  "question_id": "simplong-testmini-93",
+  "table_evidence": [
+   87
+  ],
+  "paragraph_evidence": [
+   86,
+   88
+  ],
+  "source": "multihiertt",
+  "original_question_id": "54fc7e5b99214f50abd1912b4b9de1af",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "What's the average of the Private equity/venture capital in the years where SVB Capital Partners II, LP for Carrying value(as reported) for December 31, is positive? (in thousand)",
+  "python_solution": "def solution():\n    # Define variables name and value\n    private_equity_venture_capital = [4582906, 2386054, 1732699]\n    \n    # Do math calculation to get the answer\n    answer = sum(private_equity_venture_capital) / len(private_equity_venture_capital)\n    \n    return answer",
+  "ground_truth": 2900553.0,
+  "question_id": "simplong-testmini-94",
+  "table_evidence": [
+   49,
+   55
+  ],
+  "paragraph_evidence": [
+   48,
+   54
+  ],
+  "source": "multihiertt",
+  "original_question_id": "a89afa083bd74f46819fa14c303be893",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "thousand",
+  "scale_stated": true
+ },
+ {
+  "question": "what is the growth rate in operating profit for space systems in 2011?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    operating_profit_2011 = 1063\n    operating_profit_2010 = 1030\n    \n    # Do math calculation to get the answer\n    difference = operating_profit_2011 - operating_profit_2010\n    growth_rate = (difference / operating_profit_2010) * 100\n    \n    return growth_rate",
+  "ground_truth": 3.203883495145631,
+  "question_id": "simplong-testmini-95",
+  "table_evidence": [
+   42
+  ],
+  "paragraph_evidence": [],
+  "source": "multihiertt",
+  "original_question_id": "6a5402d465db486ca07f124a9c8f2b11",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": false,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "what is the total amount amortized to revenue in the last three years , ( in millions ) ?",
+  "python_solution": "def solution():\n    # Define variables\n    amortized_2009 = 53\n    amortized_2008 = 76\n    amortized_2007 = 50\n    \n    # Calculate the total amount amortized to revenue\n    answer = amortized_2009 + amortized_2008 + amortized_2007\n\n    return answer",
+  "ground_truth": 179.0,
+  "question_id": "simplong-testmini-96",
+  "table_evidence": [],
+  "paragraph_evidence": [
+   6
+  ],
+  "source": "multihiertt",
+  "original_question_id": "ef72ff1aeae1447cb0edeb4c1af52f8c",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "USD",
+  "answer_scale": "million",
+  "scale_stated": true
+ },
+ {
+  "question": "what percentage where north american consumer packaging net sales of total consumer packaging sales in 2012?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    north_american_consumer_packaging_sales = 2000\n    total_consumer_packaging_sales = 3170\n    \n    # Do math calculation to get the answer\n    answer = (north_american_consumer_packaging_sales / total_consumer_packaging_sales) * 100\n    \n    return answer",
+  "ground_truth": 63.09148264984227,
+  "question_id": "simplong-testmini-98",
+  "table_evidence": [
+   78
+  ],
+  "paragraph_evidence": [
+   55,
+   57,
+   58,
+   79
+  ],
+  "source": "multihiertt",
+  "original_question_id": "73e5a61285a24255bb9c67aa68f2a100",
+  "question_revised": false,
+  "answer_type": "percent",
+  "percent_stated": true,
+  "answer_unit": "percent",
+  "answer_scale": "one",
+  "scale_stated": false
+ },
+ {
+  "question": "What's the current growth rate of Projected benefit obligation at beginning of year of Con Edison?",
+  "python_solution": "def solution():\n    # Define variables name and value\n    con_edison_2015 = 15081\n    con_edison_2014 = 12197\n\n    # Do math calculation to get the answer\n    increase = con_edison_2015 - con_edison_2014\n    growth_rate = increase / con_edison_2014\n    \n    return growth_rate",
+  "ground_truth": 0.2364515864556858,
+  "question_id": "simplong-testmini-99",
+  "table_evidence": [
+   2
+  ],
+  "paragraph_evidence": [
+   1
+  ],
+  "source": "multihiertt",
+  "original_question_id": "57baff0736f34f068b43d16e41d27c8b",
+  "question_revised": false,
+  "answer_type": "number",
+  "percent_stated": false,
+  "answer_unit": "ratio",
+  "answer_scale": "one",
+  "scale_stated": false
+ }
+]

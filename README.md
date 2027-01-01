@@ -8,6 +8,19 @@ The data and code for the paper [DocMath-Eval: Evaluating Math Reasoning Capabil
 <img src="figures/overview.png" width="100%">
 </p>
 
+## News
+- **[2026-12-31] DocMath-Eval-Verified is released and recommended for evaluation.** [DocMath-Eval-Verified](DocMath-Eval-Verified) is the verified version of all four subsets, with 3,620 questions and a new scorer. We recommend it for all new evaluations.
+  - **Data:** the questions, answers, programs and evidence have been checked against the source documents.
+  - **Scorer:** it checks the sign and scale of every answer.
+
+    ```
+    python DocMath-Eval-Verified/evaluate_verified.py --prediction_file test_predictions.json --ground_truth_file DocMath-Eval-Verified/gold/complong_test.json
+    ```
+
+  See the [DocMath-Eval-Verified README](DocMath-Eval-Verified/README.md) for the data, prediction format and scoring rules. Scores on the original and verified versions are not comparable, so please state which version you use.
+
+  The original data and scorers remain available unchanged, so that earlier results can be reproduced. The rest of this README describes the original release. Thanks to [Tuna Şahin](https://github.com/tunassahin) for the feedback in [#7](https://github.com/yale-nlp/DocMath-Eval/issues/7).
+
 ## DocMath-Eval Dataset
 All the data examples were divided into four subsets:
 
@@ -28,6 +41,8 @@ dataset = load_dataset("yale-nlp/DocMath-Eval")
 # print the first example on the complong testmini set
 print(dataset["complong_testmini"][0])
 ```
+
+For DocMath-Eval-Verified, use `load_dataset("yale-nlp/DocMath-Eval", "verified")`.
 
 The dataset is provided in json format and contains the following attributes:
 
@@ -73,6 +88,8 @@ We provide all the model outputs reported in the paper at [Google Drive](https:/
 
 
 ### Test Set Evaluation
+This section covers the original data. To evaluate on DocMath-Eval-Verified, use [its own scorer](DocMath-Eval-Verified/README.md#evaluate-predictions).
+
 **Update (Dec 2026):** Since CodaLab has shut down, the CodaLab leaderboard is no longer available, and we no longer maintain a leaderboard. As the ground truth of the *test* splits has been publicly released, the test sets can be evaluated locally in the same way as the testmini sets. Please do not use the test annotations for training or model selection.
 
 - **Raw CoT/PoT outputs:** use `evaluation.py` (see `scripts/evaluation/evaluate_all.sh`). By default, it loads the ground truth of the corresponding split from [HuggingFace](https://huggingface.co/datasets/yale-nlp/DocMath-Eval) based on the prediction path (e.g., `outputs/llm_outputs/complong_test/raw_cot_outputs/*.json`); a local file can also be specified via `--ground_truth_file`. Note that the final answers of CoT outputs are extracted with an LLM, so an OpenAI-compatible API (`--api_base`, `--api_key`) is needed.
